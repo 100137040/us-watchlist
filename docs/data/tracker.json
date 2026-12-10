@@ -1,0 +1,371 @@
+{
+  "asOf": "2026-12-09",
+  "strategySummary": {},
+  "recent": [
+    {
+      "date": "2026-12-09",
+      "symbol": "MOD",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 251.0
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MSTR",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 70.1
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "SNPS",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 457.33
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "DIS",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 133.17
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "CHWY",
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 26.38
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "LULU",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 99.64
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "AVAV",
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 140.05
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "INSM",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 170.26
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ICE",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "entry": 184.09
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "CMG",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 40.8
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "AXON",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 409.9
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "BMNR",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 12.5
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "TDG",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 1277.99
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "CASY",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 737.91
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MBX",
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 80.38
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ARGX",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 1191.43
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ROST",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 194.99
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "FHN",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 21.33
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "DNTH",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 98.09
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "NAVN",
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": true,
+      "entry": 33.84
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "SUNB",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 85.19
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "OC",
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 136.99
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MDGL",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 468.16
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ROIV",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 45.8
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MWH",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 28.4
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "VIK",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 103.11
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "VKTX",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 34.95
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "PL",
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "entry": 11.82
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "IBN",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 37.51
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "WSM",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 189.4
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "FWONK",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 112.64
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ONC",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 449.35
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "GFI",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 40.14
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ACM",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 85.64
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "AAON",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 89.95
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "CLX",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 114.94
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "SNY",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 53.97
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "COMP",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 11.33
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "H",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "entry": 196.36
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "ASST",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 10.52
+    }
+  ]
+}

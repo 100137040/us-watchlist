@@ -1,0 +1,369 @@
+{
+  "2026-12-09": [
+    {
+      "symbol": "MOD",
+      "close": 251.0,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "MSTR",
+      "close": 70.1,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "SNPS",
+      "close": 457.33,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "DIS",
+      "close": 133.17,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "CHWY",
+      "close": 26.38,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "LULU",
+      "close": 99.64,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AVAV",
+      "close": 140.05,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "INSM",
+      "close": 170.26,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ICE",
+      "close": 184.09,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "CMG",
+      "close": 40.8,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AXON",
+      "close": 409.9,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "BMNR",
+      "close": 12.5,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "TDG",
+      "close": 1277.99,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "CASY",
+      "close": 737.91,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "MBX",
+      "close": 80.38,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ARGX",
+      "close": 1191.43,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ROST",
+      "close": 194.99,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "FHN",
+      "close": 21.33,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "DNTH",
+      "close": 98.09,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "NAVN",
+      "close": 33.84,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": true,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "SUNB",
+      "close": 85.19,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "OC",
+      "close": 136.99,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "MDGL",
+      "close": 468.16,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ROIV",
+      "close": 45.8,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "MWH",
+      "close": 28.4,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "VIK",
+      "close": 103.11,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "VKTX",
+      "close": 34.95,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "PL",
+      "close": 11.82,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "IBN",
+      "close": 37.51,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "WSM",
+      "close": 189.4,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "FWONK",
+      "close": 112.64,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "ONC",
+      "close": 449.35,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "GFI",
+      "close": 40.14,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Basic Materials"
+    },
+    {
+      "symbol": "ACM",
+      "close": 85.64,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AAON",
+      "close": 89.95,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "CLX",
+      "close": 114.94,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "SNY",
+      "close": 53.97,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "COMP",
+      "close": 11.33,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "H",
+      "close": 196.36,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "ASST",
+      "close": 10.52,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    }
+  ]
+}
