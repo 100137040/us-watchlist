@@ -93,6 +93,7 @@ def fetch_alpaca_bars(symbols: list[str], start_date: str, end_date: str, chunk_
                 params=params,
                 timeout=30,
             )
+            if r.status_code != 200: print("ALPACA ERROR:", r.status_code, r.text)
             r.raise_for_status()
             payload = r.json()
             for sym, bars in payload.get("bars", {}).items():
