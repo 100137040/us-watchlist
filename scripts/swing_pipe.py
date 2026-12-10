@@ -85,6 +85,8 @@ def fetch_alpaca_bars(symbols: list[str], start_date: str, end_date: str, chunk_
                 "feed": "sip",
                 "limit": 10000,
             }
+            import datetime as _dt
+            params["end"] = min(params["end"], (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(minutes=16)).strftime("%Y-%m-%dT%H:%M:%SZ"))
             if page_token:
                 params["page_token"] = page_token
             r = requests.get(
