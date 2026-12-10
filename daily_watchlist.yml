@@ -1,0 +1,51 @@
+name: Daily US Watchlist Pipeline
+
+on:
+  schedule:
+    # UTC 21:50 월~금 = KST 06:50 화~토 (미국 표준시/서머타임 모두 장 마감 20분 이후)
+    - cron: "50 21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install poppler-utils for House PTR PDF parsing
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: 1. Run Swing Desk & OHLCV pipeline
+        env:
+          APCA_KEY_ID: ${{ secrets.APCA_KEY_ID }}
+          APCA_SECRET: ${{ secrets.APCA_SECRET }}
+        run: python scripts/swing_pipe.py
+
+      - name: 2. Run Congress PTR & SEC 8-K/Financials pipeline
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python scripts/info_pipe.py
+
+      - name: 3. Merge badges & build Gemini Markdown brief
+        run: python scripts/build_brief.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/
+          git diff --staged --quiet || git commit -m "chore: update US watchlist $(date -u +'%Y-%m-%d')"
+          git push

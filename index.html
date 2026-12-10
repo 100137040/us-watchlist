@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>미국 관심종목 · 스윙 데스크 & 의원·공시 대시보드</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --card2: #162033; --line: #334155;
+    --txt: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8;
+    --up: #22c55e; --dn: #ef4444; --warn: #f59e0b; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--txt); line-height: 1.5; }
+  header { background: var(--card2); border-bottom: 1px solid var(--line); padding: 14px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  header h1 { margin: 0; font-size: 18px; letter-spacing: -0.3px; }
+  .meta-bar { font-size: 12px; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; }
+  nav { display: flex; gap: 6px; padding: 10px 20px; background: var(--card2); border-bottom: 1px solid var(--line); overflow-x: auto; }
+  nav button { background: transparent; border: 1px solid var(--line); color: var(--muted); padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; white-space: nowrap; }
+  nav button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+  main { max-width: 1400px; margin: 0 auto; padding: 18px 20px 60px; }
+  .tab { display: none; }
+  .tab.active { display: block; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+  .card .lbl { font-size: 12px; color: var(--muted); }
+  .card .val { font-size: 22px; font-weight: 700; margin-top: 4px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
+  .controls select, .controls input[type="text"], .controls input[type="number"] {
+    background: var(--card); border: 1px solid var(--line); color: var(--txt); padding: 6px 10px; border-radius: 6px; font-size: 13px;
+  }
+  .controls label { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 5px; cursor: pointer; }
+  .btn { background: var(--accent); color: #0f172a; border: none; padding: 6px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 13px; }
+  .btn.sec { background: var(--card); color: var(--txt); border: 1px solid var(--line); }
+  .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  th { background: var(--card2); color: var(--muted); font-weight: 600; position: sticky; top: 0; }
+  tbody tr:hover { background: rgba(56, 189, 248, 0.08); cursor: pointer; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: var(--up); } .dn { color: var(--dn); } .warn { color: var(--warn); }
+  .tag { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-right: 4px; background: #334155; color: var(--txt); }
+  .tag.bo { background: rgba(34,197,94,0.2); color: #86efac; }
+  .tag.fl { background: rgba(56,189,248,0.2); color: #7dd3fc; }
+  .tag.os { background: rgba(245,158,11,0.2); color: #fcd34d; }
+  .tag.ptr { background: rgba(168,85,247,0.25); color: #d8b4fe; }
+  .tag.k8 { background: rgba(239,68,68,0.22); color: #fca5a5; }
+  .grid2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-top: 16px; }
+  @media (max-width: 980px) { .grid2 { grid-template-columns: 1fr; } }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .panel h3 { margin: 0 0 12px; font-size: 15px; display: flex; justify-content: space-between; align-items: center; }
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .form-grid div label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 3px; }
+  .form-grid div input { width: 100%; background: var(--bg); border: 1px solid var(--line); color: var(--txt); padding: 6px 8px; border-radius: 6px; font-size: 13px; }
+  .risk-box { padding: 10px 12px; border-radius: 8px; font-size: 12px; margin-top: 8px; border: 1px solid var(--line); background: var(--card2); }
+  .risk-block { border-color: var(--dn); background: rgba(239,68,68,0.12); color: #fecaca; }
+  .risk-ok { border-color: var(--up); background: rgba(34,197,94,0.1); color: #bbf7d0; }
+  .news-list { list-style: none; padding: 0; margin: 0; font-size: 12px; }
+  .news-list li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .news-list a { color: var(--accent); text-decoration: none; }
+  .empty { padding: 28px; text-align: center; color: var(--muted); font-size: 14px; }
+  .subnav { display: flex; gap: 6px; margin-bottom: 12px; }
+  .subnav button { background: var(--card); border: 1px solid var(--line); color: var(--muted); padding: 5px 12px; border-radius: 6px; cursor: pointer; font-size: 12px; font-weight: 600; }
+  .subnav button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>미국 관심종목 · 스윙 데스크 & 의원·공시 대시보드</h1>
+  <div class="meta-bar" id="metaBar">데이터 불러오는 중...</div>
+</header>
+
+<nav>
+  <button class="active" data-tab="swing">스윙 데스크</button>
+  <button data-tab="ptr">의원 거래 (하원 PTR)</button>
+  <button data-tab="sec">뉴스·공시 (8-K / 분기재무)</button>
+  <button data-tab="tracker">성과 추적</button>
+</nav>
+
+<main>
+  <!-- TAB 1: SWING DESK -->
+  <section id="tab-swing" class="tab active">
+    <div class="cards" id="swingCards"></div>
+    <div class="controls">
+      <select id="fLiquidity">
+        <option value="0">20일 평균 거래대금: 전체</option>
+        <option value="20">$20M 이상</option>
+        <option value="50">$50M 이상</option>
+        <option value="200">$200M 이상</option>
+      </select>
+      <select id="fSetup">
+        <option value="">셋업: 전체</option>
+        <option value="신고가돌파">신고가 돌파</option>
+        <option value="깃발형">깃발형</option>
+        <option value="과매도반등">과매도 반등</option>
+        <option value="거래대금급증">거래대금 급증</option>
+      </select>
+      <select id="fSector"><option value="">섹터: 전체</option></select>
+      <input type="text" id="fSearch" placeholder="티커·기업명 검색" />
+      <label><input type="checkbox" id="fTmOnly" /> 타임머신 통과만 (목표&gt;손절)</label>
+      <label><input type="checkbox" id="fNoAdr" /> ADR 제외</label>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>티커</th><th>셋업</th><th class="num">종가($)</th><th class="num">1일(%)</th>
+            <th class="num">거래대금($M)</th><th class="num">대금배율</th><th class="num">ATR%</th>
+            <th class="num">목표 vs 손절(%)</th><th class="num">기대값(R)</th><th>교차 시그널</th>
+          </tr>
+        </thead>
+        <tbody id="swingTbody"></tbody>
+      </table>
+    </div>
+
+    <div class="grid2" id="detailArea" style="display:none;">
+      <div class="panel">
+        <h3>
+          <span id="detTitle">종목 상세 · 청산 계획 & 타임머신</span>
+          <span id="detBadges"></span>
+        </h3>
+        <div class="form-grid">
+          <div><label>진입가($)</label><input type="number" step="0.01" id="inEntry" /></div>
+          <div><label>손절 ATR 배수</label><input type="number" step="0.1" id="inAtrMul" value="2.0" /></div>
+          <div><label>목표 손익비(R)</label><input type="number" step="0.1" id="inRR" value="2.0" /></div>
+          <div><label>보유 거래일</label><input type="number" id="inHold" value="10" /></div>
+        </div>
+        <div style="display:flex; gap:8px; margin-bottom:12px;">
+          <button class="btn" id="btnRecalc">청산 계획 · 타임머신 재계산 (10,000회)</button>
+          <button class="btn sec" id="btnAddAlert">현재 종가 가격 알림 저장</button>
+        </div>
+        <div id="detSimResult" class="risk-box"></div>
+        <div style="margin-top:14px;">
+          <div style="font-size:12px; color:var(--muted); margin-bottom:6px; font-weight:600;">최근 뉴스 · 공시 · 의원 매수</div>
+          <ul class="news-list" id="detInfoList"></ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>예산 · 리스크 점검 & 가격 알림 (브라우저 저장)</h3>
+        <div class="form-grid">
+          <div><label>계좌 자산($)</label><input type="number" id="cfgEquity" value="50000" /></div>
+          <div><label>1회 위험(%)</label><input type="number" step="0.1" id="cfgRiskPct" value="1.0" /></div>
+          <div><label>최대 포지션(%)</label><input type="number" step="1" id="cfgMaxPos" value="20" /></div>
+          <div><label>최소 손익비(R)</label><input type="number" step="0.1" id="cfgMinRR" value="1.5" /></div>
+        </div>
+        <div id="detRiskBox" class="risk-box"></div>
+        <div style="margin-top:14px;">
+          <div style="font-size:12px; color:var(--muted); margin-bottom:6px; font-weight:600;">저장된 가격 알림</div>
+          <ul class="news-list" id="alertList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: CONGRESS PTR -->
+  <section id="tab-ptr" class="tab">
+    <div class="controls">
+      <select id="ptrParty"><option value="">정당: 전체</option><option value="D">민주당(D)</option><option value="R">공화당(R)</option></select>
+      <select id="ptrType"><option value="">구분: 전체</option><option value="P">매수(P)</option><option value="S">매도(S)</option><option value="SP">일부매도(SP)</option></select>
+      <input type="text" id="ptrSearch" placeholder="의원명·티커 검색" />
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>공시일</th><th>거래일</th><th>의원</th><th>정당</th><th>티커</th><th>구분</th><th>금액 범위</th><th>자산</th><th>원문</th></tr>
+        </thead>
+        <tbody id="ptrTbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 3: SEC & NEWS -->
+  <section id="tab-sec" class="tab">
+    <div class="subnav">
+      <button class="active" data-sub="k8">SEC 8-K 공시 (30일)</button>
+      <button data-sub="fin">분기 재무 Top 100</button>
+    </div>
+    <div id="sub-k8">
+      <div class="controls">
+        <select id="k8Filter">
+          <option value="">항목: 전체</option>
+          <option value="2.02">실적 발표 (2.02)</option>
+          <option value="5.02">임원·이사 변경 (5.02)</option>
+          <option value="1.01">중요 계약 (1.01)</option>
+          <option value="2.01">인수·매각 (2.01)</option>
+        </select>
+        <input type="text" id="k8Search" placeholder="티커·기업명 검색" />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>제출일</th><th>티커</th><th>기업명</th><th>항목</th><th>링크</th></tr></thead>
+          <tbody id="k8Tbody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div id="sub-fin" style="display:none;">
+      <div class="controls">
+        <select id="finSort">
+          <option value="capB">시가총액 순</option>
+          <option value="revYoY">매출 증가율(YoY) 순 (시총 $2B↑)</option>
+          <option value="niYoY">순이익 증가율(YoY) 순 (시총 $2B↑)</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>티커</th><th>기업명</th><th class="num">시총($B)</th><th class="num">매출($M)</th><th class="num">매출 YoY</th><th class="num">순이익($M)</th><th class="num">순이익 YoY</th><th class="num">희석 EPS</th></tr></thead>
+          <tbody id="finTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: TRACKER -->
+  <section id="tab-tracker" class="tab">
+    <div class="cards" id="trackerCards"></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>포착일</th><th>티커</th><th>셋업</th><th>타임머신</th><th class="num">포착가($)</th><th class="num">+1일(%)</th><th class="num">+5일(%)</th><th class="num">+20일(%)</th></tr></thead>
+        <tbody id="trackerTbody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+const state = { meta: null, swing: [], bars: {}, ptr: null, sec: null, tracker: null, selected: null };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+const fmtPct = v => v == null ? "-" : `<span class="${v >= 0 ? 'up' : 'dn'}">${v >= 0 ? '+' : ''}${Number(v).toFixed(2)}%</span>`;
+
+async function getJSON(path) {
+  try {
+    const r = await fetch(path + "?t=" + Date.now());
+    return r.ok ? await r.json() : null;
+  } catch { return null; }
+}
+
+// 탭 전환
+document.querySelectorAll("nav button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+  };
+});
+document.querySelectorAll(".subnav button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".subnav button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("sub-k8").style.display = btn.dataset.sub === "k8" ? "block" : "none";
+    document.getElementById("sub-fin").style.display = btn.dataset.sub === "fin" ? "block" : "none";
+  };
+});
+
+// localStorage 설정 로드/저장
+function loadCfg() {
+  try {
+    const c = JSON.parse(localStorage.getItem("usw-cfg") || "{}");
+    if (c.equity) document.getElementById("cfgEquity").value = c.equity;
+    if (c.riskPct) document.getElementById("cfgRiskPct").value = c.riskPct;
+    if (c.maxPos) document.getElementById("cfgMaxPos").value = c.maxPos;
+    if (c.minRR) document.getElementById("cfgMinRR").value = c.minRR;
+  } catch {}
+}
+function saveCfg() {
+  localStorage.setItem("usw-cfg", JSON.stringify({
+    equity: Number(document.getElementById("cfgEquity").value),
+    riskPct: Number(document.getElementById("cfgRiskPct").value),
+    maxPos: Number(document.getElementById("cfgMaxPos").value),
+    minRR: Number(document.getElementById("cfgMinRR").value),
+  }));
+}
+
+// 브라우저 내 10,000회 타임머신 시뮬레이션 (Mulberry32 PRNG)
+function hashStr(s) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function mulberry32(a) {
+  return function() {
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function runClientTM(sym, entry, stop, target, holdDays) {
+  const b = state.bars[sym];
+  if (!b || b.length < 41 || entry <= stop || target <= entry) return null;
+  const sub = b.slice(-61);
+  const pool = [];
+  for (let i = 1; i < sub.length; i++) {
+    const pc = sub[i - 1][4];
+    pool.push([sub[i][1]/pc - 1, sub[i][2]/pc - 1, sub[i][3]/pc - 1, sub[i][4]/pc - 1]);
+  }
+  const rng = mulberry32(hashStr(`${sym}|${entry}|${stop}|${target}|${holdDays}`));
+  const N = 10000, risk = entry - stop;
+  let win = 0, lose = 0, sumR = 0;
+  for (let s = 0; s < N; s++) {
+    let p = entry, st = 0, ex = entry;
+    for (let d = 0; d < holdDays; d++) {
+      const r = pool[Math.floor(rng() * pool.length)];
+      const op = p * (1 + r[0]), hi = p * (1 + r[1]), lo = p * (1 + r[2]), cl = p * (1 + r[3]);
+      if (op <= stop) { st = -1; ex = op; break; }
+      if (op >= target) { st = 1; ex = op; break; }
+      if (lo <= stop) { st = -1; ex = stop; break; }
+      if (hi >= target) { st = 1; ex = target; break; }
+      p = cl; ex = cl;
+    }
+    if (st === 1) win++; else if (st === -1) lose++;
+    sumR += (ex - entry) / risk;
+  }
+  const pT = +(win / N * 100).toFixed(1), pS = +(lose / N * 100).toFixed(1);
+  return { pTarget: pT, pStop: pS, pOpen: +(100 - pT - pS).toFixed(1), avgR: +(sumR / N).toFixed(3) };
+}
+
+function renderSwing() {
+  const minDv = Number(document.getElementById("fLiquidity").value);
+  const setup = document.getElementById("fSetup").value;
+  const sector = document.getElementById("fSector").value;
+  const q = document.getElementById("fSearch").value.trim().toLowerCase();
+  const tmOnly = document.getElementById("fTmOnly").checked;
+  const noAdr = document.getElementById("fNoAdr").checked;
+
+  let rows = state.swing.filter(it => {
+    if (it.dv20M < minDv) return false;
+    if (setup && !it.setups.includes(setup)) return false;
+    if (sector && it.sector !== sector) return false;
+    if (tmOnly && !(it.tm && it.tm.pass)) return false;
+    if (noAdr && it.isAdr) return false;
+    if (q && !(it.symbol.toLowerCase().includes(q) || it.name.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  if (tmOnly) rows.sort((a, b) => (b.tm.edge - a.tm.edge) || (b.tm.avgR - a.tm.avgR));
+
+  const tb = document.getElementById("swingTbody");
+  if (!rows.length) {
+    tb.innerHTML = `<tr><td colspan="10" class="empty">조건에 맞는 종목이 없습니다. (최초 GitHub Actions 실행 후 데이터가 채워집니다)</td></tr>`;
+    return;
+  }
+  tb.innerHTML = rows.map(it => {
+    const sTags = it.setups.map(s => {
+      const cls = s === "신고가돌파" ? "bo" : s === "깃발형" ? "fl" : s === "과매도반등" ? "os" : "";
+      return `<span class="tag ${cls}">${esc(s)}</span>`;
+    }).join("");
+    const b = it.badges || {};
+    const cTags = [
+      b.ptrBuyCount ? `<span class="tag ptr">의원매수 ${b.ptrBuyCount}</span>` : "",
+      b.k8Count ? `<span class="tag k8">8-K</span>` : "",
+      b.revYoY != null ? `<span class="tag">매출 ${b.revYoY >= 0 ? '+' : ''}${b.revYoY}%</span>` : "",
+    ].join("");
+    const tmStr = it.tm ? `<span class="${it.tm.pass ? 'up' : 'dn'}">${it.tm.pTarget}% / ${it.tm.pStop}%</span>` : "-";
+    const rStr = it.tm ? `<span class="${it.tm.avgR >= 0 ? 'up' : 'dn'}">${it.tm.avgR >= 0 ? '+' : ''}${it.tm.avgR}R</span>` : "-";
+    return `<tr data-sym="${esc(it.symbol)}">
+      <td><strong>${esc(it.symbol)}</strong><div style="font-size:11px;color:var(--muted)">${esc(it.name.slice(0,22))}</div></td>
+      <td>${sTags}</td>
+      <td class="num">${it.close.toFixed(2)}</td>
+      <td class="num">${fmtPct(it.ret1d)}</td>
+      <td class="num">${it.dvM.toFixed(1)}</td>
+      <td class="num">${it.dvRatio.toFixed(2)}x</td>
+      <td class="num">${it.atrPct.toFixed(2)}%</td>
+      <td class="num">${tmStr}</td>
+      <td class="num">${rStr}</td>
+      <td>${cTags || '-'}</td>
+    </tr>`;
+  }).join("");
+
+  tb.querySelectorAll("tr[data-sym]").forEach(tr => {
+    tr.onclick = () => selectStock(tr.dataset.sym);
+  });
+}
+
+function selectStock(sym) {
+  const it = state.swing.find(x => x.symbol === sym);
+  if (!it) return;
+  state.selected = it;
+  document.getElementById("detailArea").style.display = "grid";
+  document.getElementById("detTitle").textContent = `${it.symbol} · ${it.name}`;
+  document.getElementById("inEntry").value = it.close.toFixed(2);
+  document.getElementById("inAtrMul").value = 2.0;
+  document.getElementById("inRR").value = 2.0;
+  document.getElementById("inHold").value = 10;
+
+  const b = it.badges || {};
+  const list = [];
+  (b.ptrBuys || []).forEach(p => list.push(`<li><span class="tag ptr">의원매수</span> ${esc(p.nm)}(${esc(p.pty)}) · ${esc(p.d)} · ${esc(p.amt)}</li>`));
+  (b.k8 || []).forEach(k => list.push(`<li><span class="tag k8">8-K</span> ${esc(k.d)} · <a href="${esc(k.u)}" target="_blank">${esc(k.labels.join(", "))}</a></li>`));
+  (b.news || []).forEach(n => list.push(`<li><a href="${esc(n.link)}" target="_blank">${esc(n.title)}</a></li>`));
+  document.getElementById("detInfoList").innerHTML = list.length ? list.join("") : "<li>최근 7일 공시 및 뉴스 없음</li>";
+
+  recalcPlan();
+  renderAlerts();
+}
+
+function recalcPlan() {
+  const it = state.selected;
+  if (!it) return;
+  saveCfg();
+  const entry = Number(document.getElementById("inEntry").value);
+  const atrMul = Number(document.getElementById("inAtrMul").value);
+  const rr = Number(document.getElementById("inRR").value);
+  const hold = Number(document.getElementById("inHold").value);
+
+  const stop = +(entry * (1 - atrMul * (it.atrPct / 100))).toFixed(2);
+  const riskPerShare = Math.max(entry - stop, 0.01);
+  const target = +(entry + rr * riskPerShare).toFixed(2);
+
+  const tm = runClientTM(it.symbol, entry, stop, target, hold) || it.tm;
+  document.getElementById("detSimResult").innerHTML = `
+    <div><strong>청산 계획:</strong> 진입 $${entry.toFixed(2)} / 손절 <span class="dn">$${stop.toFixed(2)}</span> / 목표 <span class="up">$${target.toFixed(2)}</span> (${hold}거래일)</div>
+    <div style="margin-top:4px;"><strong>타임머신 10,000회:</strong> ${tm ? `목표 먼저 <strong class="up">${tm.pTarget}%</strong> · 손절 먼저 <strong class="dn">${tm.pStop}%</strong> · 미결 ${tm.pOpen}% · 평균 기대값 <strong>${tm.avgR >= 0 ? '+' : ''}${tm.avgR}R</strong>` : '일봉 데이터 부족'}</div>
+  `;
+
+  // 예산 및 리스크 점검
+  const eq = Number(document.getElementById("cfgEquity").value);
+  const riskPct = Number(document.getElementById("cfgRiskPct").value) / 100;
+  const maxPosPct = Number(document.getElementById("cfgMaxPos").value) / 100;
+  const minRR = Number(document.getElementById("cfgMinRR").value);
+
+  const shByRisk = Math.floor((eq * riskPct) / riskPerShare);
+  const shByPos = Math.floor((eq * maxPosPct) / entry);
+  const shares = Math.max(0, Math.min(shByRisk, shByPos));
+  const posAmt = shares * entry;
+
+  const blocks = [], warns = [];
+  if (rr < minRR) blocks.push(`손익비(${rr}R)가 최소 기준(${minRR}R) 미만`);
+  if (shares <= 0) blocks.push("계산된 매수 수량이 0주");
+  if (it.vol20 && shares > it.vol20 * 0.01) warns.push("20일 평균 거래량의 1% 초과 (유동성 주의)");
+  if (atrMul < 0.5) warns.push("손절 폭이 ATR의 0.5배 미만 (노이즈 손절 위험)");
+
+  const rBox = document.getElementById("detRiskBox");
+  rBox.className = "risk-box " + (blocks.length ? "risk-block" : "risk-ok");
+  rBox.innerHTML = `
+    <div><strong>권장 수량:</strong> ${shares.toLocaleString()}주 (약 $${posAmt.toLocaleString(undefined,{maximumFractionDigits:0})} / 계좌 대비 ${(posAmt/Math.max(eq,1)*100).toFixed(1)}%)</div>
+    <div style="margin-top:4px;"><strong>최대 손실액:</strong> $${(shares * riskPerShare).toFixed(0)} (${(shares * riskPerShare / Math.max(eq,1) * 100).toFixed(2)}%)</div>
+    ${blocks.length ? `<div style="margin-top:6px;"><strong>BLOCK:</strong> ${blocks.join(" · ")}</div>` : `<div style="margin-top:6px;"><strong>PASS:</strong> 기본 리스크 한도 통과</div>`}
+    ${warns.length ? `<div class="warn" style="margin-top:4px;"><strong>주의:</strong> ${warns.join(" · ")}</div>` : ""}
+  `;
+}
+
+function renderAlerts() {
+  const alerts = JSON.parse(localStorage.getItem("usw-alerts") || "[]");
+  const ul = document.getElementById("alertList");
+  if (!alerts.length) { ul.innerHTML = "<li>저장된 가격 알림이 없습니다.</li>"; return; }
+  ul.innerHTML = alerts.map((a, idx) => {
+    const cur = state.swing.find(x => x.symbol === a.sym);
+    const diff = cur ? ` (현재 $${cur.close.toFixed(2)}, ${cur.close >= a.price ? '도달/상회' : '하회'})` : "";
+    return `<li><strong>${esc(a.sym)}</strong> 기준 $${a.price.toFixed(2)}${diff} <a href="#" onclick="delAlert(${idx});return false;" style="float:right;color:var(--dn)">삭제</a></li>`;
+  }).join("");
+}
+window.delAlert = idx => {
+  const alerts = JSON.parse(localStorage.getItem("usw-alerts") || "[]");
+  alerts.splice(idx, 1);
+  localStorage.setItem("usw-alerts", JSON.stringify(alerts));
+  renderAlerts();
+};
+
+function renderPtr() {
+  const tb = document.getElementById("ptrTbody");
+  if (!state.ptr || !state.ptr.filings) { tb.innerHTML = `<tr><td colspan="9" class="empty">의원 거래 데이터 없음</td></tr>`; return; }
+  const pty = document.getElementById("ptrParty").value;
+  const ty = document.getElementById("ptrType").value;
+  const q = document.getElementById("ptrSearch").value.trim().toLowerCase();
+
+  const flat = [];
+  for (const f of state.ptr.filings) {
+    if (pty && f.pty !== pty) continue;
+    for (const r of (f.rows || [])) {
+      if (ty && r.ty !== ty) continue;
+      if (q && !(`${f.nm} ${f.nm2} ${r.tk} ${r.a}`.toLowerCase().includes(q))) continue;
+      flat.push({ f, r });
+    }
+  }
+  tb.innerHTML = flat.slice(0, 200).map(({ f, r }) => `<tr>
+    <td>${esc(f.filed)}</td><td>${esc(r.d)}</td><td>${esc(f.nm2 || f.nm)}</td><td>${esc(f.pty || '-')}</td>
+    <td><strong>${esc(r.tk || '-')}</strong></td>
+    <td><span class="tag ${r.ty === 'P' ? 'bo' : 'k8'}">${esc(r.ty)}</span></td>
+    <td>${esc(r.amt)}</td><td>${esc(r.a.slice(0, 38))}</td>
+    <td><a href="${esc(f.url)}" target="_blank" style="color:var(--accent)">PDF</a></td>
+  </tr>`).join("") || `<tr><td colspan="9" class="empty">조건에 맞는 거래 없음</td></tr>`;
+}
+
+function renderSec() {
+  const k8Tb = document.getElementById("k8Tbody");
+  const finTb = document.getElementById("finTbody");
+  if (!state.sec || state.sec.off) {
+    const msg = state.sec?.reason || "SEC_CONTACT 시크릿 설정 후 수집됩니다.";
+    k8Tb.innerHTML = `<tr><td colspan="5" class="empty">${esc(msg)}</td></tr>`;
+    finTb.innerHTML = `<tr><td colspan="8" class="empty">${esc(msg)}</td></tr>`;
+    return;
+  }
+  const itF = document.getElementById("k8Filter").value;
+  const q = document.getElementById("k8Search").value.trim().toLowerCase();
+  const names = state.sec.k8names || {};
+  const k8Rows = (state.sec.k8 || []).filter(k => {
+    if (itF && !(k.it || []).includes(itF)) return false;
+    if (q && !(`${k.s} ${k.nm}`.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  k8Tb.innerHTML = k8Rows.slice(0, 150).map(k => `<tr>
+    <td>${esc(k.d)}</td><td><strong>${esc(k.s)}</strong></td><td>${esc(k.nm.slice(0,32))}</td>
+    <td>${(k.it || []).map(x => `<span class="tag">${esc(x)} ${esc(names[x] || '')}</span>`).join("")}</td>
+    <td><a href="${esc(k.u)}" target="_blank" style="color:var(--accent)">EDGAR</a></td>
+  </tr>`).join("") || `<tr><td colspan="5" class="empty">공시 없음</td></tr>`;
+
+  const sortBy = document.getElementById("finSort").value;
+  let finRows = Object.entries(state.sec.fin?.rows || {}).map(([tk, v]) => ({ tk, ...v }));
+  if (sortBy !== "capB") finRows = finRows.filter(x => x.capB >= 2 && x[sortBy] != null);
+  finRows.sort((a, b) => (b[sortBy] ?? -1e9) - (a[sortBy] ?? -1e9));
+  finTb.innerHTML = finRows.slice(0, 100).map(r => `<tr>
+    <td><strong>${esc(r.tk)}</strong></td><td>${esc(r.nm.slice(0,28))}</td>
+    <td class="num">${r.capB?.toFixed(1) ?? '-'}</td>
+    <td class="num">${r.revM != null ? r.revM.toLocaleString() : '-'}</td>
+    <td class="num">${fmtPct(r.revYoY)}</td>
+    <td class="num">${r.niM != null ? r.niM.toLocaleString() : '-'}</td>
+    <td class="num">${fmtPct(r.niYoY)}</td>
+    <td class="num">${r.eps ?? '-'}</td>
+  </tr>`).join("");
+}
+
+function renderTracker() {
+  const cards = document.getElementById("trackerCards");
+  const tb = document.getElementById("trackerTbody");
+  if (!state.tracker) { tb.innerHTML = `<tr><td colspan="8" class="empty">성과 추적 데이터 없음</td></tr>`; return; }
+  const summ = state.tracker.strategySummary || {};
+  cards.innerHTML = Object.entries(summ).map(([k, v]) => {
+    const d5 = v.d5;
+    return `<div class="card"><div class="lbl">${esc(k)} (+5거래일)</div>
+      <div class="val">${d5 ? `${d5.avgPct >= 0 ? '+' : ''}${d5.avgPct}%` : '집계 중'}</div>
+      <div class="lbl">${d5 ? `승률 ${d5.winRate}% · 표본 ${d5.count}건` : '5거래일 경과 후 표시'}</div></div>`;
+  }).join("") || `<div class="card"><div class="lbl">성과 추적</div><div class="val">누적 중</div><div class="lbl">5거래일 경과 후 전략별 승률 표시</div></div>`;
+
+  const rec = [...(state.tracker.recent || [])].reverse();
+  tb.innerHTML = rec.slice(0, 120).map(r => `<tr>
+    <td>${esc(r.date)}</td><td><strong>${esc(r.symbol)}</strong></td>
+    <td>${(r.setups || []).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</td>
+    <td>${r.tmPass ? '<span class="tag bo">통과</span>' : '-'}</td>
+    <td class="num">${r.entry}</td>
+    <td class="num">${fmtPct(r.ret1d)}</td><td class="num">${fmtPct(r.ret5d)}</td><td class="num">${fmtPct(r.ret20d)}</td>
+  </tr>`).join("") || `<tr><td colspan="8" class="empty">추적 이력 없음</td></tr>`;
+}
+
+async function init() {
+  loadCfg();
+  const [meta, swing, bars, ptr, sec, tracker] = await Promise.all([
+    getJSON("data/meta.json"), getJSON("data/swing.json"), getJSON("data/bars_lite.json"),
+    getJSON("data/ptr.json"), getJSON("data/sec.json"), getJSON("data/tracker.json"),
+  ]);
+  state.meta = meta; state.swing = swing?.items || []; state.bars = bars || {};
+  state.ptr = ptr; state.sec = sec; state.tracker = tracker;
+
+  if (meta) {
+    document.getElementById("metaBar").innerHTML = `
+      <span>기준 거래일: <strong>${esc(meta.asOf)}</strong></span>
+      <span>유니버스: ${meta.universeCount}종목</span>
+      <span>갱신: ${esc(meta.updatedAtUtc)}</span>
+      <a href="data/today_brief.md" target="_blank" style="color:var(--accent)">Gemini 브리핑(MD)</a>`;
+    document.getElementById("swingCards").innerHTML = `
+      <div class="card"><div class="lbl">기준 거래일</div><div class="val">${esc(meta.asOf)}</div></div>
+      <div class="card"><div class="lbl">스캐너 포착</div><div class="val">${meta.scannerCount}종목</div></div>
+      <div class="card"><div class="lbl">타임머신 통과</div><div class="val up">${meta.tmPassCount}종목</div></div>
+      <div class="card"><div class="lbl">최근 120일 하원 PTR</div><div class="val">${ptr?.count ?? 0}건</div></div>`;
+  } else {
+    document.getElementById("metaBar").textContent = "초기 데이터 없음 (GitHub Actions를 1회 실행해 주세요)";
+  }
+
+  const sectors = [...new Set(state.swing.map(x => x.sector))].sort();
+  const selSec = document.getElementById("fSector");
+  sectors.forEach(s => { const o = document.createElement("option"); o.value = s; o.textContent = s; selSec.appendChild(o); });
+
+  ["fLiquidity","fSetup","fSector","fSearch","fTmOnly","fNoAdr"].forEach(id => {
+    document.getElementById(id).addEventListener("input", renderSwing);
+    document.getElementById(id).addEventListener("change", renderSwing);
+  });
+  ["ptrParty","ptrType","ptrSearch"].forEach(id => document.getElementById(id).addEventListener("input", renderPtr));
+  ["k8Filter","k8Search","finSort"].forEach(id => document.getElementById(id).addEventListener("input", renderSec));
+  document.getElementById("btnRecalc").onclick = recalcPlan;
+  ["cfgEquity","cfgRiskPct","cfgMaxPos","cfgMinRR"].forEach(id => document.getElementById(id).addEventListener("change", recalcPlan));
+  document.getElementById("btnAddAlert").onclick = () => {
+    if (!state.selected) return;
+    const alerts = JSON.parse(localStorage.getItem("usw-alerts") || "[]");
+    alerts.push({ sym: state.selected.symbol, price: state.selected.close });
+    localStorage.setItem("usw-alerts", JSON.stringify(alerts));
+    renderAlerts();
+  };
+
+  renderSwing(); renderPtr(); renderSec(); renderTracker();
+}
+init();
+</script>
+</body>
+</html>
