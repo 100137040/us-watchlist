@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-10",
-  "since": "2026-08-12",
-  "count": 120,
+  "asof": "2026-12-11",
+  "since": "2026-08-13",
+  "count": 121,
   "filings": [
     {
       "id": "20037975",
@@ -452,6 +452,17 @@
           "st": ""
         }
       ]
+    },
+    {
+      "id": "9116425",
+      "nm": "Tony Wied",
+      "nm2": "Tony Wied",
+      "dst": "WI08",
+      "pty": "",
+      "filed": "2026-12-04",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+      "scan": true,
+      "rows": []
     },
     {
       "id": "20037961",
