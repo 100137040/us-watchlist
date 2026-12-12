@@ -1,8 +1,108 @@
 {
-  "asof": "2026-12-11",
-  "since": "2026-08-13",
-  "count": 121,
+  "asof": "2026-12-12",
+  "since": "2026-08-14",
+  "count": 124,
   "filings": [
+    {
+      "id": "9116437",
+      "nm": "Rohit Khanna",
+      "nm2": "Rohit Khanna",
+      "dst": "CA17",
+      "pty": "",
+      "filed": "2026-12-10",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+      "scan": true,
+      "rows": []
+    },
+    {
+      "id": "20038015",
+      "nm": "David J. Taylor",
+      "nm2": "David J. Taylor",
+      "dst": "OH02",
+      "pty": "",
+      "filed": "2026-12-10",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "scan": false,
+      "rows": [
+        {
+          "o": "",
+          "a": "AT&T Inc. (T) [ST]",
+          "tk": "T",
+          "at": "ST",
+          "ty": "S",
+          "d": "2026-12-09",
+          "nd": "2026-12-10",
+          "amt": "$1,001 - $15,000",
+          "lo": 1001,
+          "hi": 15000,
+          "st": ""
+        },
+        {
+          "o": "",
+          "a": "AT&T Inc. (T) [ST]",
+          "tk": "T",
+          "at": "ST",
+          "ty": "S",
+          "d": "2026-12-09",
+          "nd": "2026-12-10",
+          "amt": "$1,001 - $15,000",
+          "lo": 1001,
+          "hi": 15000,
+          "st": ""
+        },
+        {
+          "o": "",
+          "a": "JP Morgan Chase & Co. Common",
+          "tk": "",
+          "at": "",
+          "ty": "P",
+          "d": "2026-12-09",
+          "nd": "2026-12-10",
+          "amt": "$1,001 - $15,000",
+          "lo": 1001,
+          "hi": 15000,
+          "st": ""
+        },
+        {
+          "o": "",
+          "a": "JP Morgan Chase & Co. Common",
+          "tk": "",
+          "at": "",
+          "ty": "P",
+          "d": "2026-12-09",
+          "nd": "2026-12-10",
+          "amt": "$1,001 - $15,000",
+          "lo": 1001,
+          "hi": 15000,
+          "st": ""
+        }
+      ]
+    },
+    {
+      "id": "20036867",
+      "nm": "Jake Auchincloss",
+      "nm2": "Jake Auchincloss",
+      "dst": "MA04",
+      "pty": "",
+      "filed": "2026-12-10",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "scan": false,
+      "rows": [
+        {
+          "o": "",
+          "a": "SP State Street Corporation Common",
+          "tk": "",
+          "at": "",
+          "ty": "SP",
+          "d": "2026-11-17",
+          "nd": "2026-11-17",
+          "amt": "$50,001",
+          "lo": 50001,
+          "hi": 50001,
+          "st": ""
+        }
+      ]
+    },
     {
       "id": "20037975",
       "nm": "Steve Cohen",

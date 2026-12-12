@@ -1,68 +1,332 @@
 {
+  "SPCX": [
+    {
+      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 03:35:02 +0000"
+    },
+    {
+      "title": "How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
+      "link": "https://finance.yahoo.com/technology/articles/could-spacex-spcx-change-air-031716052.html?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 03:17:16 +0000"
+    },
+    {
+      "title": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
+      "link": "https://www.thestreet.com/retail/spacex-has-att-verizon-t-mobile-on-their-toes?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 02:17:00 +0000"
+    },
+    {
+      "title": "SpaceX Has Cooled Off Since June: Why Morgan Stanley Still Sees 107% Upside",
+      "link": "https://www.tikr.com/blog/spacex-has-cooled-off-since-june-why-morgan-stanley-still-sees-107-upside?ref=yahoofinance&tlnk=yf-261211-fm6r2c4f&.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 00:53:54 +0000"
+    }
+  ],
+  "META": [
+    {
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 11:05:02 +0000"
+    },
+    {
+      "title": "Is Google's Pain Meta's Gain?",
+      "link": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 23:50:02 +0000"
+    },
+    {
+      "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+      "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:35:39 +0000"
+    },
+    {
+      "title": "Meta Unveils AI That Decodes Brain Scans. Is This Neuroscience’s ChatGPT Moment?",
+      "link": "https://finance.yahoo.com/m/739168eb-6032-3ee6-ac6a-2e69ccdf9ecc/meta-unveils-ai-that-decodes.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:16:00 +0000"
+    }
+  ],
+  "SHOP": [
+    {
+      "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
+      "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 10:03:02 +0000"
+    },
+    {
+      "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 02:19:09 +0000"
+    },
+    {
+      "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 22:13:42 +0000"
+    },
+    {
+      "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+      "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:35:39 +0000"
+    }
+  ],
+  "BAC": [
+    {
+      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
+      "link": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy?",
+      "link": "https://www.tikr.com/blog/trump-the-fed-is-killing-the-market-eight-of-americas-biggest-banks-are-now-in-a-bear-market-time-to-buy?ref=yahoofinance&tlnk=yf-261212-7x9mgvq6&.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 03:22:43 +0000"
+    },
+    {
+      "title": "Bank of America, Citi brace for 10% hit to their Q4",
+      "link": "https://www.thestreet.com/investing/bofa-citi-q4-investment-banking-fees?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 23:17:00 +0000"
+    },
+    {
+      "title": "Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-stock-still-182317622.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 18:23:17 +0000"
+    }
+  ],
+  "CIEN": [
+    {
+      "title": "Ciena's Valuation Multiple Likely to Shrink as Capital Expenditure Peaks in 2028, UBS Says",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ciena-apos-valuation-multiple-likely-202815451.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 20:28:15 +0000"
+    },
+    {
+      "title": "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cienas-q4-adjusted-gross-margin-143500104.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 14:35:00 +0000"
+    },
+    {
+      "title": "Ciena Q4 Earnings Call Highlights AI Demand and Supply Constraints",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ciena-q4-earnings-call-highlights-140000106.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Ciena’s 45% 6-Month Downturn: The 2nd Largest U.S. Bank Predicts 135% Returns in the Next 12 Months",
+      "link": "https://247wallst.com/investing/2026/12/11/cienas-45-6-month-downturn-the-2nd-largest-u-s-bank-predicts-135-returns-in-the-next-12-months/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 13:45:44 +0000"
+    }
+  ],
+  "PDD": [
+    {
+      "title": "Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-sinks-40-7-160700519.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 16:07:00 +0000"
+    },
+    {
+      "title": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+      "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
+      "pubDate": "Sat, 05 Dec 2026 20:01:32 +0000"
+    },
+    {
+      "title": "Investors Heavily Search PDD Holdings Inc. Sponsored ADR (PDD): Here is What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-pdd-holdings-130005971.html?.tsrc=rss",
+      "pubDate": "Fri, 04 Dec 2026 13:00:05 +0000"
+    },
+    {
+      "title": "Is PDD Holdings (PDD) Still Trading At A Discount On Its Q3 2026 Earnings?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pdd-holdings-pdd-still-trading-221410312.html?.tsrc=rss",
+      "pubDate": "Thu, 03 Dec 2026 22:14:10 +0000"
+    }
+  ],
   "INSM": [
+    {
+      "title": "Is Insmed (INSM) Fully Priced With A $175 Cash Offer?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/insmed-insm-fully-priced-175-001848486.html?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 00:18:48 +0000"
+    },
+    {
+      "title": "Insmed (INSM) On Sanofi Deal News And Why Valuation Still Matters",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/insmed-insm-sanofi-deal-news-221457893.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 22:14:57 +0000"
+    },
+    {
+      "title": "Insmed (INSM) Stock Gets Fair Value Trim As Analysts Anchor Views To Sanofi Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/insmed-insm-stock-gets-fair-141302669.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 14:13:02 +0000"
+    },
     {
       "title": "What Needs To Be True To Buy Insmed Stock?",
       "link": "https://www.trefis.com/stock/insm/articles/632371/what-needs-to-be-true-to-buy-insmed-stock/2026-12-09?.tsrc=rss",
       "pubDate": "Wed, 09 Dec 2026 11:38:59 +0000"
-    },
-    {
-      "title": "Insmed Reports Inducement Grants Under NASDAQ Listing Rule 5635(c)(4)",
-      "link": "https://finance.yahoo.com/healthcare/articles/insmed-reports-inducement-grants-under-120000682.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Berenberg downgrades Sanofi to Hold as Insmed deal poses near-term execution risks",
-      "link": "https://finance.yahoo.com/healthcare/articles/berenberg-downgrades-sanofi-hold-insmed-084056899.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:40:56 +0000"
-    },
-    {
-      "title": "3 stats that show where pharma’s money is flowing",
-      "link": "https://www.pharmavoice.com/news/big-pharma-spend-drug-manufacturing-rd-investment/876214/?.tsrc=rss",
-      "pubDate": "Thu, 03 Dec 2026 14:22:36 +0000"
     }
   ],
-  "VKTX": [
+  "LPLA": [
     {
-      "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
-      "link": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 01:26:55 +0000"
+      "title": "LPL Financial (LPLA) Is the Cheapest Stock on Our 23-Hour Trading List. Why?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lpl-financial-lpla-cheapest-stock-020702562.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 02:07:02 +0000"
     },
     {
-      "title": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/10/viking-therapeutics-just-soared-13-is-the-stock-a-smart-buy-for-2027/?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 16:08:01 +0000"
+      "title": "LPL Financial Welcomes Ace Financial Group",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lpl-financial-welcomes-ace-financial-135500568.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 13:55:00 +0000"
     },
     {
-      "title": "Does Viking Stock's Run Make Sense Without Any Sales?",
-      "link": "https://www.trefis.com/stock/vktx/articles/633575/does-viking-stock-s-run-make-sense-without-any-sales/2026-12-10?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 13:08:57 +0000"
+      "title": "LPL Financial Welcomes Gulf Coast Asset Advisors",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lpl-financial-welcomes-gulf-coast-135500219.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 13:55:00 +0000"
     },
     {
-      "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
-      "link": "https://finance.yahoo.com/healthcare/articles/vktx-stock-jumps-13-rumors-124100396.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 12:41:00 +0000"
+      "title": "LPL Research Releases 2027 Outlook: The Long & Winding Road",
+      "link": "https://finance.yahoo.com/economy/articles/lpl-research-releases-2027-outlook-140000884.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000"
     }
   ],
-  "PL": [
+  "EBAY": [
     {
-      "title": "Update: Planet Labs Shares Fall Pre-Bell on Revised Fiscal 2027 Revenue Outlook",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-shares-fall-pre-102757694.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 10:27:57 +0000"
+      "title": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64095878/dan-ives-gamestop-ebay-share-offering?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 20:26:03 +0000"
     },
     {
-      "title": "Planet Labs (PL) Q3 2027 Earnings Call Transcript",
-      "link": "https://www.fool.com/earnings/call-transcripts/2026/12/11/planet-labs-pl-q3-2027-earnings-call-transcript/?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 06:28:14 +0000"
+      "title": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/gme-stock-on-track-for-worst-day-in-18-months-dilution-selloff-follows-fundraising-plan-ives-says-could-force-e-bay-talks/cN58ledR9y6?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 19:44:30 +0000"
     },
     {
-      "title": "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/could-planet-labs-pbc-pl-043052355.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:30:52 +0000"
+      "title": "GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.",
+      "link": "https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-sinks-on-planned.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 18:23:00 +0000"
     },
     {
-      "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
-      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:17:55 +0000"
+      "title": "Shuffle Board: Depop CEO Peter Semple Is Leaving After 8 Years",
+      "link": "https://wwd.com/sourcing-journal/industry-news/shuffle-board-depop-peter-semple-fortna-vera-bradley-1239491640/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 18:19:13 +0000"
+    }
+  ],
+  "ROST": [
+    {
+      "title": "Is TJX Still The Best Way To Own Bargain Brands?",
+      "link": "https://www.trefis.com/stock/tjx/articles/633576/is-tjx-still-the-best-way-to-own-bargain-brands/2026-12-10?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 14:06:28 +0000"
+    },
+    {
+      "title": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-vs-ross-stores-175600719.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 17:56:00 +0000"
+    },
+    {
+      "title": "Is Ross Stores Stock Outperforming the S&P 500?",
+      "link": "https://www.barchart.com/story/news/9189460/is-ross-stores-stock-outperforming-the-s-p-500?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 15:30:56 +0000"
+    },
+    {
+      "title": "5 Big Funds Bought Ross Stores Last Quarter, While 5 Sold. Who’s Right?",
+      "link": "https://www.tikr.com/blog/5-big-funds-bought-ross-stores-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4rm4hj7q&.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 15:39:59 +0000"
+    }
+  ],
+  "CHWY": [
+    {
+      "title": "Chewy (CHWY) Stock Fair Value Edges Higher After Q3 Results And Raised Guidance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/chewy-chwy-stock-fair-value-070945843.html?.tsrc=rss",
+      "pubDate": "Sat, 12 Dec 2026 07:09:45 +0000"
+    },
+    {
+      "title": "Why Chewy Stock Surged This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2026/12/11/why-chewy-stock-surged-this-week/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:58:36 +0000"
+    },
+    {
+      "title": "Chewy Sees Agentic Engine Optimization Converting Better Than Traditional Search",
+      "link": "https://www.mediapost.com/publications/article/420042/chewy-sees-agentic-engine-optimization-converting.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 16:31:15 +0000"
+    },
+    {
+      "title": "Chewy wants its loyalty program to touch all pet owners’ needs",
+      "link": "https://www.customerexperiencedive.com/news/chewy-wants-loyalty-program-touch-all-pet-owners-needs/877090/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 15:47:40 +0000"
+    }
+  ],
+  "BIIB": [
+    {
+      "title": "Is Biogen Stock Outperforming the Nasdaq?",
+      "link": "https://www.barchart.com/story/news/9239871/is-biogen-stock-outperforming-the-nasdaq?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 10:07:18 +0000"
+    },
+    {
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 09:32:09 +0000"
+    },
+    {
+      "title": "Biogen Stock Looks Cheap Only On Adjusted Profits",
+      "link": "https://www.trefis.com/stock/biib/articles/633792/biogen-stock-looks-cheap-only-on-adjusted-profits/2026-12-10?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 17:27:58 +0000"
+    },
+    {
+      "title": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
+      "link": "https://www.pharmavoice.com/news/alnylam-biogen-alum-payer-challenges-amvuttra-alaimo/876745/?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 21:01:42 +0000"
+    }
+  ],
+  "ITT": [
+    {
+      "title": "4 Diversified Operations Stocks to Consider on Promising Industry Trends",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-diversified-operations-stocks-consider-130800252.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 13:08:00 +0000"
+    },
+    {
+      "title": "ITT (ITT) Stock May Be 22% Undervalued Despite Loan Extension",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/itt-itt-stock-may-22-090802112.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 09:08:02 +0000"
+    },
+    {
+      "title": "ITT Inc. (ITT) Hits Fresh High: Is There Still Room to Run?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/itt-inc-itt-hits-fresh-131502205.html?.tsrc=rss",
+      "pubDate": "Fri, 04 Dec 2026 13:15:02 +0000"
+    },
+    {
+      "title": "Reasons Why You Should Consider Investing in ITT Stock Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/reasons-why-consider-investing-itt-133900668.html?.tsrc=rss",
+      "pubDate": "Tue, 01 Dec 2026 13:39:00 +0000"
+    }
+  ],
+  "VIK": [
+    {
+      "title": "Viking Earns Eight Honors in Cruise Critic’s 2026 Best in Cruise Awards",
+      "link": "https://finance.yahoo.com/media-advertising/articles/viking-earns-eight-honors-cruise-130000488.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Is Viking Stock Overpriced Now That Growth Has Slowed?",
+      "link": "https://www.trefis.com/stock/vik/articles/630829/is-viking-stock-overpriced-now-that-growth-has-slowed/2026-12-03?.tsrc=rss",
+      "pubDate": "Thu, 03 Dec 2026 11:19:30 +0000"
+    },
+    {
+      "title": "Viking Takes Delivery of Newest Ocean Ship",
+      "link": "https://finance.yahoo.com/energy/articles/viking-takes-delivery-newest-ocean-213000433.html?.tsrc=rss",
+      "pubDate": "Wed, 25 Nov 2026 21:30:00 +0000"
+    },
+    {
+      "title": "Viking Takes Delivery of Newest River Ship in Europe",
+      "link": "https://finance.yahoo.com/media-advertising/articles/viking-takes-delivery-newest-river-211500935.html?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 21:15:00 +0000"
+    }
+  ],
+  "MFP": [
+    {
+      "title": "Exclusive: Midera CEO sees resilient demand, room for growth after spin-off",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exclusive-midera-ceo-sees-resilient-163143266.html?.tsrc=rss",
+      "pubDate": "Mon, 30 Nov 2026 16:31:43 +0000"
+    },
+    {
+      "title": "Midera Food Processing: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/11/19/midera-food-processing-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "pubDate": "Thu, 19 Nov 2026 23:53:08 +0000"
+    },
+    {
+      "title": "Midera Sustains Double-Digit Organic Order Growth, Raises FY Outlook",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/midera-sustains-double-digit-organic-170849048.html?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 17:08:49 +0000"
+    },
+    {
+      "title": "Midera Food Processing (MFP) Stock Trades At A Discount To Fair Value",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/midera-food-processing-mfp-stock-052733874.html?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 05:27:33 +0000"
     }
   ],
   "SARO": [
@@ -87,114 +351,158 @@
       "pubDate": "Thu, 03 Dec 2026 16:00:02 +0000"
     }
   ],
-  "BIIB": [
+  "LIFE": [
     {
-      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 09:32:09 +0000"
+      "title": "Ethos Reaches One Million Families Protected",
+      "link": "https://finance.yahoo.com/healthcare/articles/ethos-reaches-one-million-families-153000794.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000"
     },
     {
-      "title": "Biogen Stock Looks Cheap Only On Adjusted Profits",
-      "link": "https://www.trefis.com/stock/biib/articles/633792/biogen-stock-looks-cheap-only-on-adjusted-profits/2026-12-10?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 17:27:58 +0000"
+      "title": "Ethos Set to Join the Russell 3000® Index",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ethos-set-join-russell-3000-210600635.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 21:06:00 +0000"
     },
     {
-      "title": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
-      "link": "https://www.pharmavoice.com/news/alnylam-biogen-alum-payer-challenges-amvuttra-alaimo/876745/?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 21:01:42 +0000"
+      "title": "Ethos Nearly Tripled New Policies. What Happened to Revenue per Policy?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ethos-nearly-tripled-policies-happened-224717686.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 22:47:17 +0000"
     },
     {
-      "title": "Biogen pays $101M lease exit to clear way for Plano office sale",
-      "link": "https://finance.yahoo.com/real-estate/articles/biogen-pays-101m-lease-exit-182456484.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 18:24:56 +0000"
+      "title": "Ethos Technologies Shares Rise 3.3% as Strong Quarterly Earnings and Increased Guidance Support Gains",
+      "link": "https://investorshub.advfn.com/market-news/article/40713/ethos-technologies-shares-rise-3-3-as-strong-quarterly-earnings-and-increased-guidance-support-gains?.tsrc=rss",
+      "pubDate": "Wed, 25 Nov 2026 13:16:53 +0000"
     }
   ],
-  "SPHR": [
+  "KRSA": [
     {
-      "title": "Sphere Entertainment (SPHR) Stock Looks Reasonable As Its 333% Five Year Run Continues",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-stock-looks-030950987.html?.tsrc=rss",
-      "pubDate": "Sat, 28 Nov 2026 03:09:50 +0000"
+      "title": "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/korsana-biosciences-krsa-stock-11-180100494.html?.tsrc=rss",
+      "pubDate": "Mon, 23 Nov 2026 18:01:00 +0000"
     },
     {
-      "title": "What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-sphere-entertainment-sphr-said-on-its-q3-earnings-call-2026-11-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "pubDate": "Sun, 08 Nov 2026 23:14:17 +0000"
+      "title": "Korsana Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
+      "link": "https://finance.yahoo.com/healthcare/articles/korsana-biosciences-reports-third-quarter-120000824.html?.tsrc=rss",
+      "pubDate": "Thu, 05 Nov 2026 12:00:00 +0000"
     },
     {
-      "title": "Sphere Entertainment (SPHR) Could Be 25% Below Fair Value After Q3 Beat",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-could-25-161031707.html?.tsrc=rss",
-      "pubDate": "Sat, 07 Nov 2026 16:10:31 +0000"
+      "title": "Korsana Biosciences to Participate in Upcoming Investor Conferences",
+      "link": "https://finance.yahoo.com/healthcare/articles/korsana-biosciences-participate-upcoming-investor-210500067.html?.tsrc=rss",
+      "pubDate": "Mon, 02 Nov 2026 21:05:00 +0000"
     },
     {
-      "title": "Sphere Entertainment (SPHR) Reported $274.26 Million In Q3 Revenue",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-reported-274-211737109.html?.tsrc=rss",
-      "pubDate": "Fri, 06 Nov 2026 21:17:37 +0000"
+      "title": "Can Tenet Healthcare Beat Q3 Earnings on Ambulatory Care Strength?",
+      "link": "https://finance.yahoo.com/healthcare/articles/tenet-healthcare-beat-q3-earnings-155600425.html?.tsrc=rss",
+      "pubDate": "Tue, 27 Oct 2026 15:56:00 +0000"
     }
   ],
-  "NIO": [
+  "WWD": [
     {
-      "title": "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
-      "link": "https://www.tikr.com/blog/nio-is-guiding-q4-revenue-down-as-much-as-15-its-december-19-nio-day-has-to-sell-2027?ref=yahoofinance&tlnk=yf-261210-6j2r3x2j&.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 13:47:06 +0000"
+      "title": "Woodward, Inc. (WWD) Offers a Compelling Investment Story Heading Into 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/woodward-inc-wwd-offers-compelling-182023729.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 18:20:23 +0000"
     },
     {
-      "title": "Can NIO's New Product Pipeline Sustain Its Growth Momentum?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nios-product-pipeline-sustain-growth-142100993.html?.tsrc=rss",
-      "pubDate": "Wed, 09 Dec 2026 14:21:00 +0000"
+      "title": "Zacks.com featured highlights include Cisco, Millicom and Woodward",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-cisco-070900758.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 07:09:00 +0000"
     },
     {
-      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:42:46 +0000"
+      "title": "Woodward (WWD) Stock Looks Fully Priced On Future Cash Flow",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/woodward-wwd-stock-looks-fully-101504313.html?.tsrc=rss",
+      "pubDate": "Fri, 04 Dec 2026 10:15:04 +0000"
     },
     {
-      "title": "Can NIO's AI Transformation Unlock Its Next Phase of Growth?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nios-ai-transformation-unlock-next-124800034.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 12:48:00 +0000"
+      "title": "Are You Looking for a Top Momentum Pick? Why Woodward (WWD) is a Great Choice",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160002977.html?.tsrc=rss",
+      "pubDate": "Thu, 03 Dec 2026 16:00:02 +0000"
     }
   ],
-  "SKYD": [
+  "WHR": [
     {
-      "title": "SKYD Stock Heads For A Green Week: Director Adds Shares As Skydance Inks Deal With ‘Avatar’ Fame James Cameron",
-      "link": "https://stocktwits.com/news-articles/markets/equity/skyd-stock-director-adds-shares-skydance-inks-deal-with-avatar-fame-james-cameron/cN58GNbR9UD?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 06:52:15 +0000"
+      "title": "Learn Why The Bull Case For Whirlpool (WHR) Could Change Following Weak Earnings Outlook",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-whirlpool-171243302.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 17:12:43 +0000"
     },
     {
-      "title": "How Skydance Stock Dodged Today’s Market Selloff",
-      "link": "https://finance.yahoo.com/m/e64a63a8-1018-3082-b813-da6fbd1f4e75/how-skydance-stock-dodged.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000"
+      "title": "Whirlpool (WHR) Laps the Stock Market: Here's Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-laps-stock-market-221502142.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 22:15:02 +0000"
     },
     {
-      "title": "Skydance still planning to cut $6 billion in costs over 3 years, co-CEO Ynon Kreiz says",
-      "link": "https://finance.yahoo.com/markets/stocks/article/skydance-still-planning-to-cut-6-billion-in-costs-over-3-years-co-ceo-ynon-kreiz-says-182136949.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 18:21:36 +0000"
+      "title": "Whirlpool Stock Has Collapsed 66%. These 3 Household Names Offer a Warning for Dividend Investors",
+      "link": "https://247wallst.com/investing/2026/12/07/goldman-sachs-raised-its-dividend-25-this-year-and-still-pays-out-less-than-a-third-of-its-earnings/?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 13:17:00 +0000"
     },
     {
-      "title": "A $13 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-      "link": "https://www.tikr.com/blog/a-13-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261207-g6v6w4v9&.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 15:28:57 +0000"
+      "title": "Whirlpool Stock Is Getting Kicked Out of the S&P MidCap 400",
+      "link": "https://247wallst.com/investing/2026/12/05/whirlpool-stock-is-getting-kicked-out-of-the-sp-midcap-400/?.tsrc=rss",
+      "pubDate": "Sat, 05 Dec 2026 18:02:30 +0000"
     }
   ],
-  "MBX": [
+  "MBGL": [
     {
-      "title": "MBX Biosciences Announces Pricing of Public Offering",
-      "link": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-announces-pricing-public-020900753.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 02:09:00 +0000"
+      "title": "Mobility Global (MBGL): Position Exited on AI Disruption Risks and Used Car Supply Headwinds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mobility-global-mbgl-position-exited-162913299.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 16:29:13 +0000"
     },
     {
-      "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom — And Catapulted 64%. What's Next?",
-      "link": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 21:04:43 +0000"
+      "title": "Mobility Global (MBGL) Is Betting on Recurring Revenue and Proprietary Automotive Data",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mobility-global-mbgl-betting-recurring-204118558.html?.tsrc=rss",
+      "pubDate": "Mon, 30 Nov 2026 20:41:18 +0000"
     },
     {
-      "title": "MBX Stock Soars 64% on Positive Phase I Obesity Drug Study Results",
-      "link": "https://finance.yahoo.com/healthcare/articles/mbx-stock-soars-64-positive-134400619.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 13:44:00 +0000"
+      "title": "Intel Leads A List Of Stocks Winning Over New Hedge Fund Fans",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-leads-list-stocks-winning-154214710.html?.tsrc=rss",
+      "pubDate": "Mon, 23 Nov 2026 15:42:14 +0000"
     },
     {
-      "title": "Why MBX Biosciences Stock Is Up After Positive Obesity Trial Results",
-      "link": "https://finance.yahoo.com/healthcare/articles/why-mbx-biosciences-stock-positive-042549801.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 04:25:49 +0000"
+      "title": "Inside Hinde Group’s Investment Case for Mobility Global (MBGL)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/inside-hinde-group-investment-case-155129281.html?.tsrc=rss",
+      "pubDate": "Thu, 19 Nov 2026 15:51:29 +0000"
+    }
+  ],
+  "HDB": [
+    {
+      "title": "HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-hdb-just-flashed-135501958.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 13:55:01 +0000"
+    },
+    {
+      "title": "HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-limited-hdb-faces-151756723.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 15:17:56 +0000"
+    },
+    {
+      "title": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?",
+      "link": "https://www.tikr.com/blog/9-big-funds-bought-hdfc-bank-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-f29q2cwr&.tsrc=rss",
+      "pubDate": "Sun, 06 Dec 2026 13:35:50 +0000"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Tumble in Wednesday Trading",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154625646.html?.tsrc=rss",
+      "pubDate": "Wed, 25 Nov 2026 15:46:25 +0000"
+    }
+  ],
+  "SOLS": [
+    {
+      "title": "Terminated M&A Deal Creates Temporary Drag on Solstice Advanced Materials (SOLS)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/terminated-m-deal-creates-temporary-143802575.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 14:38:02 +0000"
+    },
+    {
+      "title": "Solstice Advanced Materials Announces $1.0 Billion Increase to Share Repurchase Authorization",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/solstice-advanced-materials-announces-1-213000094.html?.tsrc=rss",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 +0000"
+    },
+    {
+      "title": "Does Solstice Advanced Materials (SOLS) Have the Potential to Rally 30.31% as Wall Street Analysts Expect?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-solstice-advanced-materials-sols-135503133.html?.tsrc=rss",
+      "pubDate": "Mon, 23 Nov 2026 13:55:03 +0000"
+    },
+    {
+      "title": "Was There Any Sign Solstice Stock Would Run?",
+      "link": "https://www.trefis.com/stock/sols/articles/626807/was-there-any-sign-solstice-stock-would-run/2026-11-19?.tsrc=rss",
+      "pubDate": "Thu, 19 Nov 2026 22:28:20 +0000"
     }
   ],
   "ONC": [
@@ -219,158 +527,26 @@
       "pubDate": "Mon, 07 Dec 2026 14:52:00 +0000"
     }
   ],
-  "SLAB": [
+  "BIRK": [
     {
-      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 01:23:50 +0000"
+      "title": "Can Birkenstock Get Back on Track? Analysts Weigh In",
+      "link": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-wall-street-analyst-reactions-innovation-risks-1239492032/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:26:17 +0000"
     },
     {
-      "title": "Silicon Labs (SLAB) Stock Looks Discounted On Its 83% Run",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/silicon-labs-slab-stock-looks-190711912.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 19:07:11 +0000"
+      "title": "Birkenstock's weaker US demand and reliance on one style prompt UBS downgrade",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103432/birkenstock-s-weaker-us-demand-and-reliance-on-one-style-prompt-ubs-downgrade-1103432.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 17:40:00 +0000"
     },
     {
-      "title": "Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
-      "link": "https://finance.yahoo.com/technology/ai/articles/silicon-labs-antmicro-enable-virtual-050100785.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 05:01:00 +0000"
+      "title": "Birkenstock: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/11/birkenstock-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 17:25:03 +0000"
     },
     {
-      "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
-      "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 05:01:00 +0000"
-    }
-  ],
-  "GPI": [
-    {
-      "title": "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-lithia-055100746.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 05:51:00 +0000"
-    },
-    {
-      "title": "Why Is Group 1 Automotive (GPI) Up 0.1% Since Last Earnings Report?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-group-1-automotive-gpi-153015319.html?.tsrc=rss",
-      "pubDate": "Fri, 27 Nov 2026 15:30:15 +0000"
-    },
-    {
-      "title": "Founding Acura Dealership Marks 40th Year with Renovated Gen IV Facility and 20 New Service Bays",
-      "link": "https://finance.yahoo.com/small-business/articles/founding-acura-dealership-marks-40th-130300885.html?.tsrc=rss",
-      "pubDate": "Tue, 17 Nov 2026 13:03:00 +0000"
-    },
-    {
-      "title": "Group 1 Automotive: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.fool.com/earnings/takeaways/2026/11/14/group-1-automotive-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "pubDate": "Sat, 14 Nov 2026 18:20:02 +0000"
-    }
-  ],
-  "AMC": [
-    {
-      "title": "Barco and AMC Theatres Extend Partnership to Bring Laser Projection to Thousands More Theatres",
-      "link": "https://finance.yahoo.com/media-advertising/articles/barco-amc-theatres-extend-partnership-220500015.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 22:05:00 +0000"
-    },
-    {
-      "title": "What Just Happened To AMC Stock?",
-      "link": "https://www.trefis.com/stock/amc/articles/633668/what-just-happened-to-amc-stock/2026-12-10?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 15:07:14 +0000"
-    },
-    {
-      "title": "Why Should AMC Stock Holders Watch This Number?",
-      "link": "https://www.trefis.com/stock/amc/articles/633566/why-should-amc-stock-holders-watch-this-number/2026-12-10?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 13:04:49 +0000"
-    },
-    {
-      "title": "Upstream Adds Scripps, AMC, and A&E to Its Direct Sales Automation Platform for CTV Publishers",
-      "link": "https://finance.yahoo.com/media-advertising/articles/upstream-adds-scripps-amc-e-140000278.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000"
-    }
-  ],
-  "VAC": [
-    {
-      "title": "Marriott Vacations Worldwide CEO Matt Avril on It's NYC Investor Day",
-      "link": "https://finance.yahoo.com/video/marriott-vacations-worldwide-ceo-matt-201649516.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 20:16:49 +0000"
-    },
-    {
-      "title": "Marriott Vacations Has More Than Doubled This Year and Just Raised Its Dividend",
-      "link": "https://247wallst.com/investing/2026/12/10/marriott-vacations-has-more-than-doubled-this-year-and-just-raised-its-dividend/?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 18:47:47 +0000"
-    },
-    {
-      "title": "Marriott Vacations Worldwide CEO Matt Avril Discusses Vacation Ownership Growth",
-      "link": "https://finance.yahoo.com/video/marriott-vacations-worldwide-ceo-matt-171740982.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 17:17:40 +0000"
-    },
-    {
-      "title": "Marriott Vacations Worldwide (VAC) Shares Jumped, What Is Behind The Move?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-vac-shares-042942438.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 04:29:42 +0000"
-    }
-  ],
-  "IBN": [
-    {
-      "title": "AM Best Upgrades Credit Ratings of ICICI Lombard General Insurance Company Limited",
-      "link": "https://finance.yahoo.com/healthcare/articles/am-best-upgrades-credit-ratings-153000942.html?.tsrc=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:30:00 +0000"
-    },
-    {
-      "title": "ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.",
-      "link": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-launched-global-101300274.html?.tsrc=rss",
-      "pubDate": "Wed, 09 Dec 2026 10:13:00 +0000"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-icici-140000928.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "ICICI Life Insurance disbursed over ₹660 crore as loan against traditional polices first seven months of FY2027, up by 21% YoY",
-      "link": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-disbursed-over-085300821.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 08:53:00 +0000"
-    }
-  ],
-  "BMRN": [
-    {
-      "title": "BioMarin (BMRN) Up 16.6% Since Last Earnings Report: Can It Continue?",
-      "link": "https://finance.yahoo.com/healthcare/articles/biomarin-bmrn-16-6-since-153006053.html?.tsrc=rss",
-      "pubDate": "Wed, 02 Dec 2026 15:30:06 +0000"
-    },
-    {
-      "title": "BioMarin: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.fool.com/earnings/takeaways/2026/11/29/biomarin-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "pubDate": "Sun, 29 Nov 2026 22:09:14 +0000"
-    },
-    {
-      "title": "BioMarin (BMRN) Stock Still Looks Like A Bargain After A 24% Jump",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/biomarin-bmrn-stock-still-looks-021259175.html?.tsrc=rss",
-      "pubDate": "Fri, 27 Nov 2026 02:12:59 +0000"
-    },
-    {
-      "title": "BioMarin (BMRN) Stock Is Up 4.8% Today Without Company News",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/biomarin-bmrn-stock-4-8-191517739.html?.tsrc=rss",
-      "pubDate": "Wed, 25 Nov 2026 19:15:17 +0000"
-    }
-  ],
-  "BBIO": [
-    {
-      "title": "3 Reasons to Watch This Outperforming Biotech Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-watch-outperforming-biotech-194140011.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 19:41:40 +0000"
-    },
-    {
-      "title": "BridgeBio Pharma Reports Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
-      "link": "https://finance.yahoo.com/healthcare/articles/bridgebio-pharma-reports-inducement-grants-210100279.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 21:01:00 +0000"
-    },
-    {
-      "title": "Why This Stock Of The Day, A Biotech Star, Is Eyeing A Breakout",
-      "link": "https://finance.yahoo.com/m/bf860619-f15f-3e42-9a78-b45479507693/why-this-stock-of-the-day%2C-a.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 21:47:04 +0000"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Vera Therapeutics, BridgeBio Pharma, Revolution Medicines, Agios Pharmaceuticals and Stoke Therapeutics",
-      "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-vera-064400990.html?.tsrc=rss",
-      "pubDate": "Fri, 27 Nov 2026 06:44:00 +0000"
+      "title": "Birkenstock forecasts slower sales growth despite annual revenue rise",
+      "link": "https://www.retail-insight-network.com/news/birkenstock-forecasts-slower-sales-growth/?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 14:52:24 +0000"
     }
   ],
   "LIND": [
@@ -395,114 +571,268 @@
       "pubDate": "Mon, 30 Nov 2026 20:46:14 +0000"
     }
   ],
-  "JAN": [
+  "BBIO": [
     {
-      "title": "Janus Living: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.fool.com/earnings/takeaways/2026/11/21/janus-living-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "pubDate": "Sat, 21 Nov 2026 22:32:50 +0000"
+      "title": "3 Reasons to Watch This Outperforming Biotech Stock",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-watch-outperforming-biotech-194140011.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 19:41:40 +0000"
     },
     {
-      "title": "Janus Living (JAN) Has Analysts’ Attention. Here’s Why They Like It",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/janus-living-jan-analysts-attention-185216431.html?.tsrc=rss",
-      "pubDate": "Mon, 09 Nov 2026 18:52:16 +0000"
+      "title": "BridgeBio Pharma Reports Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
+      "link": "https://finance.yahoo.com/healthcare/articles/bridgebio-pharma-reports-inducement-grants-210100279.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 21:01:00 +0000"
     },
     {
-      "title": "Janus Living Announces Pricing of Upsized Public Offering of Class A-1 Common Stock",
-      "link": "https://finance.yahoo.com/real-estate/articles/janus-living-announces-pricing-upsized-025200413.html?.tsrc=rss",
-      "pubDate": "Thu, 05 Nov 2026 02:52:00 +0000"
+      "title": "Why This Stock Of The Day, A Biotech Star, Is Eyeing A Breakout",
+      "link": "https://finance.yahoo.com/m/bf860619-f15f-3e42-9a78-b45479507693/why-this-stock-of-the-day%2C-a.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 21:47:04 +0000"
     },
     {
-      "title": "What Janus Living (JAN) Said on Its Q3 Earnings Call",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-janus-living-jan-said-on-its-q3-earnings-call-2026-11-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "pubDate": "Wed, 04 Nov 2026 04:14:10 +0000"
+      "title": "The Zacks Analyst Blog Highlights Vera Therapeutics, BridgeBio Pharma, Revolution Medicines, Agios Pharmaceuticals and Stoke Therapeutics",
+      "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-vera-064400990.html?.tsrc=rss",
+      "pubDate": "Fri, 27 Nov 2026 06:44:00 +0000"
     }
   ],
-  "FRHC": [
+  "CACI": [
     {
-      "title": "S&P Affirms International Credit Ratings of Freedom Holding Corp. and Its Key Subsidiaries",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-affirms-international-credit-ratings-214600773.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 21:46:00 +0000"
+      "title": "CACI Achieves DIFI Certification for TotalGround™ Space Communications Components",
+      "link": "https://finance.yahoo.com/technology/articles/caci-achieves-difi-certification-totalground-211500157.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 21:15:00 +0000"
     },
     {
-      "title": "Large-cap US stocks holding gains as broader market sells off",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 19:56:22 +0000"
+      "title": "Can CACI Stock Repeat Its Last Five Years?",
+      "link": "https://www.trefis.com/stock/caci/articles/632234/can-caci-stock-repeat-its-last-five-years/2026-12-08?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 16:26:41 +0000"
     },
     {
-      "title": "Freedom Holding Is Up 36% in a Year, SEC Fraud Charges and All. An Officer Just Bought $1.6 Million More",
-      "link": "https://www.tikr.com/blog/freedom-holding-is-up-36-in-a-year-sec-fraud-charges-and-all-an-officer-just-bought-1-6-million-more?ref=yahoofinance&tlnk=yf-261210-8j8fcfr5&.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 12:47:13 +0000"
+      "title": "Strong Earnings and Positive FY27 Outlook Drive CACI International’s (CACI) Outperformance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-positive-fy27-outlook-144946328.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 14:49:46 +0000"
     },
     {
-      "title": "CORPWATCH: Kazakhstan’s Freedom Holding shares recover SEC losses as Turlov plays down delisting risk",
-      "link": "https://www.intellinews.com/corpwatch-kazakhstans-freedom-holding-shares-recover-sec-losses-as-turlov-plays-down-delisting-risk/?.tsrc=rss",
-      "pubDate": "Wed, 09 Dec 2026 12:51:12 +0000"
+      "title": "CACI-Developed Electronic Warfare System Earns Aviation Week Laureate Award",
+      "link": "https://finance.yahoo.com/technology/articles/caci-developed-electronic-warfare-system-211500309.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 21:15:00 +0000"
     }
   ],
-  "FEIM": [
+  "SPHR": [
     {
-      "title": "Why Frequency Electronics Stock Soared This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2026/12/10/why-frequency-electronics-stock-soared-this-week/?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:02:15 +0000"
+      "title": "Sphere Entertainment (SPHR) Stock Looks Reasonable As Its 333% Five Year Run Continues",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-stock-looks-030950987.html?.tsrc=rss",
+      "pubDate": "Sat, 28 Nov 2026 03:09:50 +0000"
     },
     {
-      "title": "Why Frequency Electronics Stock Jumped 27.5% Today",
-      "link": "https://www.fool.com/investing/2026/12/10/why-frequency-electronics-stock-jumped-27-5-today/?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 20:57:01 +0000"
+      "title": "What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
+      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-sphere-entertainment-sphr-said-on-its-q3-earnings-call-2026-11-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "pubDate": "Sun, 08 Nov 2026 23:14:17 +0000"
     },
     {
-      "title": "Frequency Electronics Stock Soars 22% After Hours on Record Margins",
-      "link": "https://247wallst.com/investing/2026/12/10/frequency-electronics-stock-soars-22-after-hours-on-record-margins/?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 20:13:17 +0000"
+      "title": "Sphere Entertainment (SPHR) Could Be 25% Below Fair Value After Q3 Beat",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-could-25-161031707.html?.tsrc=rss",
+      "pubDate": "Sat, 07 Nov 2026 16:10:31 +0000"
     },
     {
-      "title": "Why Is Frequency Electronics Stock Trading Higher Thursday?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-frequency-electronics-stock-trading-175127600.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 17:51:27 +0000"
+      "title": "Sphere Entertainment (SPHR) Reported $274.26 Million In Q3 Revenue",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sphere-entertainment-sphr-reported-274-211737109.html?.tsrc=rss",
+      "pubDate": "Fri, 06 Nov 2026 21:17:37 +0000"
     }
   ],
-  "FWONA": [
+  "KOD": [
     {
-      "title": "A $5.9 Billion Fund Dumps These 3 Stocks",
-      "link": "https://www.tikr.com/blog/a-5-9-billion-fund-dumps-these-3-stocks?ref=yahoofinance&tlnk=yf-261118-qvc6gf2j&.tsrc=rss",
-      "pubDate": "Wed, 18 Nov 2026 15:41:12 +0000"
+      "title": "Kodiak Sciences (KOD) Stock Could Look Expensive On Book Value",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kodiak-sciences-kod-stock-could-081047731.html?.tsrc=rss",
+      "pubDate": "Wed, 02 Dec 2026 08:10:47 +0000"
     },
     {
-      "title": "Formula One Group (FWONK) Stock Gets Fair Value Boost On F1 Strength And Analyst Optimism",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwonk-stock-180916032.html?.tsrc=rss",
-      "pubDate": "Tue, 17 Nov 2026 18:09:16 +0000"
+      "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
+      "link": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-announces-recent-business-210000384.html?.tsrc=rss",
+      "pubDate": "Thu, 12 Nov 2026 21:00:00 +0000"
     },
     {
-      "title": "TKO denies talks to acquire Formula 1",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 18:30:31 +0000"
+      "title": "Kodiak Sciences to Present at Three Upcoming Investor Conferences",
+      "link": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-present-three-upcoming-234300773.html?.tsrc=rss",
+      "pubDate": "Wed, 11 Nov 2026 23:43:00 +0000"
     },
     {
-      "title": "Formula One Group (FWON.K) Is Tied To $5.4 Billion Average F1 Team Values",
-      "link": "https://finance.yahoo.com/media-advertising/articles/formula-one-group-fwon-k-010638653.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 01:06:38 +0000"
+      "title": "Kodiak Sciences (KOD) Stock Looks At A Premium On Its Huge 3 Year Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kodiak-sciences-kod-stock-looks-021047451.html?.tsrc=rss",
+      "pubDate": "Tue, 10 Nov 2026 02:10:47 +0000"
     }
   ],
-  "WEN": [
+  "GMED": [
     {
-      "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-breakfast-reset-unlock-200m-173200575.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 17:32:00 +0000"
+      "title": "Reasons to Add Globus Medical Stock to Your Portfolio Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/reasons-add-globus-medical-stock-171100313.html?.tsrc=rss",
+      "pubDate": "Thu, 03 Dec 2026 17:11:00 +0000"
     },
     {
-      "title": "McDonald's rival burger chain seeks sale in Chapter 11 bankruptcy",
-      "link": "https://www.thestreet.com/restaurants/burger-lounge-seeks-sale-in-chapter-11-bankruptcy?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 23:01:52 +0000"
+      "title": "Is Globus Medical (GMED) Reasonable Given Its Future Cash Flow?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/globus-medical-gmed-reasonable-given-001703872.html?.tsrc=rss",
+      "pubDate": "Wed, 02 Dec 2026 00:17:03 +0000"
     },
     {
-      "title": "Wendy's (WEN) Stock May Trade At A Premium Despite A 45% Five Year Slump",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-wen-stock-may-trade-101343434.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 10:13:43 +0000"
+      "title": "Globus Medical Trades at a Steep Discount, BTIG Says",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/globus-medical-trades-steep-discount-145048260.html?.tsrc=rss",
+      "pubDate": "Mon, 30 Nov 2026 14:50:48 +0000"
     },
     {
-      "title": "Celsius vs. Wendy's: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/04/celsius-vs-wendys-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 14:19:31 +0000"
+      "title": "Premarket movers: Microchip, Circle and Globus Medical gain",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-microchip-circle-globus-125153065.html?.tsrc=rss",
+      "pubDate": "Mon, 30 Nov 2026 12:51:53 +0000"
+    }
+  ],
+  "RYTM": [
+    {
+      "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
+      "link": "https://finance.yahoo.com/healthcare/articles/td-cowen-names-under-radar-073428205.html?.tsrc=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:34:28 +0000"
+    },
+    {
+      "title": "Rhythm Pharmaceuticals (RYTM) Stock Looks Pricey As Its Five Year Run Continues",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rhythm-pharmaceuticals-rytm-stock-looks-201504536.html?.tsrc=rss",
+      "pubDate": "Wed, 02 Dec 2026 20:15:04 +0000"
+    },
+    {
+      "title": "Citizens Cuts Rhythm Pharmaceuticals (RYTM) PT, but Its Pipeline Holds Promise",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citizens-cuts-rhythm-pharmaceuticals-rytm-161608774.html?.tsrc=rss",
+      "pubDate": "Wed, 25 Nov 2026 19:16:08 +0000"
+    },
+    {
+      "title": "Rhythm Stock Is Up 32%. Is One Drug Enough?",
+      "link": "https://www.trefis.com/stock/rytm/articles/626176/rhythm-stock-is-up-32-is-one-drug-enough/2026-11-18?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 11:32:39 +0000"
+    }
+  ],
+  "ELAN": [
+    {
+      "title": "Is Elanco Animal Health (ELAN) Undervalued Based On Its Cash Flow?",
+      "link": "https://finance.yahoo.com/healthcare/articles/elanco-animal-health-elan-undervalued-031816825.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 03:18:16 +0000"
+    },
+    {
+      "title": "ADUS or ELAN: Which Is the Better Value Stock Right Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/adus-elan-better-value-stock-154003293.html?.tsrc=rss",
+      "pubDate": "Fri, 20 Nov 2026 15:40:03 +0000"
+    },
+    {
+      "title": "Elanco Announces Inaugural $600 Million Share Repurchase Authorization",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elanco-announces-inaugural-600-million-112700112.html?.tsrc=rss",
+      "pubDate": "Thu, 19 Nov 2026 11:27:00 +0000"
+    },
+    {
+      "title": "Elanco to Participate in Upcoming Investor Conferences",
+      "link": "https://finance.yahoo.com/healthcare/articles/elanco-participate-upcoming-investor-conferences-132200607.html?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 13:22:00 +0000"
+    }
+  ],
+  "BMRN": [
+    {
+      "title": "BioMarin's POMBILITI® (cipaglucosidase alfa-atga) + OPFOLDA® (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease",
+      "link": "https://finance.yahoo.com/healthcare/articles/biomarins-pombiliti-cipaglucosidase-alfa-atga-221500652.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 22:15:00 +0000"
+    },
+    {
+      "title": "BioMarin (BMRN) Up 16.6% Since Last Earnings Report: Can It Continue?",
+      "link": "https://finance.yahoo.com/healthcare/articles/biomarin-bmrn-16-6-since-153006053.html?.tsrc=rss",
+      "pubDate": "Wed, 02 Dec 2026 15:30:06 +0000"
+    },
+    {
+      "title": "BioMarin: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/11/29/biomarin-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "pubDate": "Sun, 29 Nov 2026 22:09:14 +0000"
+    },
+    {
+      "title": "BioMarin (BMRN) Stock Still Looks Like A Bargain After A 24% Jump",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/biomarin-bmrn-stock-still-looks-021259175.html?.tsrc=rss",
+      "pubDate": "Fri, 27 Nov 2026 02:12:59 +0000"
+    }
+  ],
+  "ARMK": [
+    {
+      "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+      "link": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+      "pubDate": "Fri, 11 Dec 2026 16:00:06 +0000"
+    },
+    {
+      "title": "Ingenovis Health Announces Leadership Transition: Bart Kaericher Named Chief Executive Officer; Benjamin Mirtes to Remain on Board of Directors",
+      "link": "https://finance.yahoo.com/healthcare/articles/ingenovis-health-announces-leadership-transition-134800861.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 13:48:00 +0000"
+    },
+    {
+      "title": "Aramark Receives Top Honors in Extel’s Institutional Investor Rankings",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-receives-top-honors-extel-123000214.html?.tsrc=rss",
+      "pubDate": "Wed, 02 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "title": "Aramark to Participate in Upcoming Rothschild & Co. Investor Conference",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aramark-participate-upcoming-rothschild-co-123000643.html?.tsrc=rss",
+      "pubDate": "Tue, 24 Nov 2026 12:30:00 +0000"
+    }
+  ],
+  "IBN": [
+    {
+      "title": "AM Best Upgrades Credit Ratings of ICICI Lombard General Insurance Company Limited",
+      "link": "https://finance.yahoo.com/healthcare/articles/am-best-upgrades-credit-ratings-153000942.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 15:30:00 +0000"
+    },
+    {
+      "title": "ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.",
+      "link": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-launched-global-101300274.html?.tsrc=rss",
+      "pubDate": "Wed, 09 Dec 2026 10:13:00 +0000"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-icici-140000928.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "ICICI Life Insurance disbursed over ₹660 crore as loan against traditional polices first seven months of FY2027, up by 21% YoY",
+      "link": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-disbursed-over-085300821.html?.tsrc=rss",
+      "pubDate": "Mon, 07 Dec 2026 08:53:00 +0000"
+    }
+  ],
+  "AUR": [
+    {
+      "title": "Aurora Innovation (AUR): Hedged Position Gains Despite Share Pullback",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aurora-innovation-aur-hedged-position-175558522.html?.tsrc=rss",
+      "pubDate": "Mon, 23 Nov 2026 17:55:58 +0000"
+    },
+    {
+      "title": "Aurora: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/11/14/aurora-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "pubDate": "Sat, 14 Nov 2026 18:35:02 +0000"
+    },
+    {
+      "title": "Why Aurora Innovation Stock Lagged the Market Last Month",
+      "link": "https://www.fool.com/investing/2026/11/08/why-aurora-innovation-stock-lagged-the-market-last-month/?.tsrc=rss",
+      "pubDate": "Sun, 08 Nov 2026 09:08:45 +0000"
+    },
+    {
+      "title": "GM Is Looking Outside the Company for Its Next CEO",
+      "link": "https://247wallst.com/investing/2026/11/18/gm-is-looking-outside-the-company-for-its-next-ceo/?.tsrc=rss",
+      "pubDate": "Wed, 18 Nov 2026 18:02:27 +0000"
+    }
+  ],
+  "TOP": [
+    {
+      "title": "Is TOP Financial Group (TOP) Overvalued After A 237% Rise?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-financial-group-top-overvalued-091253768.html?.tsrc=rss",
+      "pubDate": "Sat, 14 Nov 2026 09:12:53 +0000"
+    },
+    {
+      "title": "TOP Financial Group Limited Addresses Recent Unusual Fluctuations in Stock Price",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-financial-group-limited-addresses-133000746.html?.tsrc=rss",
+      "pubDate": "Tue, 03 Nov 2026 13:30:00 +0000"
+    },
+    {
+      "title": "TOP Financial Group (TOP) Reports Mixed Earnings, Is Its Premium Valuation Justified?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-financial-group-top-reports-131224034.html?.tsrc=rss",
+      "pubDate": "Sun, 01 Nov 2026 13:12:24 +0000"
+    },
+    {
+      "title": "TOP Financial Group (TOP) Stock Looks Rich Following Its 203% Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-financial-group-top-stock-170624324.html?.tsrc=rss",
+      "pubDate": "Sun, 25 Oct 2026 17:06:24 +0000"
     }
   ],
   "KRYS": [
@@ -527,356 +857,26 @@
       "pubDate": "Tue, 24 Nov 2026 20:30:57 +0000"
     }
   ],
-  "UI": [
+  "RELY": [
     {
-      "title": "The Zacks Analyst Blog Highlights NVIDIA, BILL, Unity Software, Alphabet and Ubiquiti",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-081500309.html?.tsrc=rss",
-      "pubDate": "Wed, 02 Dec 2026 08:15:00 +0000"
+      "title": "Buy 3 Mid-Cap Mobile Payment Stocks to Enhance Portfolio Returns",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-mid-cap-mobile-120100930.html?.tsrc=rss",
+      "pubDate": "Thu, 10 Dec 2026 12:01:00 +0000"
     },
     {
-      "title": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ubiquiti-ui-moves-strong-buy-160003865.html?.tsrc=rss",
-      "pubDate": "Tue, 01 Dec 2026 16:00:03 +0000"
+      "title": "4 Stocks to Grab as Business Services Activity Makes Solid Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-grab-business-services-123700339.html?.tsrc=rss",
+      "pubDate": "Tue, 08 Dec 2026 12:37:00 +0000"
     },
     {
-      "title": "Best Momentum Stock to Buy for December 1st",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stock-buy-december-140000031.html?.tsrc=rss",
-      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000"
+      "title": "Is Remitly Global (RELY) Still Below Fair Value As Earnings And Outlook Improve?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/remitly-global-rely-still-below-051405628.html?.tsrc=rss",
+      "pubDate": "Sun, 06 Dec 2026 05:14:05 +0000"
     },
     {
-      "title": "Ubiquiti Rides on Solid Organic Growth: Should You Buy the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ubiquiti-rides-solid-organic-growth-122500118.html?.tsrc=rss",
-      "pubDate": "Mon, 30 Nov 2026 12:25:00 +0000"
-    }
-  ],
-  "GLUE": [
-    {
-      "title": "Monte Rosa Therapeutics Announces First Patients Enrolled in GEMINI-1, a Phase 2 Study of MRT-8102 in Patients with Gout",
-      "link": "https://finance.yahoo.com/healthcare/articles/monte-rosa-therapeutics-announces-first-120000239.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Monte Rosa Therapeutics Announces Updated Phase 1/2 Data Showing Durable Clinical Benefit with MRT-2359 in Combination with Enzalutamide in Heavily Pretreated AR-Mutant Metastatic Castration-Resistant Prostate Cancer Patients",
-      "link": "https://finance.yahoo.com/healthcare/articles/monte-rosa-therapeutics-announces-updated-120000294.html?.tsrc=rss",
-      "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Why Monte Rosa Therapeutics Stock Slumped Today",
-      "link": "https://www.fool.com/investing/2026/11/27/why-monte-rosa-therapeutics-stock-slumped-today/?.tsrc=rss",
-      "pubDate": "Sat, 28 Nov 2026 00:54:55 +0000"
-    },
-    {
-      "title": "Monte Rosa Therapeutics (GLUE) Stock Fair Value Edges Lower As Analysts Weigh NEK7 Promise And Risk",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/monte-rosa-therapeutics-glue-stock-043201086.html?.tsrc=rss",
-      "pubDate": "Wed, 11 Nov 2026 04:32:01 +0000"
-    }
-  ],
-  "VRDN": [
-    {
-      "title": "Viridian Therapeutics (VRDN) Stock Looks Pricey On Fresh Analyst Coverage",
-      "link": "https://finance.yahoo.com/healthcare/articles/viridian-therapeutics-vrdn-stock-looks-181208345.html?.tsrc=rss",
-      "pubDate": "Thu, 26 Nov 2026 18:12:08 +0000"
-    },
-    {
-      "title": "Viridian Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference",
-      "link": "https://finance.yahoo.com/healthcare/articles/viridian-therapeutics-participate-9th-annual-210100999.html?.tsrc=rss",
-      "pubDate": "Tue, 24 Nov 2026 21:01:00 +0000"
-    },
-    {
-      "title": "Why Viridian Therapeutics (VRDN) Stock Is Up 10.7% Today Without Company News",
-      "link": "https://finance.yahoo.com/healthcare/articles/why-viridian-therapeutics-vrdn-stock-203114609.html?.tsrc=rss",
-      "pubDate": "Tue, 24 Nov 2026 20:31:14 +0000"
-    },
-    {
-      "title": "VRDN Stock Rises 34% in a Month on Lumvoa Launch & Pipeline Progress",
-      "link": "https://finance.yahoo.com/healthcare/articles/vrdn-stock-rises-34-month-132200238.html?.tsrc=rss",
-      "pubDate": "Mon, 23 Nov 2026 13:22:00 +0000"
-    }
-  ],
-  "MATW": [
-    {
-      "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 17:48:10 +0000"
-    },
-    {
-      "title": "Should You Buy MATW for Its Recovery Despite an Earnings Premium?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-matw-recovery-despite-earnings-144900946.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:49:00 +0000"
-    },
-    {
-      "title": "MATW Drops 13.8% in 1 Week as Recovery Risks Persist: Time To Buy?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/matw-drops-13-8-1-144700337.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:47:00 +0000"
-    },
-    {
-      "title": "MATW Raises Its Dividend Again: Can Cash Flow Sustain the Payout?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/matw-raises-dividend-again-cash-144400393.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:44:00 +0000"
-    }
-  ],
-  "TPC": [
-    {
-      "title": "3 Construction Stocks for 2027 as AI Drives Demand for Modular Builds",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-construction-stocks-2027-ai-141700468.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 14:17:00 +0000"
-    },
-    {
-      "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
-      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:17:55 +0000"
-    },
-    {
-      "title": "Verizon confirms billion-dollar takeover of another competitor",
-      "link": "https://www.thestreet.com/retail/verizon-fidium-acquisition-array-spectrum-deal?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 03:47:00 +0000"
-    },
-    {
-      "title": "AT&T CEO Says Elon Musk Will Be ‘Very Aggressive’ in Taking on Telecom Giants, Bets on Fiber to Give His Company an Edge Over Starlink",
-      "link": "https://finance.yahoo.com/technology/articles/t-ceo-says-elon-musk-003007704.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 00:30:07 +0000"
-    }
-  ],
-  "CVI": [
-    {
-      "title": "Is CVR Energy (CVI) Stock Outpacing Its Oils-Energy Peers This Year?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cvr-energy-cvi-stock-outpacing-134004414.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 13:40:04 +0000"
-    },
-    {
-      "title": "Down 46.7% in 4 Weeks, Here's Why CVR (CVI) Looks Ripe for a Turnaround",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/down-46-7-4-weeks-133502285.html?.tsrc=rss",
-      "pubDate": "Thu, 26 Nov 2026 13:35:02 +0000"
-    },
-    {
-      "title": "Carl Icahn Bets 86% of His Portfolio on Two Stocks After $21B Wealth Wipeout",
-      "link": "https://beincrypto.com/carl-icahn-bets-two-energy-stocks/?.tsrc=rss",
-      "pubDate": "Thu, 26 Nov 2026 04:22:00 +0000"
-    },
-    {
-      "title": "Billionaire Carl Icahn Has 86% of His $9.4 Billion Stock Portfolio in Just Two Companies",
-      "link": "https://247wallst.com/investing/2026/11/23/billionaire-carl-icahn-has-86-of-his-9-4-billion-stock-portfolio-in-just-two-companies/?.tsrc=rss",
-      "pubDate": "Mon, 23 Nov 2026 17:54:37 +0000"
-    }
-  ],
-  "XERS": [
-    {
-      "title": "Xeris Biopharma Holdings (XERS) Stock May Still Look Like A Bargain On Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xeris-biopharma-holdings-xers-stock-210733841.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 21:07:33 +0000"
-    },
-    {
-      "title": "Xeris Biopharma Holdings (XERS) Stock May Be Worth More Following Raised Revenue Guidance",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xeris-biopharma-holdings-xers-stock-021809514.html?.tsrc=rss",
-      "pubDate": "Wed, 18 Nov 2026 02:18:09 +0000"
-    },
-    {
-      "title": "XERS, CARL Stocks Hit All-Time Highs Today – Here’s What Analysts Are Saying",
-      "link": "https://stocktwits.com/news-articles/markets/equity/xers-carl-stocks-hit-all-time-highs-today-here-s-what-analysts-are-saying/cNGDx11R99R?.tsrc=rss",
-      "pubDate": "Wed, 11 Nov 2026 18:23:14 +0000"
-    },
-    {
-      "title": "Is Xeris Biopharma Holdings (XERS) Overpriced After Its Q3 Beat And 2026 Outlook Raise?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xeris-biopharma-holdings-xers-overpriced-181301026.html?.tsrc=rss",
-      "pubDate": "Sat, 07 Nov 2026 18:13:01 +0000"
-    }
-  ],
-  "GEO": [
-    {
-      "title": "Here's Why Geo Group (GEO) is a Great Momentum Stock to Buy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-geo-group-geo-160017336.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 16:00:17 +0000"
-    },
-    {
-      "title": "Grab These 4 Stocks With Net Profit Margins to Boost Portfolio Returns",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/grab-4-stocks-net-profit-123900963.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:39:00 +0000"
-    },
-    {
-      "title": "The GEO Group Announces New Management Contract for Aurora ICE Processing Center in Colorado",
-      "link": "https://finance.yahoo.com/small-business/articles/geo-group-announces-management-contract-115500238.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 11:55:00 +0000"
-    },
-    {
-      "title": "GEO Group (GEO) Stock Looks Fully Priced After A 3.5x Run",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/geo-group-geo-stock-looks-032058220.html?.tsrc=rss",
-      "pubDate": "Thu, 03 Dec 2026 03:20:58 +0000"
-    }
-  ],
-  "UPBD": [
-    {
-      "title": "Upbound Group, Inc. Declares Quarterly Cash Dividend of $0.39 for the First Quarter of 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/upbound-group-inc-declares-quarterly-130000789.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Upbound Group (UPBD) Stock Looks Like A Bargain As Its 77% Run Continues",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/upbound-group-upbd-stock-looks-081455263.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 08:14:55 +0000"
-    },
-    {
-      "title": "Chart a Path to Profits with This High-Yield Dividend Stock",
-      "link": "https://www.barchart.com/story/news/9173679/chart-a-path-to-profits-with-this-high-yield-dividend-stock?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 18:40:04 +0000"
-    },
-    {
-      "title": "Is Upbound Group (UPBD) Undervalued On Strong Cash Flow And High End Guidance?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/upbound-group-upbd-undervalued-strong-161108197.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 16:11:08 +0000"
-    }
-  ],
-  "PGNY": [
-    {
-      "title": "Progyny, Inc. (PGNY) Hit a 52 Week High, Can the Run Continue?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/progyny-inc-pgny-hit-52-131506247.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 13:15:06 +0000"
-    },
-    {
-      "title": "5 Stocks With Recent Price Strength Despite a Capricious Wall Street",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-recent-price-strength-123400116.html?.tsrc=rss",
-      "pubDate": "Wed, 25 Nov 2026 12:34:00 +0000"
-    },
-    {
-      "title": "Zacks.com featured highlights include Progyny, Wolverine World Wide, Teradata, Nucor and ConocoPhillips",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-progyny-122000853.html?.tsrc=rss",
-      "pubDate": "Mon, 23 Nov 2026 12:20:00 +0000"
-    },
-    {
-      "title": "Progyny (PGNY) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/progyny-pgny-upgraded-strong-buy-160004525.html?.tsrc=rss",
-      "pubDate": "Thu, 19 Nov 2026 16:00:04 +0000"
-    }
-  ],
-  "PLMR": [
-    {
-      "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/plmr-sustain-underwriting-profitability-amid-144100136.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 14:41:00 +0000"
-    },
-    {
-      "title": "What A Fed Hike Means For Palomar Stock",
-      "link": "https://www.trefis.com/stock/plmr/articles/631889/what-a-fed-hike-means-for-palomar-stock/2026-12-07?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:36:44 +0000"
-    },
-    {
-      "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-palomar-plmr-7-9-153011855.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 15:30:11 +0000"
-    },
-    {
-      "title": "Insurer Tops Alternative Buy Point As Investors Play Defense",
-      "link": "https://finance.yahoo.com/m/21f027a9-f6d5-392c-94e8-0099d15acb81/insurer-tops-alternative-buy.html?.tsrc=rss",
-      "pubDate": "Fri, 20 Nov 2026 18:59:03 +0000"
-    }
-  ],
-  "PRVA": [
-    {
-      "title": "Privia Health (PRVA) Now Trades Above Golden Cross: Time to Buy?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/privia-health-prva-now-trades-135501895.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 13:55:01 +0000"
-    },
-    {
-      "title": "Privia Health Announces $150 Million Share Repurchase Program",
-      "link": "https://finance.yahoo.com/healthcare/articles/privia-health-announces-150-million-133000756.html?.tsrc=rss",
-      "pubDate": "Mon, 07 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "title": "Privia Health Group (PRVA) Stock May Be 36% Undervalued On Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/privia-health-group-prva-stock-141410274.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 14:14:10 +0000"
-    },
-    {
-      "title": "Can Privia Health (PRVA) Run Higher on Rising Earnings Estimates?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/privia-health-prva-run-higher-162002883.html?.tsrc=rss",
-      "pubDate": "Thu, 19 Nov 2026 16:20:02 +0000"
-    }
-  ],
-  "CRAI": [
-    {
-      "title": "Charles River Associates (CRA) to Present at Noble Capital Markets Virtual Conference",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/charles-river-associates-cra-present-133000702.html?.tsrc=rss",
-      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "title": "CRA International: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/05/cra-international-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "pubDate": "Sun, 06 Dec 2026 00:04:57 +0000"
-    },
-    {
-      "title": "CRA International (CRAI) Stock Could Be 30% Undervalued Following Auction Win",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cra-international-crai-stock-could-161358676.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 16:13:58 +0000"
-    },
-    {
-      "title": "Charles River Associates (CRA) to Participate in Upcoming Investor Conferences",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/charles-river-associates-cra-participate-133000685.html?.tsrc=rss",
-      "pubDate": "Tue, 24 Nov 2026 13:30:00 +0000"
-    }
-  ],
-  "GPGI": [
-    {
-      "title": "Is GPGI (GPGI) Reasonably Priced Or Is The Valuation Stretched?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/gpgi-gpgi-reasonably-priced-valuation-061116851.html?.tsrc=rss",
-      "pubDate": "Wed, 02 Dec 2026 06:11:16 +0000"
-    },
-    {
-      "title": "How Profit Outlook Cut Will Impact GPGI Stock Investors",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/profit-outlook-cut-impact-gpgi-230951010.html?.tsrc=rss",
-      "pubDate": "Fri, 06 Nov 2026 23:09:51 +0000"
-    },
-    {
-      "title": "GPGI (GPGI) Q3 2026 Earnings Call Transcript",
-      "link": "https://www.fool.com/earnings/call-transcripts/2026/11/05/gpgi-gpgi-q3-2026-earnings-call-transcript/?.tsrc=rss",
-      "pubDate": "Thu, 05 Nov 2026 18:58:33 +0000"
-    },
-    {
-      "title": "CompoSecure Q3 Earnings Call Highlights",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-composecure-q3-earnings-call-highlights-2026-11-05/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "pubDate": "Thu, 05 Nov 2026 15:14:29 +0000"
-    }
-  ],
-  "IEP": [
-    {
-      "title": "Icahn Enterprises (IEP) Stock May Still Look Like A Bargain On Debt Crisis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-iep-stock-may-101247610.html?.tsrc=rss",
-      "pubDate": "Thu, 10 Dec 2026 10:12:47 +0000"
-    },
-    {
-      "title": "Can Carl Icahn Regain His Billionaire Status? Three Things Have to Go Right",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/carl-icahn-regain-billionaire-status-163008824.html?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 16:30:08 +0000"
-    },
-    {
-      "title": "Carl Icahn Was Worth $26 Billion in 2013. Now He’s No Longer a Billionaire",
-      "link": "https://247wallst.com/investing/2026/12/08/carl-icahn-was-worth-26-billion-in-2013-now-hes-no-longer-a-billionaire/?.tsrc=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:28:27 +0000"
-    },
-    {
-      "title": "Icahn Enterprises (IEP) Takes a Massive Hit as Traders Rethink Bets",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-iep-takes-massive-021151554.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:11:51 +0000"
-    }
-  ],
-  "WB": [
-    {
-      "title": "Surprised By Weibo's Slide? What Investors Missed",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/surprised-weibos-slide-investors-missed-021113883.html?.tsrc=rss",
-      "pubDate": "Fri, 11 Dec 2026 02:11:13 +0000"
-    },
-    {
-      "title": "Weibo (WB) Stock Could Be Trading At A Discount Despite A 79% Slump",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/weibo-wb-stock-could-trading-121248957.html?.tsrc=rss",
-      "pubDate": "Sat, 05 Dec 2026 12:12:48 +0000"
-    },
-    {
-      "title": "Weibo (WB) Stock Sees Fair Value Cut After Analysts Flag Earnings And Ad Weakness",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/weibo-wb-stock-sees-fair-010956372.html?.tsrc=rss",
-      "pubDate": "Fri, 04 Dec 2026 01:09:56 +0000"
-    },
-    {
-      "title": "S&P downgrades Weibo to ’BBB-’ on user engagement and ad revenue headwinds",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-downgrades-weibo-bbb-user-164914630.html?.tsrc=rss",
-      "pubDate": "Tue, 01 Dec 2026 16:49:14 +0000"
+      "title": "Why Is Remitly Global (RELY) Up 8.2% Since Last Earnings Report?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-remitly-global-rely-8-153012112.html?.tsrc=rss",
+      "pubDate": "Fri, 04 Dec 2026 15:30:12 +0000"
     }
   ]
 }

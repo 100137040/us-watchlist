@@ -732,5 +732,368 @@
       "tmPass": false,
       "sector": "Technology"
     }
+  ],
+  "2026-12-11": [
+    {
+      "symbol": "SPCX",
+      "close": 144.76,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "META",
+      "close": 687.34,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "SHOP",
+      "close": 161.28,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "BAC",
+      "close": 45.33,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "CIEN",
+      "close": 243.01,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Utilities"
+    },
+    {
+      "symbol": "PDD",
+      "close": 91.52,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "INSM",
+      "close": 170.09,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "LPLA",
+      "close": 252.71,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "EBAY",
+      "close": 105.62,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "ROST",
+      "close": 190.33,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "CHWY",
+      "close": 26.72,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "BIIB",
+      "close": 301.84,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ITT",
+      "close": 224.82,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "VIK",
+      "close": 101.3,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "MFP",
+      "close": 45.22,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "SARO",
+      "close": 29.08,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "LIFE",
+      "close": 38.32,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "KRSA",
+      "close": 42.19,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "WWD",
+      "close": 366.84,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "WHR",
+      "close": 20.8,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "MBGL",
+      "close": 24.27,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "HDB",
+      "close": 28.59,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "SOLS",
+      "close": 69.79,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "ONC",
+      "close": 445.8,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "BIRK",
+      "close": 25.23,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "LIND",
+      "close": 40.37,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "BBIO",
+      "close": 89.86,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "CACI",
+      "close": 722.9,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "SPHR",
+      "close": 151.81,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "KOD",
+      "close": 118.65,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "GMED",
+      "close": 78.14,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "RYTM",
+      "close": 125.67,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ELAN",
+      "close": 28.11,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "BMRN",
+      "close": 68.09,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ARMK",
+      "close": 58.65,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "IBN",
+      "close": 37.38,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "AUR",
+      "close": 3.42,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "TOP",
+      "close": 17.56,
+      "setups": [
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "KRYS",
+      "close": 353.03,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "RELY",
+      "close": 25.34,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    }
   ]
 }
