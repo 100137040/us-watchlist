@@ -1,39 +1,39 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-15",
   "strategySummary": {
     "신고가돌파": {
       "d1": {
-        "count": 25,
-        "avgPct": -2.46,
-        "winRate": 24.0
+        "count": 31,
+        "avgPct": -2.4,
+        "winRate": 22.6
       }
     },
     "과매도반등": {
       "d1": {
-        "count": 10,
-        "avgPct": -1.31,
-        "winRate": 30.0
+        "count": 17,
+        "avgPct": -1.19,
+        "winRate": 29.4
       }
     },
     "거래대금급증": {
       "d1": {
-        "count": 20,
-        "avgPct": -1.09,
-        "winRate": 35.0
+        "count": 28,
+        "avgPct": -0.28,
+        "winRate": 46.4
       }
     },
     "깃발형": {
       "d1": {
-        "count": 35,
-        "avgPct": -0.81,
-        "winRate": 42.9
+        "count": 55,
+        "avgPct": -0.74,
+        "winRate": 41.8
       }
     },
     "타임머신통과": {
       "d1": {
-        "count": 22,
-        "avgPct": -1.06,
-        "winRate": 31.8
+        "count": 29,
+        "avgPct": -0.76,
+        "winRate": 37.9
       }
     }
   },
@@ -855,7 +855,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 144.76
+      "entry": 144.76,
+      "ret1d": 1.51
     },
     {
       "date": "2026-12-11",
@@ -864,7 +865,8 @@
         "신고가돌파"
       ],
       "tmPass": false,
-      "entry": 687.34
+      "entry": 687.34,
+      "ret1d": -4.1
     },
     {
       "date": "2026-12-11",
@@ -874,7 +876,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 161.28
+      "entry": 161.28,
+      "ret1d": 1.83
     },
     {
       "date": "2026-12-11",
@@ -883,7 +886,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 45.33
+      "entry": 45.33,
+      "ret1d": -2.36
     },
     {
       "date": "2026-12-11",
@@ -892,7 +896,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 243.01
+      "entry": 243.01,
+      "ret1d": 2.86
     },
     {
       "date": "2026-12-11",
@@ -901,7 +906,8 @@
         "신고가돌파"
       ],
       "tmPass": false,
-      "entry": 91.52
+      "entry": 91.52,
+      "ret1d": -5.94
     },
     {
       "date": "2026-12-11",
@@ -910,7 +916,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 170.09
+      "entry": 170.09,
+      "ret1d": 0.22
     },
     {
       "date": "2026-12-11",
@@ -919,7 +926,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 252.71
+      "entry": 252.71,
+      "ret1d": -2.85
     },
     {
       "date": "2026-12-11",
@@ -928,7 +936,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 105.62
+      "entry": 105.62,
+      "ret1d": -1.97
     },
     {
       "date": "2026-12-11",
@@ -937,7 +946,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 190.33
+      "entry": 190.33,
+      "ret1d": 1.38
     },
     {
       "date": "2026-12-11",
@@ -946,7 +956,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 26.72
+      "entry": 26.72,
+      "ret1d": 3.14
     },
     {
       "date": "2026-12-11",
@@ -955,7 +966,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 301.84
+      "entry": 301.84,
+      "ret1d": -0.5
     },
     {
       "date": "2026-12-11",
@@ -964,7 +976,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 224.82
+      "entry": 224.82,
+      "ret1d": -2.76
     },
     {
       "date": "2026-12-11",
@@ -973,7 +986,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 101.3
+      "entry": 101.3,
+      "ret1d": -6.04
     },
     {
       "date": "2026-12-11",
@@ -982,7 +996,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 45.22
+      "entry": 45.22,
+      "ret1d": -0.42
     },
     {
       "date": "2026-12-11",
@@ -991,7 +1006,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 29.08
+      "entry": 29.08,
+      "ret1d": 1.48
     },
     {
       "date": "2026-12-11",
@@ -1000,7 +1016,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 38.32
+      "entry": 38.32,
+      "ret1d": 0.39
     },
     {
       "date": "2026-12-11",
@@ -1009,7 +1026,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 42.19
+      "entry": 42.19,
+      "ret1d": 6.07
     },
     {
       "date": "2026-12-11",
@@ -1018,7 +1036,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 366.84
+      "entry": 366.84,
+      "ret1d": -1.47
     },
     {
       "date": "2026-12-11",
@@ -1027,7 +1046,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 20.8
+      "entry": 20.8,
+      "ret1d": -0.67
     },
     {
       "date": "2026-12-11",
@@ -1036,7 +1056,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 24.27
+      "entry": 24.27,
+      "ret1d": -2.22
     },
     {
       "date": "2026-12-11",
@@ -1045,7 +1066,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 28.59
+      "entry": 28.59,
+      "ret1d": 0.03
     },
     {
       "date": "2026-12-11",
@@ -1054,7 +1076,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 69.79
+      "entry": 69.79,
+      "ret1d": -2.64
     },
     {
       "date": "2026-12-11",
@@ -1063,7 +1086,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 445.8
+      "entry": 445.8,
+      "ret1d": -0.46
     },
     {
       "date": "2026-12-11",
@@ -1072,7 +1096,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 25.23
+      "entry": 25.23,
+      "ret1d": -2.06
     },
     {
       "date": "2026-12-11",
@@ -1081,7 +1106,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 40.37
+      "entry": 40.37,
+      "ret1d": -0.05
     },
     {
       "date": "2026-12-11",
@@ -1090,7 +1116,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 89.86
+      "entry": 89.86,
+      "ret1d": 0.85
     },
     {
       "date": "2026-12-11",
@@ -1099,7 +1126,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 722.9
+      "entry": 722.9,
+      "ret1d": -0.02
     },
     {
       "date": "2026-12-11",
@@ -1108,7 +1136,8 @@
         "신고가돌파"
       ],
       "tmPass": false,
-      "entry": 151.81
+      "entry": 151.81,
+      "ret1d": -4.52
     },
     {
       "date": "2026-12-11",
@@ -1117,7 +1146,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 118.65
+      "entry": 118.65,
+      "ret1d": 0.33
     },
     {
       "date": "2026-12-11",
@@ -1126,7 +1156,8 @@
         "신고가돌파"
       ],
       "tmPass": false,
-      "entry": 78.14
+      "entry": 78.14,
+      "ret1d": -0.2
     },
     {
       "date": "2026-12-11",
@@ -1135,7 +1166,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 125.67
+      "entry": 125.67,
+      "ret1d": 1.66
     },
     {
       "date": "2026-12-11",
@@ -1144,7 +1176,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 28.11
+      "entry": 28.11,
+      "ret1d": -0.53
     },
     {
       "date": "2026-12-11",
@@ -1153,7 +1186,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 68.09
+      "entry": 68.09,
+      "ret1d": 0.26
     },
     {
       "date": "2026-12-11",
@@ -1162,7 +1196,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 58.65
+      "entry": 58.65,
+      "ret1d": -0.43
     },
     {
       "date": "2026-12-11",
@@ -1171,7 +1206,8 @@
         "깃발형"
       ],
       "tmPass": true,
-      "entry": 37.38
+      "entry": 37.38,
+      "ret1d": -0.35
     },
     {
       "date": "2026-12-11",
@@ -1180,7 +1216,8 @@
         "과매도반등"
       ],
       "tmPass": false,
-      "entry": 3.42
+      "entry": 3.42,
+      "ret1d": 1.46
     },
     {
       "date": "2026-12-11",
@@ -1189,7 +1226,8 @@
         "거래대금급증"
       ],
       "tmPass": false,
-      "entry": 17.56
+      "entry": 17.56,
+      "ret1d": -1.42
     },
     {
       "date": "2026-12-11",
@@ -1198,7 +1236,8 @@
         "깃발형"
       ],
       "tmPass": false,
-      "entry": 353.03
+      "entry": 353.03,
+      "ret1d": 0.21
     },
     {
       "date": "2026-12-11",
@@ -1207,7 +1246,368 @@
         "신고가돌파"
       ],
       "tmPass": false,
-      "entry": 25.34
+      "entry": 25.34,
+      "ret1d": -0.04
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "MSFT",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 428.2
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BA",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 151.75
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "MOD",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 253.79
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "INSM",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 170.36
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "KOD",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "entry": 125.48
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "REGN",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 1026.23
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "RLAY",
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "entry": 22.83
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BIIB",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 296.52
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "GME",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 20.87
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "AFL",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 112.55
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "RH",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 58.65
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "KRYS",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 355.76
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "EQH",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 46.7
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "EVRG",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 81.43
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CRBG",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 30.25
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "MIRM",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "entry": 108.0
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "NTNX",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 45.02
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BHF",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 29.94
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "AMBA",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 31.6
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "PLAB",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 19.27
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "WCCB",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 55.95
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BLBD",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 38.49
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "UNF",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 191.14
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "FLO",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 4.01
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "AVA",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 36.58
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CAI",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 16.07
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "ANDG",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 47.37
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CUBI",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 69.1
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "XPRO",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 10.29
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "MCB",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 81.01
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "TKC",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 4.05
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "DCOM",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 33.92
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BCC",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 58.06
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "KOS",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 1.38
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CNO",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 50.16
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "GRFS",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 6.47
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CRC",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 39.58
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "STN",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 89.55
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "CRAI",
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "entry": 232.59
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "NBN",
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "entry": 113.63
     }
   ]
 }

@@ -1095,5 +1095,367 @@
       "tmPass": false,
       "sector": "Consumer Discretionary"
     }
+  ],
+  "2026-12-15": [
+    {
+      "symbol": "MSFT",
+      "close": 428.2,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "BA",
+      "close": 151.75,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "MOD",
+      "close": 253.79,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "INSM",
+      "close": 170.36,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "KOD",
+      "close": 125.48,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "REGN",
+      "close": 1026.23,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "RLAY",
+      "close": 22.83,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "BIIB",
+      "close": 296.52,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "GME",
+      "close": 20.87,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AFL",
+      "close": 112.55,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "RH",
+      "close": 58.65,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "KRYS",
+      "close": 355.76,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "EQH",
+      "close": 46.7,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "EVRG",
+      "close": 81.43,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Utilities"
+    },
+    {
+      "symbol": "CRBG",
+      "close": 30.25,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "MIRM",
+      "close": 108.0,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "NTNX",
+      "close": 45.02,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "BHF",
+      "close": 29.94,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "AMBA",
+      "close": 31.6,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "PLAB",
+      "close": 19.27,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "WCCB",
+      "close": 55.95,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "BLBD",
+      "close": 38.49,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "UNF",
+      "close": 191.14,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "FLO",
+      "close": 4.01,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Staples"
+    },
+    {
+      "symbol": "AVA",
+      "close": 36.58,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Utilities"
+    },
+    {
+      "symbol": "CAI",
+      "close": 16.07,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ANDG",
+      "close": 47.37,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "CUBI",
+      "close": 69.1,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "XPRO",
+      "close": 10.29,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "MCB",
+      "close": 81.01,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "TKC",
+      "close": 4.05,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Telecommunications"
+    },
+    {
+      "symbol": "DCOM",
+      "close": 33.92,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "BCC",
+      "close": 58.06,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "KOS",
+      "close": 1.38,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "CNO",
+      "close": 50.16,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "GRFS",
+      "close": 6.47,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "CRC",
+      "close": 39.58,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "STN",
+      "close": 89.55,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "CRAI",
+      "close": 232.59,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "NBN",
+      "close": 113.63,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    }
   ]
 }

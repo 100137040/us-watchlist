@@ -1,8 +1,33 @@
 {
-  "asof": "2026-12-12",
-  "since": "2026-08-14",
-  "count": 124,
+  "asof": "2026-12-15",
+  "since": "2026-08-17",
+  "count": 125,
   "filings": [
+    {
+      "id": "20037991",
+      "nm": "Nancy Pelosi",
+      "nm2": "Nancy Pelosi",
+      "dst": "CA11",
+      "pty": "",
+      "filed": "2026-12-11",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "scan": false,
+      "rows": [
+        {
+          "o": "",
+          "a": "SP 1635 Chestnut Street [OT]",
+          "tk": "",
+          "at": "OT",
+          "ty": "P",
+          "d": "2026-11-16",
+          "nd": "2026-11-16",
+          "amt": "$1,000,001 -$5,000,000",
+          "lo": 1000001,
+          "hi": 5000000,
+          "st": ""
+        }
+      ]
+    },
     {
       "id": "9116437",
       "nm": "Rohit Khanna",
