@@ -1462,5 +1462,371 @@
       "tmPass": false,
       "sector": "Finance"
     }
+  ],
+  "2026-12-16": [
+    {
+      "symbol": "NVDA",
+      "close": 123.28,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "MSFT",
+      "close": 422.29,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "JPM",
+      "close": 292.01,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "XOM",
+      "close": 146.9,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "BAC",
+      "close": 44.78,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "UBER",
+      "close": 58.3,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "CVX",
+      "close": 192.81,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "BA",
+      "close": 150.52,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "WFC",
+      "close": 74.24,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "C",
+      "close": 105.46,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "MS",
+      "close": 161.36,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "JBL",
+      "close": 287.42,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "LSCC",
+      "close": 170.5,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "INSM",
+      "close": 169.9,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "MPC",
+      "close": 340.47,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "ADBE",
+      "close": 201.28,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "FFIV",
+      "close": 436.95,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Telecommunications"
+    },
+    {
+      "symbol": "COP",
+      "close": 123.54,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "MOD",
+      "close": 253.09,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AMT",
+      "close": 195.61,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Real Estate"
+    },
+    {
+      "symbol": "ALKS",
+      "close": 67.91,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "ORKA",
+      "close": 121.75,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "BNY",
+      "close": 135.38,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "FICO",
+      "close": 658.01,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "HAL",
+      "close": 27.68,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "CRTO",
+      "close": 26.52,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "tmPass": true,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "AKAM",
+      "close": 110.35,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "BIIB",
+      "close": 298.86,
+      "setups": [
+        "깃발형"
+      ],
+      "tmPass": true,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "IRDM",
+      "close": 48.46,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "symbol": "SLB",
+      "close": 41.9,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "HBAN",
+      "close": 12.84,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "PNC",
+      "close": 191.48,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "XENE",
+      "close": 52.86,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "FITB",
+      "close": 45.03,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "GH",
+      "close": 175.28,
+      "setups": [
+        "신고가돌파"
+      ],
+      "tmPass": false,
+      "sector": "Health Care"
+    },
+    {
+      "symbol": "TFC",
+      "close": 40.81,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "USB",
+      "close": 50.74,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    },
+    {
+      "symbol": "PPL",
+      "close": 32.43,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Utilities"
+    },
+    {
+      "symbol": "ETR",
+      "close": 101.07,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Utilities"
+    },
+    {
+      "symbol": "MET",
+      "close": 85.99,
+      "setups": [
+        "과매도반등"
+      ],
+      "tmPass": false,
+      "sector": "Finance"
+    }
   ]
 }

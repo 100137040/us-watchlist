@@ -1,42 +1,168 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "items": [
     {
-      "date": "2026-12-15",
-      "symbol": "ORCL",
-      "name": "Oracle Corporation Common Stock",
+      "date": "2026-12-16",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation Common Stock",
       "sector": "Technology",
-      "industry": "Computer Software: Prepackaged Software",
+      "industry": "Semiconductors",
       "isAdr": false,
-      "marketCapB": 327.64,
-      "close": 108.32,
-      "ret1d": 9.86,
-      "ret20d": -9.04,
-      "dvM": 10686.6,
-      "dv20M": 3419.8,
-      "dvRatio": 3.12,
-      "vol20": 32894775,
-      "atrPct": 5.73,
-      "rsi14": 49.6,
-      "ibs": 0.77,
+      "marketCapB": 2953.44,
+      "close": 123.28,
+      "ret1d": 3.41,
+      "ret20d": -20.7,
+      "dvM": 38067.0,
+      "dv20M": 47814.5,
+      "dvRatio": 0.8,
+      "vol20": 333824134,
+      "atrPct": 5.8,
+      "rsi14": 33.1,
+      "ibs": 0.81,
       "setups": [
-        "거래대금급증"
+        "과매도반등"
       ],
-      "refPrice": 108.32,
+      "refPrice": 123.28,
       "plan": {
-        "entry": 108.32,
-        "stop": 95.91,
-        "target": 133.14,
+        "entry": 123.28,
+        "stop": 108.98,
+        "target": 151.88,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 9.2,
-        "pStop": 50.3,
-        "pOpen": 40.6,
-        "edge": -41.1,
-        "avgR": -0.243,
+        "pTarget": 10.4,
+        "pStop": 66.8,
+        "pOpen": 22.8,
+        "edge": -56.4,
+        "avgR": -0.508,
         "pass": false,
-        "avgRangePct": 5.06
+        "avgRangePct": 3.95
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 103.2,
+        "niYoY": 104.6,
+        "news": [
+          {
+            "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+            "link": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:21:54 +0000"
+          },
+          {
+            "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
+            "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-down-nearly-50-from-its-high-history-says-a-usd10-000-investment-made-now-could-be-worth-this-much-by-2027/?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 01:38:01 +0000"
+          },
+          {
+            "title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
+            "link": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 01:20:02 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "sector": "Technology",
+      "industry": "Computer Software: Prepackaged Software",
+      "isAdr": false,
+      "marketCapB": 3132.89,
+      "close": 422.29,
+      "ret1d": 0.0,
+      "ret20d": -16.58,
+      "dvM": 13132.4,
+      "dv20M": 13095.4,
+      "dvRatio": 1.0,
+      "vol20": 27719731,
+      "atrPct": 3.38,
+      "rsi14": 27.9,
+      "ibs": 0.47,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 422.29,
+      "plan": {
+        "entry": 422.29,
+        "stop": 393.75,
+        "target": 479.37,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 2.6,
+        "pStop": 40.8,
+        "pOpen": 56.6,
+        "edge": -38.1,
+        "avgR": -0.3,
+        "pass": false,
+        "avgRangePct": 2.6
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 18.8,
+        "niYoY": 32.0,
+        "news": [
+          {
+            "title": "Cybersecurity experts say don't panic about recent AI announcements",
+            "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 18:52:51 +0000"
+          },
+          {
+            "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+            "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 20:37:48 +0000"
+          },
+          {
+            "title": "Energy watchdog Ofgem targeted by cyber attack",
+            "link": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 20:15:40 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "JPM",
+      "name": "JP Morgan Chase & Co. Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 774.85,
+      "close": 292.01,
+      "ret1d": 0.55,
+      "ret20d": -11.5,
+      "dvM": 3218.2,
+      "dv20M": 2556.2,
+      "dvRatio": 1.26,
+      "vol20": 8184313,
+      "atrPct": 2.38,
+      "rsi14": 25.9,
+      "ibs": 0.93,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 292.01,
+      "plan": {
+        "entry": 292.01,
+        "stop": 278.12,
+        "target": 319.79,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.5,
+        "pStop": 46.4,
+        "pOpen": 52.1,
+        "edge": -44.9,
+        "avgR": -0.397,
+        "pass": false,
+        "avgRangePct": 1.97
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -44,71 +170,730 @@
         "k8Count": 1,
         "k8": [
           {
-            "d": "2026-12-14",
+            "d": "2026-12-15",
             "labels": [
-              "실적 발표",
               "기타 중요 사건"
             ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm"
+            "u": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/0001193125-26-497514-index.htm"
           }
         ],
-        "revYoY": 29.6,
-        "niYoY": 62.6,
+        "revYoY": null,
+        "niYoY": 6.3,
         "news": [
           {
-            "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-            "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 08:56:14 +0000"
+            "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
+            "link": "https://www.ibtimes.com/justice-department-five-banks-political-religious-debanking-3810983?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:43:02 +0000"
           },
           {
-            "title": "Oracle (ORCL) Gets 10% Boost. What Fueled The Rally?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-gets-10-boost-053645962.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 05:36:45 +0000"
+            "title": "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-risks-jpmorgan-chase-jpm-231808631.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:18:08 +0000"
           },
           {
-            "title": "What Oracle Bears Saw Before The Fall",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-bears-saw-fall-051110609.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 05:11:10 +0000"
+            "title": "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
+            "link": "https://247wallst.com/personal-finance/2026/12/16/dave-ramsey-warns-about-sports-betting-as-jpmorgan-report-links-legalization-to-25-higher-bankruptcy-risk/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:07:03 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation Common Stock",
+      "sector": "Energy",
+      "industry": "Integrated oil Companies",
+      "isAdr": false,
+      "marketCapB": 598.34,
+      "close": 146.9,
+      "ret1d": 0.18,
+      "ret20d": -12.15,
+      "dvM": 3000.6,
+      "dv20M": 2220.6,
+      "dvRatio": 1.35,
+      "vol20": 13956087,
+      "atrPct": 2.32,
+      "rsi14": 25.5,
+      "ibs": 0.65,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 146.9,
+      "plan": {
+        "entry": 146.9,
+        "stop": 140.08,
+        "target": 160.54,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 4.4,
+        "pStop": 41.8,
+        "pOpen": 53.8,
+        "edge": -37.4,
+        "avgR": -0.156,
+        "pass": false,
+        "avgRangePct": 2.0
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 32.7,
+        "niYoY": 104.2,
+        "news": [
+          {
+            "title": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-2030-plan-reason-012000669.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 01:20:00 +0000"
+          },
+          {
+            "title": "3 ETFs That Hold ExxonMobil In Very Different Ways",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 18:12:51 +0000"
+          },
+          {
+            "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html?.tsrc=rss",
+            "pubDate": "Fri, 11 Dec 2026 20:19:37 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "BAC",
+      "name": "Bank of America Corporation Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 308.89,
+      "close": 44.78,
+      "ret1d": 1.29,
+      "ret20d": -9.43,
+      "dvM": 2734.7,
+      "dv20M": 2047.3,
+      "dvRatio": 1.34,
+      "vol20": 43510054,
+      "atrPct": 2.31,
+      "rsi14": 28.2,
+      "ibs": 0.89,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 44.78,
+      "plan": {
+        "entry": 44.78,
+        "stop": 42.71,
+        "target": 48.92,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.9,
+        "pStop": 59.2,
+        "pOpen": 40.0,
+        "edge": -58.3,
+        "avgR": -0.673,
+        "pass": false,
+        "avgRangePct": 2.08
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 3.2,
+        "niYoY": -16.8,
+        "news": [
+          {
+            "title": "Bank of America Declares Preferred Stock Dividends Payable in January and February 2027",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-declares-preferred-stock-211500017.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:15:00 +0000"
+          },
+          {
+            "title": "Bank of America gives $500,000 to Nature & Culture Museum campaign",
+            "link": "https://www.jsonline.com/story/money/real-estate/commercial/2026/12/16/bank-of-america-gives-500000-to-nature-culture-museum-campaign/93263883007/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 18:18:55 +0000"
+          },
+          {
+            "title": "BofA Sees 50% Upside in Disney Stock With a Street-High $195 Target",
+            "link": "https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 17:43:43 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "UBER",
+      "name": "Uber Technologies Inc. Common Stock",
+      "sector": "Consumer Discretionary",
+      "industry": "Business Services",
+      "isAdr": false,
+      "marketCapB": 119.02,
+      "close": 58.3,
+      "ret1d": 1.2,
+      "ret20d": -15.27,
+      "dvM": 2359.0,
+      "dv20M": 1361.4,
+      "dvRatio": 1.73,
+      "vol20": 21387321,
+      "atrPct": 3.31,
+      "rsi14": 26.6,
+      "ibs": 0.83,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 58.3,
+      "plan": {
+        "entry": 58.3,
+        "stop": 54.45,
+        "target": 66.0,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.8,
+        "pStop": 42.2,
+        "pOpen": 56.0,
+        "edge": -40.4,
+        "avgR": -0.362,
+        "pass": false,
+        "avgRangePct": 2.91
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 9.6,
+        "niYoY": -92.3,
+        "news": [
+          {
+            "title": "5 Stocks I'm Most Excited to Own in 2027",
+            "link": "https://www.fool.com/investing/2026/12/16/5-stocks-im-most-excited-to-own-in-2027/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:50:02 +0000"
+          },
+          {
+            "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:21:09 +0000"
+          },
+          {
+            "title": "Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry?",
+            "link": "https://www.fool.com/investing/2026/12/16/uber-s-co-founder-just-called-toast-an-abusive-food-tech-company-should-investors-worry/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:12:22 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CVX",
+      "name": "Chevron Corporation Common Stock",
+      "sector": "Energy",
+      "industry": "Integrated oil Companies",
+      "isAdr": false,
+      "marketCapB": 378.56,
+      "close": 192.81,
+      "ret1d": 0.73,
+      "ret20d": -10.79,
+      "dvM": 2059.9,
+      "dv20M": 1700.6,
+      "dvRatio": 1.21,
+      "vol20": 8171114,
+      "atrPct": 2.23,
+      "rsi14": 27.1,
+      "ibs": 0.91,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 192.81,
+      "plan": {
+        "entry": 192.81,
+        "stop": 184.21,
+        "target": 210.01,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 5.4,
+        "pStop": 39.1,
+        "pOpen": 55.6,
+        "edge": -33.7,
+        "avgR": -0.083,
+        "pass": false,
+        "avgRangePct": 1.9
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 35.4,
+        "niYoY": 180.4,
+        "news": [
+          {
+            "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
+            "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:31:55 +0000"
+          },
+          {
+            "title": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
+            "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m&.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:15:14 +0000"
+          },
+          {
+            "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
+            "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 17:30:51 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "BA",
+      "name": "Boeing Company (The) Common Stock",
+      "sector": "Industrials",
+      "industry": "Aerospace",
+      "isAdr": false,
+      "marketCapB": 119.29,
+      "close": 150.52,
+      "ret1d": 0.23,
+      "ret20d": -8.17,
+      "dvM": 1780.7,
+      "dv20M": 1202.7,
+      "dvRatio": 1.48,
+      "vol20": 7435791,
+      "atrPct": 3.23,
+      "rsi14": 29.6,
+      "ibs": 0.91,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 150.52,
+      "plan": {
+        "entry": 150.52,
+        "stop": 140.79,
+        "target": 169.98,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.1,
+        "pStop": 49.0,
+        "pOpen": 49.9,
+        "edge": -47.9,
+        "avgR": -0.413,
+        "pass": false,
+        "avgRangePct": 2.87
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 3.9,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-boeing-ba-based-194742464.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:47:42 +0000"
+          },
+          {
+            "title": "How to Play Boeing Stock as 777X Engine Woes Drag On",
+            "link": "https://www.barchart.com/story/news/9316178/how-to-play-boeing-stock-as-777x-engine-woes-drag-on?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:14:06 +0000"
+          },
+          {
+            "title": "Trump Says China Ordered 250 Boeing Jets. Boeing Stock Hit a 52-Week Low Anyway",
+            "link": "https://247wallst.com/investing/2026/12/16/trump-says-china-ordered-250-boeing-jets-boeing-stock-hit-a-52-week-low-anyway/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:01:13 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 222.86,
+      "close": 74.24,
+      "ret1d": 1.38,
+      "ret20d": -10.22,
+      "dvM": 1726.4,
+      "dv20M": 961.5,
+      "dvRatio": 1.8,
+      "vol20": 12148512,
+      "atrPct": 2.67,
+      "rsi14": 28.7,
+      "ibs": 0.96,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 74.24,
+      "plan": {
+        "entry": 74.24,
+        "stop": 70.28,
+        "target": 82.16,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.1,
+        "pStop": 39.6,
+        "pOpen": 59.4,
+        "edge": -38.5,
+        "avgR": -0.305,
+        "pass": false,
+        "avgRangePct": 2.3
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": null,
+        "niYoY": 6.5,
+        "news": [
+          {
+            "title": "Wells Fargo (WFC) Outperforms Broader Market: What You Need to Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-wfc-outperforms-broader-214505257.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:45:05 +0000"
+          },
+          {
+            "title": "Does Wells Fargo (WFC) Look Cheap As Excess Returns Outrun Cyber Costs?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/does-wells-fargo-wfc-look-160830604.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 16:08:30 +0000"
+          },
+          {
+            "title": "Visa Is Up 20% in a Year. Wells Fargo Sees Another 16%",
+            "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-wells-fargo-sees-another-16?ref=yahoofinance&tlnk=yf-261216-49pp3wxp&.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 13:44:19 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "C",
+      "name": "Citigroup Inc. Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 174.54,
+      "close": 105.46,
+      "ret1d": 1.12,
+      "ret20d": -12.07,
+      "dvM": 1722.4,
+      "dv20M": 1345.8,
+      "dvRatio": 1.28,
+      "vol20": 11860470,
+      "atrPct": 2.81,
+      "rsi14": 29.1,
+      "ibs": 0.78,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 105.46,
+      "plan": {
+        "entry": 105.46,
+        "stop": 99.53,
+        "target": 117.32,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.7,
+        "pStop": 53.7,
+        "pOpen": 45.6,
+        "edge": -53.0,
+        "avgR": -0.488,
+        "pass": false,
+        "avgRangePct": 2.5
+      },
+      "badges": {
+        "ptrBuyCount": 2,
+        "ptrBuys": [
+          {
+            "nm": "Harriet Hageman",
+            "pty": "",
+            "d": "2026-04-29",
+            "amt": "$1,001 - $15,000"
+          },
+          {
+            "nm": "Harriet Hageman",
+            "pty": "",
+            "d": "2026-04-21",
+            "amt": "$1,001 - $15,000"
+          }
+        ],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-10",
+            "labels": [
+              "임원·이사 변경"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/0001104659-26-136290-index.htm"
+          }
+        ],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Citigroup (C) Gains But Lags Market: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-c-gains-lags-market-214503678.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:45:03 +0000"
+          },
+          {
+            "title": "Citi’s compliance chief is leaving next year",
+            "link": "https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 17:24:55 +0000"
+          },
+          {
+            "title": "Why Citi Sees Better Days Ahead for Procter & Gamble, More Consumer Staples",
+            "link": "https://finance.yahoo.com/m/feee3170-ee3b-35f8-ad54-80137410a3a9/why-citi-sees-better-days.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 17:07:00 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "MS",
+      "name": "Morgan Stanley Common Stock",
+      "sector": "Finance",
+      "industry": "Investment Bankers/Brokers/Service",
+      "isAdr": false,
+      "marketCapB": 252.53,
+      "close": 161.36,
+      "ret1d": 1.97,
+      "ret20d": -12.08,
+      "dvM": 1389.7,
+      "dv20M": 1146.1,
+      "dvRatio": 1.21,
+      "vol20": 6771157,
+      "atrPct": 2.6,
+      "rsi14": 35.3,
+      "ibs": 0.84,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 161.36,
+      "plan": {
+        "entry": 161.36,
+        "stop": 152.98,
+        "target": 178.12,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 4.0,
+        "pStop": 59.6,
+        "pOpen": 36.4,
+        "edge": -55.5,
+        "avgR": -0.444,
+        "pass": false,
+        "avgRangePct": 2.54
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": null,
+        "niYoY": 6.5,
+        "news": [
+          {
+            "title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
+            "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 01:17:00 +0000"
+          },
+          {
+            "title": "Did Wealth Expansion Just Shift Morgan Stanley Stock's Investment Narrative?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/did-wealth-expansion-just-shift-231945422.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:19:45 +0000"
+          },
+          {
+            "title": "Morgan Stanley's latest call puts new spin on Fed outlook",
+            "link": "https://www.thestreet.com/fed/morgan-stanley-latest-call-puts-new-spin-on-the-fed-outlook?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 22:33:00 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "JBL",
+      "name": "Jabil Inc. Common Stock",
+      "sector": "Technology",
+      "industry": "Electrical Products",
+      "isAdr": false,
+      "marketCapB": 29.48,
+      "close": 287.42,
+      "ret1d": 20.99,
+      "ret20d": 17.98,
+      "dvM": 1350.1,
+      "dv20M": 281.5,
+      "dvRatio": 4.8,
+      "vol20": 1173405,
+      "atrPct": 4.5,
+      "rsi14": 65.4,
+      "ibs": 0.77,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "refPrice": 287.42,
+      "plan": {
+        "entry": 287.42,
+        "stop": 261.57,
+        "target": 339.12,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 16.7,
+        "pStop": 48.6,
+        "pOpen": 34.7,
+        "edge": -32.0,
+        "avgR": 0.02,
+        "pass": false,
+        "avgRangePct": 4.37
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-16",
+            "labels": [
+              "실적 발표"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm"
+          }
+        ],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+            "link": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:57:59 +0000"
+          },
+          {
+            "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+            "link": "https://finance.yahoo.com/m/e999557f-a5f6-3cae-af7d-848b9a30732f/nvidia%2C-micron%2C-ge-vernova%2C.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:33:00 +0000"
+          },
+          {
+            "title": "Celestica (TSX:CLS) Is Back In The Spotlight, What Has Investors Looking Closer?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/celestica-tsx-cls-back-spotlight-211211729.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:12:11 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor Corporation Common Stock",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "isAdr": false,
+      "marketCapB": 24.25,
+      "close": 170.5,
+      "ret1d": 8.47,
+      "ret20d": 55.28,
+      "dvM": 1164.2,
+      "dv20M": 571.9,
+      "dvRatio": 2.04,
+      "vol20": 4257297,
+      "atrPct": 7.04,
+      "rsi14": 75.2,
+      "ibs": 0.74,
+      "setups": [
+        "신고가돌파"
+      ],
+      "refPrice": 170.5,
+      "plan": {
+        "entry": 170.5,
+        "stop": 146.5,
+        "target": 218.5,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 23.6,
+        "pStop": 29.1,
+        "pOpen": 47.3,
+        "edge": -5.6,
+        "avgR": 0.405,
+        "pass": false,
+        "avgRangePct": 5.83
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 118.3,
+        "niYoY": 301.1,
+        "news": [
+          {
+            "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
+            "link": "https://www.fool.com/investing/2026/12/16/this-hidden-semiconductor-stock-keeps-rallying-higher-while-the-market-falls/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 20:37:02 +0000"
+          },
+          {
+            "title": "Is Buying Lattice Stock At Its High A Mistake?",
+            "link": "https://www.trefis.com/stock/lscc/articles/635332/is-buying-lattice-stock-at-its-high-a-mistake/2026-12-16?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 12:45:48 +0000"
+          },
+          {
+            "title": "5 stocks poised to gain from data center post-quantum cryptography upgrades",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-poised-gain-data-122619343.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 12:26:19 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
       "symbol": "INSM",
       "name": "Insmed Incorporated Common Stock",
       "sector": "Health Care",
       "industry": "Biotechnology: Pharmaceutical Preparations",
       "isAdr": false,
-      "marketCapB": 37.34,
-      "close": 170.2,
-      "ret1d": -0.16,
-      "ret20d": 38.51,
-      "dvM": 959.3,
-      "dv20M": 1851.5,
-      "dvRatio": 0.52,
-      "vol20": 11155321,
+      "marketCapB": 37.28,
+      "close": 169.9,
+      "ret1d": -0.18,
+      "ret20d": 39.42,
+      "dvM": 1100.5,
+      "dv20M": 1885.7,
+      "dvRatio": 0.58,
+      "vol20": 11325463,
       "atrPct": 0.28,
-      "rsi14": 80.4,
-      "ibs": 0.0,
+      "rsi14": 79.3,
+      "ibs": 0.07,
       "setups": [
         "깃발형"
       ],
-      "refPrice": 170.84,
+      "refPrice": 170.77,
       "plan": {
-        "entry": 170.2,
-        "stop": 169.25,
-        "target": 172.1,
+        "entry": 169.9,
+        "stop": 168.95,
+        "target": 171.8,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 20.4,
-        "pStop": 79.6,
+        "pTarget": 20.5,
+        "pStop": 79.5,
         "pOpen": 0.0,
-        "edge": -59.1,
-        "avgR": 0.342,
+        "edge": -58.9,
+        "avgR": 0.257,
         "pass": false,
-        "avgRangePct": 3.39
+        "avgRangePct": 3.34
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -137,114 +922,167 @@
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "MOD",
-      "name": "Modexus Solutions Inc. Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Auto Parts:O.E.M.",
+      "date": "2026-12-16",
+      "symbol": "MPC",
+      "name": "Marathon Petroleum Corporation Common Stock",
+      "sector": "Energy",
+      "industry": "Integrated oil Companies",
       "isAdr": false,
-      "marketCapB": 13.47,
-      "close": 253.2,
-      "ret1d": 0.1,
-      "ret20d": 93.95,
-      "dvM": 784.8,
-      "dv20M": 984.9,
-      "dvRatio": 0.8,
-      "vol20": 4770885,
-      "atrPct": 5.71,
-      "rsi14": 81.9,
-      "ibs": 0.0,
+      "marketCapB": 92.68,
+      "close": 340.47,
+      "ret1d": 1.54,
+      "ret20d": -13.94,
+      "dvM": 1077.7,
+      "dv20M": 1031.7,
+      "dvRatio": 1.04,
+      "vol20": 2855047,
+      "atrPct": 3.7,
+      "rsi14": 33.4,
+      "ibs": 0.94,
       "setups": [
-        "깃발형"
+        "과매도반등"
       ],
-      "refPrice": 254.36,
+      "refPrice": 340.47,
       "plan": {
-        "entry": 253.2,
-        "stop": 224.3,
-        "target": 311.0,
+        "entry": 340.47,
+        "stop": 315.24,
+        "target": 390.93,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 32.3,
-        "pStop": 46.0,
-        "pOpen": 21.7,
-        "edge": -13.7,
-        "avgR": 0.59,
+        "pTarget": 5.8,
+        "pStop": 45.6,
+        "pOpen": 48.6,
+        "edge": -39.8,
+        "avgR": -0.192,
         "pass": false,
-        "avgRangePct": 6.15
+        "avgRangePct": 3.87
       },
       "badges": {
         "ptrBuyCount": 0,
         "ptrBuys": [],
-        "k8Count": 1,
-        "k8": [
-          {
-            "d": "2026-12-09",
-            "labels": [
-              "중요 계약 체결",
-              "임원·이사 변경",
-              "기타 중요 사건"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm"
-          }
-        ],
-        "revYoY": 34.6,
-        "niYoY": -32.4,
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 61.0,
+        "niYoY": 443.6,
         "news": [
           {
-            "title": "Is Modexus Stock Really Expensive?",
-            "link": "https://www.trefis.com/stock/mod/articles/634855/is-modexus-stock-really-expensive/2026-12-15?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 13:54:40 +0000"
+            "title": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
+            "link": "https://www.offshore-technology.com/news/cvr-energy-acquires-two-marathon-refineries/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 10:12:13 +0000"
           },
           {
-            "title": "Modexus Just Gained 139% in a Month on Samsung’s $267.35 Cash Offer. Take Profits, or Hold for the Close?",
-            "link": "https://www.tikr.com/blog/modexus-just-gained-139-in-a-month-on-samsungs-267-35-cash-offer-take-profits-or-hold-for-the-close?ref=yahoofinance&tlnk=yf-261214-xm8vw922&.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 18:30:03 +0000"
+            "title": "CVR Energy Completes Transformative Acquisition of St. Paul Park and Mandan Refineries and Related Marketing Business From Marathon Petroleum",
+            "link": "https://finance.yahoo.com/energy/articles/cvr-energy-completes-transformative-acquisition-212100302.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 21:21:00 +0000"
           },
           {
-            "title": "Samsung Electronics (KOSE:A005930) Could Be 61% Undervalued On $15b Modexus Talks",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-could-160703186.html?.tsrc=rss",
-            "pubDate": "Sat, 12 Dec 2026 16:07:03 +0000"
+            "title": "Marathon Petroleum Corp & MPLX LP Complete Divestiture of Minnesota and North Dakota Refineries and Related Midstream Assets",
+            "link": "https://finance.yahoo.com/energy/articles/marathon-petroleum-corp-mplx-lp-211500370.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 21:15:00 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "symbol": "ADBE",
+      "name": "Adobe Inc. Common Stock",
+      "sector": "Technology",
+      "industry": "Computer Software: Prepackaged Software",
+      "isAdr": false,
+      "marketCapB": 78.34,
+      "close": 201.28,
+      "ret1d": 1.59,
+      "ret20d": -14.55,
+      "dvM": 1064.7,
+      "dv20M": 1190.0,
+      "dvRatio": 0.89,
+      "vol20": 5521389,
+      "atrPct": 4.23,
+      "rsi14": 33.3,
+      "ibs": 0.92,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 201.28,
+      "plan": {
+        "entry": 201.28,
+        "stop": 184.25,
+        "target": 235.34,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.6,
+        "pStop": 36.2,
+        "pOpen": 62.2,
+        "edge": -34.6,
+        "avgR": -0.282,
+        "pass": false,
+        "avgRangePct": 3.38
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 12.9,
+        "niYoY": 3.1,
+        "news": [
+          {
+            "title": "Adobe (ADBE) Unveils Personal AI Agent Tools For Brands",
+            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-unveils-personal-ai-001750185.html?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 00:17:50 +0000"
+          },
+          {
+            "title": "Adobe’s (ADBE) Q4 Print Makes it Hard to Justify a Bullish Stance",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-q4-print-makes-212400510.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:24:00 +0000"
+          },
+          {
+            "title": "Is Adobe Stock a Buy Under $200?",
+            "link": "https://247wallst.com/investing/2026/12/16/is-adobe-stock-a-buy-under-200/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 18:06:51 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
       "symbol": "FFIV",
       "name": "F5 Inc. Common Stock",
       "sector": "Telecommunications",
       "industry": "Computer Communications Equipment",
       "isAdr": false,
-      "marketCapB": 23.39,
-      "close": 410.68,
-      "ret1d": 4.18,
-      "ret20d": 34.79,
-      "dvM": 533.2,
-      "dv20M": 426.9,
-      "dvRatio": 1.25,
-      "vol20": 1159734,
-      "atrPct": 5.84,
-      "rsi14": 64.6,
-      "ibs": 0.89,
+      "marketCapB": 24.88,
+      "close": 436.95,
+      "ret1d": 6.4,
+      "ret20d": 43.19,
+      "dvM": 987.1,
+      "dv20M": 443.7,
+      "dvRatio": 2.22,
+      "vol20": 1192304,
+      "atrPct": 5.87,
+      "rsi14": 70.3,
+      "ibs": 0.65,
       "setups": [
-        "깃발형"
+        "신고가돌파"
       ],
-      "refPrice": 414.91,
+      "refPrice": 436.95,
       "plan": {
-        "entry": 410.68,
-        "stop": 362.75,
-        "target": 506.54,
+        "entry": 436.95,
+        "stop": 385.66,
+        "target": 539.53,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 8.3,
-        "pStop": 25.1,
-        "pOpen": 66.7,
-        "edge": -16.8,
-        "avgR": 0.044,
+        "pTarget": 9.5,
+        "pStop": 24.2,
+        "pOpen": 66.3,
+        "edge": -14.8,
+        "avgR": 0.114,
         "pass": false,
-        "avgRangePct": 4.13
+        "avgRangePct": 4.2
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -273,182 +1111,231 @@
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "CASY",
-      "name": "Casey's General Stores Inc. Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Retail-Auto Dealers and Gas Stations",
-      "isAdr": false,
-      "marketCapB": 28.23,
-      "close": 765.0,
-      "ret1d": 1.0,
-      "ret20d": 8.4,
-      "dvM": 519.0,
-      "dv20M": 318.1,
-      "dvRatio": 1.63,
-      "vol20": 446730,
-      "atrPct": 3.08,
-      "rsi14": 72.2,
-      "ibs": 0.9,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 765.0,
-      "plan": {
-        "entry": 765.0,
-        "stop": 717.85,
-        "target": 859.3,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 10.3,
-        "pStop": 13.2,
-        "pOpen": 76.5,
-        "edge": -2.9,
-        "avgR": 0.623,
-        "pass": false,
-        "avgRangePct": 2.76
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 2,
-        "k8": [
-          {
-            "d": "2026-12-15",
-            "labels": [
-              "5.04"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027677/0001999371-26-027677-index.htm"
-          },
-          {
-            "d": "2026-12-10",
-            "labels": [
-              "5.04"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027429/0001999371-26-027429-index.htm"
-          }
-        ],
-        "revYoY": 30.5,
-        "niYoY": 6.9,
-        "news": [
-          {
-            "title": "Casey's General Stores (CASY) Employees Lose 401 K Access After Cyberattack",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/caseys-general-stores-casy-employees-210824717.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:08:24 +0000"
-          },
-          {
-            "title": "What Would It Take To Lift Casey's Stock?",
-            "link": "https://www.trefis.com/stock/casy/articles/634923/what-would-it-take-to-lift-casey-s-stock/2026-12-15?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 12:09:02 +0000"
-          },
-          {
-            "title": "How Bad Would Fewer Gallons Be For Casey's Stock?",
-            "link": "https://www.trefis.com/stock/casy/articles/634639/how-bad-would-fewer-gallons-be-for-casey-s-stock/2026-12-14?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 16:12:36 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "HAL",
-      "name": "Halliburton Company Common Stock",
+      "date": "2026-12-16",
+      "symbol": "COP",
+      "name": "ConocoPhillips Common Stock",
       "sector": "Energy",
-      "industry": "Oilfield Services/Equipment",
+      "industry": "Integrated oil Companies",
       "isAdr": false,
-      "marketCapB": 22.32,
-      "close": 26.97,
-      "ret1d": 0.67,
-      "ret20d": -17.02,
-      "dvM": 470.1,
-      "dv20M": 302.7,
-      "dvRatio": 1.55,
-      "vol20": 9824072,
-      "atrPct": 3.89,
-      "rsi14": 25.2,
-      "ibs": 0.73,
+      "marketCapB": 146.04,
+      "close": 123.54,
+      "ret1d": 0.41,
+      "ret20d": -11.43,
+      "dvM": 947.0,
+      "dv20M": 896.9,
+      "dvRatio": 1.06,
+      "vol20": 6675491,
+      "atrPct": 2.66,
+      "rsi14": 28.9,
+      "ibs": 0.81,
       "setups": [
         "과매도반등"
       ],
-      "refPrice": 26.97,
+      "refPrice": 123.54,
       "plan": {
-        "entry": 26.97,
-        "stop": 24.87,
-        "target": 31.17,
+        "entry": 123.54,
+        "stop": 116.96,
+        "target": 136.7,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 0.8,
-        "pStop": 39.3,
-        "pOpen": 59.9,
-        "edge": -38.5,
-        "avgR": -0.332,
+        "pTarget": 6.9,
+        "pStop": 35.3,
+        "pOpen": 57.7,
+        "edge": -28.4,
+        "avgR": 0.008,
         "pass": false,
-        "avgRangePct": 2.9
+        "avgRangePct": 2.37
       },
       "badges": {
         "ptrBuyCount": 0,
         "ptrBuys": [],
         "k8Count": 0,
         "k8": [],
-        "revYoY": 1.8,
-        "niYoY": 2216.7,
+        "revYoY": 29.0,
+        "niYoY": 131.8,
         "news": [
           {
-            "title": "How Lower Oil Prices Will Impact Halliburton Stock Investors",
-            "link": "https://finance.yahoo.com/energy/articles/lower-oil-prices-impact-halliburton-001405497.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 00:14:05 +0000"
+            "title": "XOM, CVX, COP Stocks Recover Overnight After Crude’s Sharp Weekly Drop: This Analyst Trims Targets But Keeps Buy Ratings",
+            "link": "https://stocktwits.com/news-articles/markets/equity/xom-cvx-cop-stocks-recover-overnight-after-crude-s-sharp-weekly-drop-this-analyst-trims-targets-but-keeps-buy-ratings/cN5vgwjR9CR?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 01:46:48 +0000"
           },
           {
-            "title": "Halliburton Hits a 52-Week Low: Is It Time to Buy or Hold the Stock?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hits-52-week-low-152500027.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 15:25:00 +0000"
+            "title": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-stock-sinks-market-220002948.html?.tsrc=rss",
+            "pubDate": "Fri, 11 Dec 2026 22:00:02 +0000"
           },
           {
-            "title": "Halliburton Fourth Quarter 2026 Earnings Conference Call",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-fourth-quarter-2026-earnings-224500519.html?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 22:45:00 +0000"
+            "title": "ConocoPhillips, Exxon Mobil Among Energy Stocks Favored as Oil Momentum Cools, Morgan Stanley Says",
+            "link": "https://finance.yahoo.com/energy/articles/conocophillips-exxon-mobil-among-energy-162019526.html?.tsrc=rss",
+            "pubDate": "Fri, 11 Dec 2026 16:20:19 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "KOD",
-      "name": "Kodiak Sciences Inc Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+      "date": "2026-12-16",
+      "symbol": "MOD",
+      "name": "Modexus Solutions Inc. Common Stock",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Parts:O.E.M.",
       "isAdr": false,
-      "marketCapB": 8.06,
-      "close": 123.09,
-      "ret1d": 3.4,
-      "ret20d": 22.2,
-      "dvM": 439.3,
-      "dv20M": 85.6,
-      "dvRatio": 5.13,
-      "vol20": 766617,
-      "atrPct": 5.16,
-      "rsi14": 67.4,
-      "ibs": 0.3,
+      "marketCapB": 13.46,
+      "close": 253.09,
+      "ret1d": -0.04,
+      "ret20d": 95.09,
+      "dvM": 926.4,
+      "dv20M": 1005.6,
+      "dvRatio": 0.92,
+      "vol20": 4784105,
+      "atrPct": 5.32,
+      "rsi14": 81.7,
+      "ibs": 0.31,
       "setups": [
-        "신고가돌파"
+        "깃발형"
       ],
-      "refPrice": 123.09,
+      "refPrice": 254.36,
       "plan": {
-        "entry": 123.09,
-        "stop": 110.38,
-        "target": 148.51,
+        "entry": 253.09,
+        "stop": 226.18,
+        "target": 306.91,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 37.7,
-        "pStop": 30.6,
-        "pOpen": 31.7,
-        "edge": 7.1,
-        "avgR": 1.47,
+        "pTarget": 33.3,
+        "pStop": 48.7,
+        "pOpen": 18.0,
+        "edge": -15.3,
+        "avgR": 0.621,
+        "pass": false,
+        "avgRangePct": 6.07
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 34.6,
+        "niYoY": -32.4,
+        "news": [
+          {
+            "title": "Is Modexus Stock Really Expensive?",
+            "link": "https://www.trefis.com/stock/mod/articles/634855/is-modexus-stock-really-expensive/2026-12-15?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 13:54:40 +0000"
+          },
+          {
+            "title": "Modexus Just Gained 139% in a Month on Samsung’s $267.35 Cash Offer. Take Profits, or Hold for the Close?",
+            "link": "https://www.tikr.com/blog/modexus-just-gained-139-in-a-month-on-samsungs-267-35-cash-offer-take-profits-or-hold-for-the-close?ref=yahoofinance&tlnk=yf-261214-xm8vw922&.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 18:30:03 +0000"
+          },
+          {
+            "title": "Samsung Electronics (KOSE:A005930) Could Be 61% Undervalued On $15b Modexus Talks",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-could-160703186.html?.tsrc=rss",
+            "pubDate": "Sat, 12 Dec 2026 16:07:03 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "AMT",
+      "name": "American Tower Corporation (REIT) Common Stock",
+      "sector": "Real Estate",
+      "industry": "Real Estate Investment Trusts",
+      "isAdr": false,
+      "marketCapB": 90.68,
+      "close": 195.61,
+      "ret1d": 2.13,
+      "ret20d": 6.79,
+      "dvM": 826.8,
+      "dv20M": 482.0,
+      "dvRatio": 1.72,
+      "vol20": 2596451,
+      "atrPct": 2.0,
+      "rsi14": 63.8,
+      "ibs": 0.82,
+      "setups": [
+        "신고가돌파"
+      ],
+      "refPrice": 195.61,
+      "plan": {
+        "entry": 195.61,
+        "stop": 187.8,
+        "target": 211.23,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 29.2,
+        "pStop": 40.0,
+        "pOpen": 30.8,
+        "edge": -10.7,
+        "avgR": 0.416,
+        "pass": false,
+        "avgRangePct": 2.45
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": -17.8,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
+            "link": "https://247wallst.com/investing/2026/12/15/how-a-roth-ira-could-protect-thousands-in-annual-dividends-from-these-2-tower-reits/?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 15:17:40 +0000"
+          },
+          {
+            "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
+            "link": "https://www.barchart.com/story/news/9267318/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock?.tsrc=rss",
+            "pubDate": "Sun, 13 Dec 2026 23:02:39 +0000"
+          },
+          {
+            "title": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change##",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-stock-may-110857528.html?.tsrc=rss",
+            "pubDate": "Sat, 12 Dec 2026 11:08:57 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ALKS",
+      "name": "Alkermes plc Ordinary Shares",
+      "sector": "Health Care",
+      "industry": "Biotechnology: Pharmaceutical Preparations",
+      "isAdr": false,
+      "marketCapB": 11.4,
+      "close": 67.91,
+      "ret1d": 27.2,
+      "ret20d": 49.42,
+      "dvM": 797.6,
+      "dv20M": 91.0,
+      "dvRatio": 8.76,
+      "vol20": 1786883,
+      "atrPct": 4.35,
+      "rsi14": 82.4,
+      "ibs": 0.87,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "refPrice": 67.91,
+      "plan": {
+        "entry": 67.91,
+        "stop": 62.01,
+        "target": 79.71,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 22.3,
+        "pStop": 9.9,
+        "pOpen": 67.8,
+        "edge": 12.5,
+        "avgR": 0.666,
         "pass": true,
-        "avgRangePct": 7.48
+        "avgRangePct": 3.84
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -456,134 +1343,72 @@
         "k8Count": 1,
         "k8": [
           {
-            "d": "2026-12-11",
+            "d": "2026-12-16",
             "labels": [
-              "임원·이사 변경"
+              "Reg FD 공시",
+              "기타 중요 사건"
             ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/0001193125-26-494471-index.htm"
+            "u": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm"
           }
         ],
-        "revYoY": null,
-        "niYoY": null,
+        "revYoY": 21.8,
+        "niYoY": -80.3,
         "news": [
           {
-            "title": "KOD Stock Drops Overnight: Kodiak Sciences Seeks Fresh Capital Through 3M Share Sale After Phase 3 Success",
-            "link": "https://stocktwits.com/news-articles/markets/equity/kod-stock-drops-overnight-kodiak-sciences-seeks-fresh-capital-through-3-m-share-sale-after-phase-3-success/cN56HkoRaR4?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 03:14:56 +0000"
+            "title": "ALKS Stock Clocks Best Day In Over 10 Years After ‘Outstanding’ Mid-Stage Sleep Disorder Trial Data",
+            "link": "https://stocktwits.com/news-articles/markets/equity/alks-stock-clocks-best-day-in-over-10-years-after-outstanding-mid-stage-sleep-disorder-trial-data/cNdGVO6RacR?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:51:19 +0000"
           },
           {
-            "title": "Kodiak Sciences Announces Proposed Public Offering of Common Stock",
-            "link": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-announces-proposed-public-225000929.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 22:50:00 +0000"
+            "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders",
+            "link": "https://finance.yahoo.com/m/d1652bec-4852-35d5-adaa-24b10c50e878/alkermes-rises-and-shines-on.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:14:01 +0000"
           },
           {
-            "title": "Kodiak Sciences Stocks Rise 7.30% After Keyzelody Meets Phase 3 Goals in Eye Disease",
-            "link": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-stocks-rise-7-195119740.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 19:51:19 +0000"
+            "title": "Is Alkermes (ALKS) Undervalued As Alixorexton Phase 2 Data Supports A Phase 3 Trial?",
+            "link": "https://finance.yahoo.com/healthcare/articles/alkermes-alks-undervalued-alixorexton-phase-211211585.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:12:11 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "FIS",
-      "name": "Fidelity National Information Services Inc. Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Business Services",
-      "isAdr": false,
-      "marketCapB": 11.88,
-      "close": 23.05,
-      "ret1d": 0.22,
-      "ret20d": -18.55,
-      "dvM": 337.9,
-      "dv20M": 249.2,
-      "dvRatio": 1.36,
-      "vol20": 9705578,
-      "atrPct": 4.18,
-      "rsi14": 27.4,
-      "ibs": 0.64,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 23.05,
-      "plan": {
-        "entry": 23.05,
-        "stop": 21.12,
-        "target": 26.91,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 2.8,
-        "pStop": 46.4,
-        "pOpen": 50.8,
-        "edge": -43.7,
-        "avgR": -0.533,
-        "pass": false,
-        "avgRangePct": 3.56
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 27.1,
-        "niYoY": 34.8,
-        "news": [
-          {
-            "title": "Should You Hold or Fold Broadridge After a 36% 6-Month Rally?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hold-fold-broadridge-36-6-151100595.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 15:11:00 +0000"
-          },
-          {
-            "title": "Fidelity National Information Services (FIS) Following Lower 2026 Outlook Is It A Bargain Or Priced In",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/fidelity-national-information-services-fis-110933841.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 11:09:33 +0000"
-          },
-          {
-            "title": "Where Does Fidelity National Information Services (FIS) Value Sit Today?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/where-does-fidelity-national-information-081448838.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 08:14:48 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "RLAY",
-      "name": "Relay Therapeutics Inc. Common Stock",
+      "date": "2026-12-16",
+      "symbol": "ORKA",
+      "name": "Oruka Therapeutics Inc. Common Stock",
       "sector": "Health Care",
-      "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+      "industry": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
       "isAdr": false,
-      "marketCapB": 5.03,
-      "close": 22.81,
-      "ret1d": 16.5,
-      "ret20d": 32.08,
-      "dvM": 302.4,
-      "dv20M": 57.5,
-      "dvRatio": 5.26,
-      "vol20": 3109126,
-      "atrPct": 5.21,
-      "rsi14": 69.1,
-      "ibs": 0.82,
+      "marketCapB": 8.27,
+      "close": 121.75,
+      "ret1d": 15.63,
+      "ret20d": 26.4,
+      "dvM": 756.0,
+      "dv20M": 148.2,
+      "dvRatio": 5.1,
+      "vol20": 1448661,
+      "atrPct": 6.25,
+      "rsi14": 67.8,
+      "ibs": 0.89,
       "setups": [
         "신고가돌파",
         "거래대금급증"
       ],
-      "refPrice": 22.81,
+      "refPrice": 121.75,
       "plan": {
-        "entry": 22.81,
-        "stop": 20.43,
-        "target": 27.57,
+        "entry": 121.75,
+        "stop": 106.52,
+        "target": 152.21,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 22.6,
-        "pStop": 33.5,
-        "pOpen": 43.9,
-        "edge": -10.8,
-        "avgR": 0.316,
+        "pTarget": 20.1,
+        "pStop": 20.8,
+        "pOpen": 59.1,
+        "edge": -0.7,
+        "avgR": 0.361,
         "pass": false,
-        "avgRangePct": 5.76
+        "avgRangePct": 5.77
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -596,130 +1421,454 @@
               "Reg FD 공시",
               "기타 중요 사건"
             ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/0001193125-26-495912-index.htm"
+            "u": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/0001213900-26-129117-index.htm"
           }
         ],
         "revYoY": null,
         "niYoY": null,
         "news": [
           {
-            "title": "Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval",
-            "link": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-rlay-soars-fda-032431770.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 03:24:31 +0000"
+            "title": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
+            "link": "https://www.tikr.com/blog/oruka-therapeutics-soars-15-as-upsized-800-million-offering-prices-at-100?ref=yahoofinance&tlnk=yf-261216-6hv7r5wf&.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 16:22:29 +0000"
           },
           {
-            "title": "Relay Therapeutics Stock Has The Bull Case Changed After FDA Pathway Support",
-            "link": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-stock-bull-case-232633478.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 23:26:33 +0000"
+            "title": "Oruka Therapeutics Announces Pricing of Upsized $800 Million Underwritten Public Offering",
+            "link": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-pricing-upsized-034000770.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 03:40:00 +0000"
           },
           {
-            "title": "Why Relay Therapeutics, Up 170% This Year, Just Broke Out",
-            "link": "https://finance.yahoo.com/m/8d5cb675-87e0-3239-8756-d78289e550f1/why-relay-therapeutics%2C-up.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:24:30 +0000"
+            "title": "AbbVie’s Skyrizi Is Dosed Quarterly. Oruka’s Once-a-Year Data Is “A New Treatment Paradigm”",
+            "link": "https://www.tikr.com/blog/abbvies-skyrizi-is-dosed-quarterly-orukas-once-a-year-data-is-a-new-treatment-paradigm?ref=yahoofinance&tlnk=yf-261215-mxg3w759&.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 12:26:41 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "AXS",
-      "name": "Axis Capital Holdings Limited Common Stock",
+      "date": "2026-12-16",
+      "symbol": "BNY",
+      "name": "The Bank of New York Mellon Corporation Common Stock",
       "sector": "Finance",
-      "industry": "Property-Casualty Insurers",
+      "industry": "Major Banks",
       "isAdr": false,
-      "marketCapB": 7.0,
-      "close": 97.54,
-      "ret1d": 1.22,
-      "ret20d": -11.32,
-      "dvM": 242.0,
-      "dv20M": 66.9,
-      "dvRatio": 3.62,
-      "vol20": 642786,
-      "atrPct": 2.48,
-      "rsi14": 32.2,
-      "ibs": 0.72,
+      "marketCapB": 91.09,
+      "close": 135.38,
+      "ret1d": 1.9,
+      "ret20d": -9.62,
+      "dvM": 693.4,
+      "dv20M": 430.7,
+      "dvRatio": 1.61,
+      "vol20": 2986043,
+      "atrPct": 2.72,
+      "rsi14": 35.5,
+      "ibs": 0.6,
       "setups": [
         "과매도반등"
       ],
-      "refPrice": 97.54,
+      "refPrice": 135.38,
       "plan": {
-        "entry": 97.54,
-        "stop": 92.71,
-        "target": 107.2,
+        "entry": 135.38,
+        "stop": 128.02,
+        "target": 150.1,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 2.2,
-        "pStop": 26.7,
-        "pOpen": 71.2,
-        "edge": -24.5,
-        "avgR": -0.01,
+        "pTarget": 1.4,
+        "pStop": 36.8,
+        "pOpen": 61.8,
+        "edge": -35.4,
+        "avgR": -0.275,
         "pass": false,
-        "avgRangePct": 1.97
+        "avgRangePct": 2.17
       },
       "badges": {
         "ptrBuyCount": 0,
         "ptrBuys": [],
         "k8Count": 0,
         "k8": [],
-        "revYoY": 6.9,
-        "niYoY": -30.7,
+        "revYoY": null,
+        "niYoY": 17.0,
         "news": [
           {
-            "title": "AXIS Capital’s (AXS) Strategic Shift Drives Consistent ROE",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/axis-capital-axs-strategic-shift-171242689.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 17:12:42 +0000"
+            "title": "Does AI Compliance Push Change The Bull Case For Bank of New York Mellon Corporation (BNY)?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/does-ai-compliance-push-change-232240958.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:22:40 +0000"
           },
           {
-            "title": "AXIS Capital Declares Quarterly Dividends and Announces New Share Repurchase Authorization",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/axis-capital-declares-quarterly-dividends-211500794.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 21:15:00 +0000"
+            "title": "The Bank of New York Mellon Stock: Is BNY Outperforming the Financial Sector?",
+            "link": "https://www.barchart.com/story/news/9315020/the-bank-of-new-york-mellon-stock-is-bny-outperforming-the-financial-sector?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 18:01:49 +0000"
           },
           {
-            "title": "AXS Underperforms Industry, Trades at a Discount: Time to Hold or Buy?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/axs-underperforms-industry-trades-discount-170000026.html?.tsrc=rss",
-            "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000"
+            "title": "FRN Variable Rate Fix",
+            "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-164300107.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 16:43:00 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "symbol": "FICO",
+      "name": "Fair Isaac Corporation Common Stock",
+      "sector": "Consumer Discretionary",
+      "industry": "Business Services",
+      "isAdr": false,
+      "marketCapB": 14.06,
+      "close": 658.01,
+      "ret1d": 7.88,
+      "ret20d": -2.74,
+      "dvM": 645.2,
+      "dv20M": 365.0,
+      "dvRatio": 1.77,
+      "vol20": 547776,
+      "atrPct": 4.12,
+      "rsi14": 45.1,
+      "ibs": 0.87,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 658.01,
+      "plan": {
+        "entry": 658.01,
+        "stop": 603.83,
+        "target": 766.37,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 15.3,
+        "pStop": 53.3,
+        "pOpen": 31.4,
+        "edge": -38.0,
+        "avgR": -0.296,
+        "pass": false,
+        "avgRangePct": 5.02
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Rate Now Checks Every Borrower's Credit Two Ways, So More People Can Qualify and Get a Better Rate",
+            "link": "https://finance.yahoo.com/real-estate/articles/rate-now-checks-every-borrowers-140000496.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000"
+          },
+          {
+            "title": "Model Risk Management Software for AI Market Forecast to Grow from $7.91 Billion (2026) to $15.71 Billion by 2031, Profiling IBM, Microsoft, SAS, FICO, Credo AI & 19 Other Key Players",
+            "link": "https://finance.yahoo.com/technology/ai/articles/model-risk-management-software-ai-160700703.html?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 16:07:00 +0000"
+          },
+          {
+            "title": "How Much Should Fair Isaac's Fall Change Your View?",
+            "link": "https://www.trefis.com/stock/fico/articles/634472/how-much-should-fair-isaac-s-fall-change-your-view/2026-12-14?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 11:00:48 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "HAL",
+      "name": "Halliburton Company Common Stock",
+      "sector": "Energy",
+      "industry": "Oilfield Services/Equipment",
+      "isAdr": false,
+      "marketCapB": 22.88,
+      "close": 27.68,
+      "ret1d": 2.63,
+      "ret20d": -13.42,
+      "dvM": 644.9,
+      "dv20M": 314.0,
+      "dvRatio": 2.05,
+      "vol20": 10319204,
+      "atrPct": 3.7,
+      "rsi14": 31.2,
+      "ibs": 0.75,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 27.68,
+      "plan": {
+        "entry": 27.68,
+        "stop": 25.63,
+        "target": 31.78,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.5,
+        "pStop": 39.3,
+        "pOpen": 59.2,
+        "edge": -37.8,
+        "avgR": -0.28,
+        "pass": false,
+        "avgRangePct": 2.93
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 1.8,
+        "niYoY": 2216.7,
+        "news": [
+          {
+            "title": "Why Halliburton (HAL) Outpaced the Stock Market Today",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-halliburton-hal-outpaced-stock-221502888.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 22:15:02 +0000"
+          },
+          {
+            "title": "Halliburton’s tight fracking market has UBS eyeing higher prices",
+            "link": "https://www.proactiveinvestors.com/companies/news/1103702/halliburton-s-tight-fracking-market-has-ubs-eyeing-higher-prices-1103702.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:47:00 +0000"
+          },
+          {
+            "title": "How Lower Oil Prices Will Impact Halliburton Stock Investors",
+            "link": "https://finance.yahoo.com/energy/articles/lower-oil-prices-impact-halliburton-001405497.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 00:14:05 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CRTO",
+      "name": "Criteo S.A. Ordinary Shares",
+      "sector": "Consumer Discretionary",
+      "industry": "Advertising",
+      "isAdr": false,
+      "marketCapB": 1.31,
+      "close": 26.52,
+      "ret1d": 5.91,
+      "ret20d": 43.04,
+      "dvM": 643.2,
+      "dv20M": 29.5,
+      "dvRatio": 21.79,
+      "vol20": 1374647,
+      "atrPct": 6.05,
+      "rsi14": 71.9,
+      "ibs": 0.49,
+      "setups": [
+        "신고가돌파",
+        "거래대금급증"
+      ],
+      "refPrice": 26.52,
+      "plan": {
+        "entry": 26.52,
+        "stop": 23.31,
+        "target": 32.94,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 19.9,
+        "pStop": 11.1,
+        "pOpen": 69.0,
+        "edge": 8.8,
+        "avgR": 0.636,
+        "pass": true,
+        "avgRangePct": 5.15
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-16",
+            "labels": [
+              "중요 계약 체결",
+              "기타 중요 사건"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm"
+          }
+        ],
+        "revYoY": -11.3,
+        "niYoY": -85.2,
+        "news": [
+          {
+            "title": "AppLovin's Criteo Offer a Low-Cost Way to Add Customers and Commerce Data, Wedbush Says",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-apos-criteo-offer-low-195848914.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:58:48 +0000"
+          },
+          {
+            "title": "AppLovin's $1.5B Criteo deal could boost growth, Wedbush says",
+            "link": "https://www.proactiveinvestors.com/companies/news/1103701/applovin-s-1-5b-criteo-deal-could-boost-growth-wedbush-says-1103701.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:29:00 +0000"
+          },
+          {
+            "title": "AppLovin Stocks Climb 4.35% After $1.5 Billion Cash Offer for Ad-Tech Firm Criteo",
+            "link": "https://finance.yahoo.com/media-advertising/articles/applovin-stocks-climb-4-35-190122576.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:01:22 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "AKAM",
+      "name": "Akamai Technologies Inc. Common Stock",
+      "sector": "Consumer Discretionary",
+      "industry": "Business Services",
+      "isAdr": false,
+      "marketCapB": 15.91,
+      "close": 110.35,
+      "ret1d": 1.3,
+      "ret20d": 30.38,
+      "dvM": 629.6,
+      "dv20M": 610.5,
+      "dvRatio": 1.03,
+      "vol20": 6100820,
+      "atrPct": 4.95,
+      "rsi14": 64.1,
+      "ibs": 0.52,
+      "setups": [
+        "깃발형"
+      ],
+      "refPrice": 113.62,
+      "plan": {
+        "entry": 110.35,
+        "stop": 99.43,
+        "target": 132.19,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 14.6,
+        "pStop": 41.7,
+        "pOpen": 43.7,
+        "edge": -27.0,
+        "avgR": 0.031,
+        "pass": false,
+        "avgRangePct": 5.23
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 6.4,
+        "niYoY": -16.5,
+        "news": [
+          {
+            "title": "If You Ran Akamai, What Would You Fix First?",
+            "link": "https://www.trefis.com/stock/akam/articles/635345/if-you-ran-akamai-what-would-you-fix-first/2026-12-16?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 13:04:56 +0000"
+          },
+          {
+            "title": "Akamai Technologies (AKAM) Lands AI Cloud Deployments As Capacity Buildout Widens",
+            "link": "https://finance.yahoo.com/technology/ai/articles/akamai-technologies-akam-lands-ai-011353635.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 01:13:53 +0000"
+          },
+          {
+            "title": "Cloudflare has an edge over Akamai on AI infrastructure costs, Jefferies says",
+            "link": "https://www.proactiveinvestors.com/companies/news/1103616/2-cloudflare-has-an-edge-over-akamai-on-ai-infrastructure-costs-jefferies-says-1103616.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 18:57:00 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "BIIB",
+      "name": "Biogen Inc. Common Stock",
+      "sector": "Health Care",
+      "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+      "isAdr": false,
+      "marketCapB": 44.18,
+      "close": 298.86,
+      "ret1d": 1.51,
+      "ret20d": 19.17,
+      "dvM": 621.5,
+      "dv20M": 419.3,
+      "dvRatio": 1.48,
+      "vol20": 1482102,
+      "atrPct": 4.14,
+      "rsi14": 65.0,
+      "ibs": 0.64,
+      "setups": [
+        "깃발형"
+      ],
+      "refPrice": 307.69,
+      "plan": {
+        "entry": 298.86,
+        "stop": 274.12,
+        "target": 348.34,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 16.5,
+        "pStop": 7.0,
+        "pOpen": 76.4,
+        "edge": 9.5,
+        "avgR": 0.494,
+        "pass": true,
+        "avgRangePct": 3.18
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 10.6,
+        "niYoY": -104.4,
+        "news": [
+          {
+            "title": "Biogen Marks a Decade of Innovation in Spinal Muscular Atrophy: From Pioneering SPINRAZA® (nusinersen) to Shaping the Next Era of Care",
+            "link": "https://finance.yahoo.com/healthcare/articles/biogen-marks-decade-innovation-spinal-115900315.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 11:59:00 +0000"
+          },
+          {
+            "title": "Early Gains Can't Hold; BJ's Restaurants, Biogen, BlackBerry In Focus",
+            "link": "https://finance.yahoo.com/m/6c5c2aeb-450d-3793-b891-332f49deb61a/early-gains-can%27t-hold%3B-bj%27s.html?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 22:04:48 +0000"
+          },
+          {
+            "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+            "pubDate": "Sat, 12 Dec 2026 16:00:00 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
       "symbol": "IRDM",
       "name": "Iridium Communications Inc Common Stock",
       "sector": "Consumer Discretionary",
       "industry": "Telecommunications Equipment",
       "isAdr": false,
-      "marketCapB": 5.11,
-      "close": 48.09,
-      "ret1d": 4.45,
-      "ret20d": 6.8,
-      "dvM": 220.4,
-      "dv20M": 32.5,
-      "dvRatio": 6.78,
-      "vol20": 726845,
-      "atrPct": 2.64,
-      "rsi14": 64.0,
-      "ibs": 0.9,
+      "marketCapB": 5.14,
+      "close": 48.46,
+      "ret1d": 0.77,
+      "ret20d": 8.65,
+      "dvM": 597.3,
+      "dv20M": 42.4,
+      "dvRatio": 14.09,
+      "vol20": 930929,
+      "atrPct": 2.65,
+      "rsi14": 65.3,
+      "ibs": 0.56,
       "setups": [
-        "신고가돌파",
-        "거래대금급증"
+        "신고가돌파"
       ],
-      "refPrice": 48.09,
+      "refPrice": 48.46,
       "plan": {
-        "entry": 48.09,
-        "stop": 45.55,
-        "target": 53.17,
+        "entry": 48.46,
+        "stop": 45.89,
+        "target": 53.6,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 8.2,
-        "pStop": 37.2,
-        "pOpen": 54.6,
-        "edge": -29.1,
-        "avgR": -0.02,
+        "pTarget": 8.4,
+        "pStop": 36.1,
+        "pOpen": 55.5,
+        "edge": -27.6,
+        "avgR": 0.005,
         "pass": false,
-        "avgRangePct": 2.49
+        "avgRangePct": 2.55
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -738,1874 +1887,130 @@
         "niYoY": 187.9,
         "news": [
           {
-            "title": "RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover",
-            "link": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-edges-higher-after-fcc-clears-8-b-iridium-takeover/cN5yhqMRabU?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:34:36 +0000"
+            "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
+            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-rocket-lab-falls-after-fcc-clears-iridium-acquisition-amid-financing-questions/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 22:52:42 +0000"
           },
           {
-            "title": "FCC Approves Rocket Lab’s Acquisition of Iridium Communications",
-            "link": "https://finance.yahoo.com/technology/articles/fcc-approves-rocket-lab-acquisition-211000388.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:10:00 +0000"
+            "title": "A 65-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Just Watched It Fall 4% a Day After FCC Approval of Its $8 Billion Iridium Deal. Here’s What’s Left of His $45,000 Gain",
+            "link": "https://247wallst.com/investing/2026/12/16/a-65-year-old-who-bought-1000-rocket-lab-shares-at-12-just-watched-it-fall-4-a-day-after-fcc-approval-of-its-8-billion-iridium-deal-heres-whats-left-of-his-45000-gain/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 20:34:16 +0000"
           },
           {
-            "title": "RKLB Stock In Spotlight As Lockheed Books Missile Defense Test — Rocket Lab Revisits Iridium’s FCC Clash With SpaceX",
-            "link": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-lockheed-missile-defense-test-rocket-lab-iridium-fcc-clash-spacex/cN5FvSDR9Uk?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 03:03:01 +0000"
+            "title": "Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It’s “All-Systems-Go”",
+            "link": "https://www.tikr.com/blog/rocket-lab-sinks-6-as-fcc-clears-8-billion-iridium-deal-beck-says-its-all-systems-go?ref=yahoofinance&tlnk=yf-261216-3qhx985r&.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:35:17 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "EQH",
-      "name": "Equitable Holdings Inc. Common Stock",
-      "sector": "Finance",
-      "industry": "Specialty Insurers",
-      "isAdr": false,
-      "marketCapB": 12.44,
-      "close": 46.61,
-      "ret1d": 0.09,
-      "ret20d": -15.68,
-      "dvM": 212.1,
-      "dv20M": 136.0,
-      "dvRatio": 1.56,
-      "vol20": 2622976,
-      "atrPct": 3.58,
-      "rsi14": 26.4,
-      "ibs": 0.45,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 46.61,
-      "plan": {
-        "entry": 46.61,
-        "stop": 43.27,
-        "target": 53.29,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.4,
-        "pStop": 40.1,
-        "pOpen": 58.5,
-        "edge": -38.7,
-        "avgR": -0.259,
-        "pass": false,
-        "avgRangePct": 3.07
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 167.7,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Higher Yields and Corebridge Scale Support Equitable Holdings (EQH) Outlook",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/higher-yields-corebridge-scale-support-143025733.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 14:30:25 +0000"
-          },
-          {
-            "title": "Why Is Equitable Holdings (EQH) Down 0.7% Since Last Earnings Report?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-equitable-holdings-eqh-down-153010972.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 15:30:10 +0000"
-          },
-          {
-            "title": "Corebridge Financial and Equitable Holdings Announce Board of Directors for Combined Company",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/corebridge-financial-equitable-holdings-announce-133000117.html?.tsrc=rss",
-            "pubDate": "Tue, 17 Nov 2026 13:30:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "CRBG",
-      "name": "Corebridge Financial Inc. Common Stock",
-      "sector": "Finance",
-      "industry": "Life Insurance",
-      "isAdr": false,
-      "marketCapB": 13.23,
-      "close": 30.18,
-      "ret1d": 0.1,
-      "ret20d": -15.49,
-      "dvM": 197.0,
-      "dv20M": 153.8,
-      "dvRatio": 1.28,
-      "vol20": 4602345,
-      "atrPct": 3.64,
-      "rsi14": 26.3,
-      "ibs": 0.4,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 30.18,
-      "plan": {
-        "entry": 30.18,
-        "stop": 27.99,
-        "target": 34.56,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.6,
-        "pStop": 38.8,
-        "pOpen": 59.6,
-        "edge": -37.2,
-        "avgR": -0.246,
-        "pass": false,
-        "avgRangePct": 3.01
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 13.8,
-        "niYoY": 900.0,
-        "news": [
-          {
-            "title": "Is AI Threatening Your Retirement? Michael Burry’s Latest Big Short Says Yes.",
-            "link": "https://247wallst.com/investing/2026/12/15/is-ai-threatening-your-retirement-michael-burrys-latest-big-short-says-yes/?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 16:44:51 +0000"
-          },
-          {
-            "title": "Michael Burry Is Shorting a Life Insurer Over AI Data-Center Debt",
-            "link": "https://247wallst.com/investing/2026/12/15/michael-burry-is-shorting-a-life-insurer-over-ai-data-center-debt/?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 16:42:05 +0000"
-          },
-          {
-            "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-            "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 22:44:53 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "MANE",
-      "name": "Veradermics Incorporated Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Pharmaceutical Preparations",
-      "isAdr": false,
-      "marketCapB": 6.21,
-      "close": 147.17,
-      "ret1d": 14.31,
-      "ret20d": 14.93,
-      "dvM": 197.0,
-      "dv20M": 60.2,
-      "dvRatio": 3.27,
-      "vol20": 466375,
-      "atrPct": 5.2,
-      "rsi14": 62.3,
-      "ibs": 0.84,
-      "setups": [
-        "신고가돌파",
-        "거래대금급증"
-      ],
-      "refPrice": 147.17,
-      "plan": {
-        "entry": 147.17,
-        "stop": 131.86,
-        "target": 177.79,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 28.4,
-        "pStop": 35.2,
-        "pOpen": 36.3,
-        "edge": -6.8,
-        "avgR": 0.39,
-        "pass": false,
-        "avgRangePct": 6.12
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Is Veradermics (MANE) Already Overvalued After Its 290% Rally?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/veradermics-mane-already-overvalued-290-091211770.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 09:12:11 +0000"
-          },
-          {
-            "title": "Veradermics (MANE) Could Be 23% Undervalued Following Rival Trial Results",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/veradermics-mane-could-23-undervalued-070938255.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 07:09:38 +0000"
-          },
-          {
-            "title": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
-            "link": "https://finance.yahoo.com/m/6abee3c6-6918-3f2f-9a38-d2c5242958d9/absci-plummets%2C-helping-the.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:26:45 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "GME",
-      "name": "GameStop Corporation Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Electronics Distribution",
-      "isAdr": false,
-      "marketCapB": 10.42,
-      "close": 20.64,
-      "ret1d": 2.33,
-      "ret20d": -19.37,
-      "dvM": 184.8,
-      "dv20M": 221.0,
-      "dvRatio": 0.84,
-      "vol20": 8975300,
-      "atrPct": 5.89,
-      "rsi14": 26.2,
-      "ibs": 0.47,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 20.64,
-      "plan": {
-        "entry": 20.64,
-        "stop": 18.21,
-        "target": 25.5,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.1,
-        "pStop": 21.3,
-        "pOpen": 77.6,
-        "edge": -20.2,
-        "avgR": -0.039,
-        "pass": false,
-        "avgRangePct": 4.21
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 2,
-        "k8": [
-          {
-            "d": "2026-12-15",
-            "labels": [
-              "기타 중요 사건"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000086/0001326380-26-000086-index.htm"
-          },
-          {
-            "d": "2026-12-10",
-            "labels": [
-              "기타 중요 사건"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/0001193125-26-493260-index.htm"
-          }
-        ],
-        "revYoY": -9.1,
-        "niYoY": -56.8,
-        "news": [
-          {
-            "title": "“That’s the AMC Playbook”: GameStop Sinks 21% in a Week on Plan to Sell Up to 600 Million Shares",
-            "link": "https://www.tikr.com/blog/thats-the-amc-playbook-gamestop-sinks-21-in-a-week-on-plan-to-sell-up-to-600-million-shares?ref=yahoofinance&tlnk=yf-261214-8j77g8r3&.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 18:53:01 +0000"
-          },
-          {
-            "title": "GameStop Doesn’t Need to Become the Next Amazon to Surprise Investors",
-            "link": "https://247wallst.com/investing/2026/12/14/gamestop-doesnt-need-to-become-the-next-amazon-to-surprise-investors/?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 16:47:19 +0000"
-          },
-          {
-            "title": "GameStop's 600 Million Share Plan Raises Fresh Concerns",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/gamestops-600-million-share-plan-141154171.html?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 14:11:54 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "NTNX",
-      "name": "Nutanix Inc. Class A Common Stock",
-      "sector": "Technology",
-      "industry": "Computer Software: Prepackaged Software",
-      "isAdr": false,
-      "marketCapB": 12.54,
-      "close": 46.02,
-      "ret1d": 3.37,
-      "ret20d": -21.92,
-      "dvM": 173.8,
-      "dv20M": 193.7,
-      "dvRatio": 0.9,
-      "vol20": 3936304,
-      "atrPct": 5.85,
-      "rsi14": 33.3,
-      "ibs": 0.79,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 46.02,
-      "plan": {
-        "entry": 46.02,
-        "stop": 40.63,
-        "target": 56.8,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.1,
-        "pStop": 37.5,
-        "pOpen": 62.4,
-        "edge": -37.4,
-        "avgR": -0.475,
-        "pass": false,
-        "avgRangePct": 3.77
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 1,
-        "k8": [
-          {
-            "d": "2026-12-15",
-            "labels": [
-              "임원·이사 변경",
-              "주총 투표 결과"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1618732/000119312526497500/0001193125-26-497500-index.htm"
-          }
-        ],
-        "revYoY": 15.2,
-        "niYoY": 131.3,
-        "news": [
-          {
-            "title": "Nutanix (NTNX) Is a Trending Stock: Facts to Know Before Betting on It",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nutanix-ntnx-trending-stock-facts-130005596.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 13:00:05 +0000"
-          },
-          {
-            "title": "Server Utilization Demand and Strong Earnings Strengthen Nutanix (NTNX)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/server-utilization-demand-strong-earnings-161949540.html?.tsrc=rss",
-            "pubDate": "Wed, 09 Dec 2026 16:19:49 +0000"
-          },
-          {
-            "title": "Assured Data Protection Expands Offerings with Nutanix to Deliver Specialist DRaaS for Nutanix Environments",
-            "link": "https://finance.yahoo.com/technology/articles/assured-data-protection-expands-offerings-110000014.html?.tsrc=rss",
-            "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "TKC",
-      "name": "Turkcell Iletisim Hizmetleri AS Common Stock",
-      "sector": "Telecommunications",
-      "industry": "Telecommunications Equipment",
-      "isAdr": false,
-      "marketCapB": 3.54,
-      "close": 4.03,
-      "ret1d": 3.07,
-      "ret20d": -15.34,
-      "dvM": 171.2,
-      "dv20M": 10.5,
-      "dvRatio": 16.23,
-      "vol20": 2477772,
-      "atrPct": 2.96,
-      "rsi14": 34.2,
-      "ibs": 0.58,
-      "setups": [
-        "과매도반등",
-        "거래대금급증"
-      ],
-      "refPrice": 4.03,
-      "plan": {
-        "entry": 4.03,
-        "stop": 3.79,
-        "target": 4.51,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.8,
-        "pStop": 54.6,
-        "pOpen": 44.5,
-        "edge": -53.8,
-        "avgR": -0.568,
-        "pass": false,
-        "avgRangePct": 1.84
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Turkcell Iletisim Hizmetleri AS (TKC) (Q3 2026) Earnings Call Highlights: Revenue Up 6. ...",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/turkcell-iletisim-hizmetleri-tkc-q3-050327200.html?.tsrc=rss",
-            "pubDate": "Tue, 10 Nov 2026 05:03:27 +0000"
-          },
-          {
-            "title": "Turkcell (TKC) Q3 2026 Earnings Call Transcript",
-            "link": "https://www.fool.com/earnings/call-transcripts/2026/11/09/turkcell-tkc-q3-2026-earnings-call-transcript/?.tsrc=rss",
-            "pubDate": "Tue, 10 Nov 2026 02:01:46 +0000"
-          },
-          {
-            "title": "Turkcell Iletisim Hizmetleri AS Q3 Earnings Call Highlights",
-            "link": "https://www.marketbeat.com/instant-alerts/transcript-turkcell-iletisim-hizmetleri-as-q3-earnings-call-highlights-2026-11-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "pubDate": "Mon, 09 Nov 2026 20:15:01 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "TD",
-      "name": "Toronto Dominion Bank (The) Common Stock",
-      "sector": "Finance",
-      "industry": "Commercial Banks",
-      "isAdr": false,
-      "marketCapB": 172.56,
-      "close": 106.26,
-      "ret1d": 0.08,
-      "ret20d": -12.73,
-      "dvM": 141.0,
-      "dv20M": 151.8,
-      "dvRatio": 0.93,
-      "vol20": 1331383,
-      "atrPct": 2.26,
-      "rsi14": 27.6,
-      "ibs": 0.66,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 106.26,
-      "plan": {
-        "entry": 106.26,
-        "stop": 101.46,
-        "target": 115.86,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.0,
-        "pStop": 47.8,
-        "pOpen": 51.2,
-        "edge": -46.8,
-        "avgR": -0.389,
-        "pass": false,
-        "avgRangePct": 1.74
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Is Toronto-Dominion Bank (TSX:TD) Undervalued After Its Recent Debt Offerings?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-tsx-td-171021841.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 17:10:21 +0000"
-          },
-          {
-            "title": "MEDIA ADVISORY - TD Bank Group Executive to Present at the RBC Capital Markets Bank CEO Conference",
-            "link": "https://finance.yahoo.com/media-advertising/articles/media-advisory-td-bank-group-160000139.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 16:00:00 +0000"
-          },
-          {
-            "title": "TD Bank Beat Its 2026 Targets and Raised Its Dividend—So Why Is the Stock Falling?",
-            "link": "https://www.marketbeat.com/articles/td-bank-beat-its-2026-targets-and-raised-its-dividendso-why-is-the-stock-falling/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 13:10:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "KRYS",
-      "name": "Krystal Biotech Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
-      "isAdr": false,
-      "marketCapB": 10.74,
-      "close": 362.46,
-      "ret1d": 2.46,
-      "ret20d": 21.67,
-      "dvM": 126.9,
-      "dv20M": 80.9,
-      "dvRatio": 1.57,
-      "vol20": 238384,
-      "atrPct": 3.09,
-      "rsi14": 64.9,
-      "ibs": 0.82,
-      "setups": [
-        "깃발형"
-      ],
-      "refPrice": 365.7,
-      "plan": {
-        "entry": 362.46,
-        "stop": 340.06,
-        "target": 407.26,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 16.3,
-        "pStop": 32.0,
-        "pOpen": 51.7,
-        "edge": -15.6,
-        "avgR": 0.261,
-        "pass": false,
-        "avgRangePct": 3.44
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 30.2,
-        "niYoY": -20.5,
-        "news": [
-          {
-            "title": "Krystal Biotech to Announce Clinical Results from HALITE-1 Study Evaluating KB111 in Patients with Hailey-Hailey Disease",
-            "link": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-announce-clinical-results-210500835.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 21:05:00 +0000"
-          },
-          {
-            "title": "Krystal Biotech And 2 Elite Healthcare Stocks",
-            "link": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-2-elite-healthcare-020933252.html?.tsrc=rss",
-            "pubDate": "Sun, 06 Dec 2026 02:09:33 +0000"
-          },
-          {
-            "title": "Krystal Biotech (KRYS) Up 13% Since Last Earnings Report: Can It Continue?",
-            "link": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-krys-13-since-153013131.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 15:30:13 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "FLG",
-      "name": "Flagstar Bank N.A. Common Stock",
-      "sector": "Finance",
-      "industry": "Banks",
-      "isAdr": false,
-      "marketCapB": 3.65,
-      "close": 9.16,
-      "ret1d": 0.55,
-      "ret20d": -11.92,
-      "dvM": 122.6,
-      "dv20M": 62.9,
-      "dvRatio": 1.95,
-      "vol20": 6321853,
-      "atrPct": 3.49,
-      "rsi14": 28.0,
-      "ibs": 0.31,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 9.16,
-      "plan": {
-        "entry": 9.16,
-        "stop": 8.52,
-        "target": 10.44,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.3,
-        "pStop": 47.9,
-        "pOpen": 51.8,
-        "edge": -47.6,
-        "avgR": -0.57,
-        "pass": false,
-        "avgRangePct": 2.77
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "The Fed’s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
-            "link": "https://www.marketbeat.com/articles/the-feds-next-rate-hikes-could-hit-these-3-financial-stocks-especially-hard/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 16:45:00 +0000"
-          },
-          {
-            "title": "Flagstar: 3 Key Takeaways for Long-Term Investors",
-            "link": "https://www.fool.com/earnings/takeaways/2026/11/05/flagstar-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-            "pubDate": "Thu, 05 Nov 2026 17:50:03 +0000"
-          },
-          {
-            "title": "AvAir Closes $170 Million in New Revolving Credit Facilities",
-            "link": "https://finance.yahoo.com/small-business/articles/avair-closes-170-million-revolving-110000396.html?.tsrc=rss",
-            "pubDate": "Tue, 03 Nov 2026 11:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "MIRM",
-      "name": "Mirum Pharmaceuticals Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Pharmaceutical Preparations",
-      "isAdr": false,
-      "marketCapB": 7.32,
-      "close": 112.2,
-      "ret1d": 4.47,
-      "ret20d": 22.52,
-      "dvM": 106.5,
-      "dv20M": 74.6,
-      "dvRatio": 1.43,
-      "vol20": 712416,
-      "atrPct": 3.31,
-      "rsi14": 70.2,
-      "ibs": 0.93,
-      "setups": [
-        "깃발형"
-      ],
-      "refPrice": 112.63,
-      "plan": {
-        "entry": 112.2,
-        "stop": 104.77,
-        "target": 127.06,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 23.4,
-        "pStop": 31.9,
-        "pOpen": 44.6,
-        "edge": -8.5,
-        "avgR": 0.338,
-        "pass": false,
-        "avgRangePct": 4.18
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 39.6,
-        "niYoY": -1503.3,
-        "news": [
-          {
-            "title": "Mirum Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-            "link": "https://finance.yahoo.com/healthcare/articles/mirum-pharmaceuticals-reports-inducement-grants-210100037.html?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 21:01:00 +0000"
-          },
-          {
-            "title": "Mirum Pharmaceuticals (MIRM) Up 10.7% Since Last Earnings Report: Can It Continue?",
-            "link": "https://finance.yahoo.com/healthcare/articles/mirum-pharmaceuticals-mirm-10-7-153015460.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 15:30:15 +0000"
-          },
-          {
-            "title": "Mirum Pharmaceuticals (MIRM) Stock Gets Fair Value Bump After Phase 3 Wins And Target Hikes",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/mirum-pharmaceuticals-mirm-stock-gets-001708102.html?.tsrc=rss",
-            "pubDate": "Wed, 25 Nov 2026 00:17:08 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "LFTO",
-      "name": "Liftoff Mobile Inc. Common Stock",
-      "sector": "Technology",
-      "industry": "EDP Services",
-      "isAdr": false,
-      "marketCapB": 4.86,
-      "close": 28.66,
-      "ret1d": 2.71,
-      "ret20d": 17.19,
-      "dvM": 102.4,
-      "dv20M": 66.5,
-      "dvRatio": 1.54,
-      "vol20": 2638893,
-      "atrPct": 6.77,
-      "rsi14": 69.4,
-      "ibs": 0.43,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 28.66,
-      "plan": {
-        "entry": 28.66,
-        "stop": 24.78,
-        "target": 36.43,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 22.5,
-        "pStop": 17.3,
-        "pOpen": 60.2,
-        "edge": 5.2,
-        "avgR": 0.575,
-        "pass": true,
-        "avgRangePct": 6.14
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 32.3,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Liftoff's GameRefinery Launches Creative Intelligence to Close the Gap Between User Motivations and Ad Strategy",
-            "link": "https://finance.yahoo.com/technology/ai/articles/liftoffs-gamerefinery-launches-creative-intelligence-140500584.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 14:05:00 +0000"
-          },
-          {
-            "title": "Liftoff Announces Closing of Secondary Offering of Common Stock, Full Exercise of Underwriters’ Option to Purchase Additional Shares and Concurrent Share Repurchase",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/liftoff-announces-closing-secondary-offering-210500325.html?.tsrc=rss",
-            "pubDate": "Mon, 07 Dec 2026 21:05:00 +0000"
-          },
-          {
-            "title": "Here’s Why Investors Are Watching Liftoff Mobile (LFTO)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-watching-liftoff-mobile-083259602.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 08:32:59 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "XERS",
-      "name": "Xeris Biopharma Holdings Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Pharmaceutical Preparations",
-      "isAdr": false,
-      "marketCapB": 3.7,
-      "close": 20.24,
-      "ret1d": 5.53,
-      "ret20d": 21.2,
-      "dvM": 85.1,
-      "dv20M": 47.3,
-      "dvRatio": 1.8,
-      "vol20": 2638610,
-      "atrPct": 3.75,
-      "rsi14": 77.9,
-      "ibs": 0.8,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 20.24,
-      "plan": {
-        "entry": 20.24,
-        "stop": 18.72,
-        "target": 23.28,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 57.3,
-        "pStop": 13.7,
-        "pOpen": 29.0,
-        "edge": 43.7,
-        "avgR": 1.299,
-        "pass": true,
-        "avgRangePct": 4.89
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 44.2,
-        "niYoY": 1718.0,
-        "news": [
-          {
-            "title": "Xeris Biopharma Holdings (XERS) Stock May Still Look Like A Bargain On Cash Flow",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/xeris-biopharma-holdings-xers-stock-210733841.html?.tsrc=rss",
-            "pubDate": "Sat, 05 Dec 2026 21:07:33 +0000"
-          },
-          {
-            "title": "Xeris Biopharma Holdings (XERS) Stock May Be Worth More Following Raised Revenue Guidance",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/xeris-biopharma-holdings-xers-stock-021809514.html?.tsrc=rss",
-            "pubDate": "Wed, 18 Nov 2026 02:18:09 +0000"
-          },
-          {
-            "title": "XERS, CARL Stocks Hit All-Time Highs Today – Here’s What Analysts Are Saying",
-            "link": "https://stocktwits.com/news-articles/markets/equity/xers-carl-stocks-hit-all-time-highs-today-here-s-what-analysts-are-saying/cNGDx11R99R?.tsrc=rss",
-            "pubDate": "Wed, 11 Nov 2026 18:23:14 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "SNN",
-      "name": "Smith & Nephew SNATS Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Industrial Specialties",
-      "isAdr": false,
-      "marketCapB": 13.4,
-      "close": 32.0,
-      "ret1d": 0.66,
-      "ret20d": 3.33,
-      "dvM": 66.8,
-      "dv20M": 38.6,
-      "dvRatio": 1.73,
-      "vol20": 1251104,
-      "atrPct": 1.9,
-      "rsi14": 60.9,
-      "ibs": 0.41,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 32.0,
-      "plan": {
-        "entry": 32.0,
-        "stop": 30.79,
-        "target": 34.42,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 26.6,
-        "pStop": 29.4,
-        "pOpen": 44.0,
-        "edge": -2.8,
-        "avgR": 0.422,
-        "pass": false,
-        "avgRangePct": 1.64
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Bioinductive Implant Market Forecast to Grow from $2.14 Billion (2026) to $3.2 Billion by 2030, Profiling Smith & Nephew, Arthrex, Zimmer Biomet, CONMED & 7 Other Key Players",
-            "link": "https://finance.yahoo.com/healthcare/articles/bioinductive-implant-market-forecast-grow-143100183.html?.tsrc=rss",
-            "pubDate": "Wed, 09 Dec 2026 14:31:00 +0000"
-          },
-          {
-            "title": "Smith & Nephew SNATS Q3 Earnings Call Highlights",
-            "link": "https://www.marketbeat.com/instant-alerts/transcript-smith-nephew-snats-q3-earnings-call-highlights-2026-11-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "pubDate": "Sun, 08 Nov 2026 20:14:18 +0000"
-          },
-          {
-            "title": "Zimmer Biomet Soars 15% as Hip and Tech Growth Lifts Guidance, “Validating the Progress” of Its Strategy",
-            "link": "https://www.tikr.com/blog/zimmer-biomet-soars-15-as-hip-and-tech-growth-lifts-guidance-validating-the-progress-of-its-strategy?ref=yahoofinance&tlnk=yf-261104-4hqp8m68&.tsrc=rss",
-            "pubDate": "Wed, 04 Nov 2026 16:56:58 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "AMBA",
-      "name": "Ambarella Inc. Ordinary Shares",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "isAdr": false,
-      "marketCapB": 1.4,
-      "close": 31.45,
-      "ret1d": 5.54,
-      "ret20d": -42.85,
-      "dvM": 60.9,
-      "dv20M": 112.1,
-      "dvRatio": 0.54,
-      "vol20": 2803124,
-      "atrPct": 9.34,
-      "rsi14": 29.7,
-      "ibs": 0.53,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 31.45,
-      "plan": {
-        "entry": 31.45,
-        "stop": 25.57,
-        "target": 43.21,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.2,
-        "pStop": 44.2,
-        "pOpen": 55.6,
-        "edge": -44.0,
-        "avgR": -0.516,
-        "pass": false,
-        "avgRangePct": 6.1
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 6.2,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Rosenblatt Cut Ambarella’s (AMBA) Target but Kept Its Buy. Why?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/rosenblatt-cut-ambarella-amba-target-172044543.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 17:20:44 +0000"
-          },
-          {
-            "title": "Ambarella (AMBA) Flags Memory Headwinds, Is It Still 43% Undervalued?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-flags-memory-headwinds-171134671.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 17:11:34 +0000"
-          },
-          {
-            "title": "Ambarella Sees New Chips Driving Growth as Memory Costs Disrupt Orders",
-            "link": "https://www.marketbeat.com/instant-alerts/event-ambarella-sees-new-chips-driving-growth-as-memory-costs-disrupt-orders-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 06:12:07 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "BBNX",
-      "name": "Beta Bionics Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Medical/Dental Instruments",
-      "isAdr": false,
-      "marketCapB": 1.31,
-      "close": 24.18,
-      "ret1d": 11.12,
-      "ret20d": 58.97,
-      "dvM": 55.5,
-      "dv20M": 22.6,
-      "dvRatio": 2.45,
-      "vol20": 1322907,
-      "atrPct": 6.82,
-      "rsi14": 74.9,
-      "ibs": 0.94,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 24.18,
-      "plan": {
-        "entry": 24.18,
-        "stop": 20.88,
-        "target": 30.78,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 18.6,
-        "pStop": 37.5,
-        "pOpen": 43.9,
-        "edge": -18.9,
-        "avgR": 0.161,
-        "pass": false,
-        "avgRangePct": 8.01
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 30.3,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Beta Bionics (BBNX) Stock Looks Fully Priced On Current Sales",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/beta-bionics-bbnx-stock-looks-191810451.html?.tsrc=rss",
-            "pubDate": "Sat, 12 Dec 2026 19:18:10 +0000"
-          },
-          {
-            "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
-            "link": "https://finance.yahoo.com/healthcare/articles/beta-bionics-initiates-pivotal-study-142800495.html?.tsrc=rss",
-            "pubDate": "Wed, 09 Dec 2026 14:28:00 +0000"
-          },
-          {
-            "title": "Beta Bionics Initiates Fully Closed-Loop iLet Bionic Pancreas (iLet FCL) Pivotal Study in Adults with Type 1 and Type 2 Diabetes",
-            "link": "https://finance.yahoo.com/healthcare/articles/beta-bionics-initiates-fully-closed-210300032.html?.tsrc=rss",
-            "pubDate": "Mon, 07 Dec 2026 21:03:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "XNDU",
-      "name": "Xanadu Quantum Technologies Limited Class B Subordinate Voting Shares",
-      "sector": "Technology",
-      "industry": "Computer Manufacturing",
-      "isAdr": false,
-      "marketCapB": 0.95,
-      "close": 3.08,
-      "ret1d": 17.56,
-      "ret20d": 51.72,
-      "dvM": 55.5,
-      "dv20M": 17.4,
-      "dvRatio": 3.19,
-      "vol20": 7370095,
-      "atrPct": 10.26,
-      "rsi14": 59.3,
-      "ibs": 0.76,
-      "setups": [
-        "거래대금급증"
-      ],
-      "refPrice": 3.08,
-      "plan": {
-        "entry": 3.08,
-        "stop": 2.45,
-        "target": 4.34,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 8.3,
-        "pStop": 54.8,
-        "pOpen": 37.0,
-        "edge": -46.5,
-        "avgR": -0.38,
-        "pass": false,
-        "avgRangePct": 9.67
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Xanadu Appoints Steve Manko as Chief Financial Officer",
-            "link": "https://finance.yahoo.com/technology/articles/xanadu-appoints-steve-manko-chief-120000004.html?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 12:00:00 +0000"
-          },
-          {
-            "title": "Xanadu Quantum Technologies And 2 Other Top Quantum Computing Stocks",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xanadu-quantum-technologies-2-other-161257367.html?.tsrc=rss",
-            "pubDate": "Mon, 23 Nov 2026 16:12:57 +0000"
-          },
-          {
-            "title": "Xanadu’s PennyLane Sees 36% Adoption Increase Since 2025",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xanadu-pennylane-sees-36-adoption-120000262.html?.tsrc=rss",
-            "pubDate": "Mon, 23 Nov 2026 12:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "PVLA",
-      "name": "Palvella Therapeutics Inc. Common Stock",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Pharmaceutical Preparations",
-      "isAdr": false,
-      "marketCapB": 2.56,
-      "close": 175.0,
-      "ret1d": 6.1,
-      "ret20d": 21.02,
-      "dvM": 53.9,
-      "dv20M": 30.4,
-      "dvRatio": 1.77,
-      "vol20": 193808,
-      "atrPct": 4.56,
-      "rsi14": 65.2,
-      "ibs": 0.61,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 175.0,
-      "plan": {
-        "entry": 175.0,
-        "stop": 159.03,
-        "target": 206.94,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 20.7,
-        "pStop": 37.5,
-        "pOpen": 41.9,
-        "edge": -16.8,
-        "avgR": 0.209,
-        "pass": false,
-        "avgRangePct": 5.56
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 2,
-        "k8": [
-          {
-            "d": "2026-12-15",
-            "labels": [
-              "기타 중요 사건"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm"
-          },
-          {
-            "d": "2026-12-10",
-            "labels": [
-              "Reg FD 공시",
-              "기타 중요 사건"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/0001193125-26-492652-index.htm"
-          }
-        ],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Palvella Therapeutics Announces First Patient Dosed in Phase 3 VIRTA Trial of QTORIN™ Rapamycin in Cutaneous Venous Malformations",
-            "link": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-announces-first-patient-123000044.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 12:30:00 +0000"
-          },
-          {
-            "title": "Palvella Therapeutics Expands Development of QTORIN™ Rapamycin into mTOR-Driven Epidermal Nevi",
-            "link": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-expands-development-qtorin-123000873.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 12:30:00 +0000"
-          },
-          {
-            "title": "Palvella Therapeutics to Host Webcast to Introduce New Indication for QTORIN™ Rapamycin",
-            "link": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-host-webcast-introduce-220000535.html?.tsrc=rss",
-            "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "BLBD",
-      "name": "Blue Bird Corporation Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Construction/Ag Equipment/Trucks",
-      "isAdr": false,
-      "marketCapB": 1.19,
-      "close": 38.13,
-      "ret1d": 1.01,
-      "ret20d": -30.42,
-      "dvM": 53.8,
-      "dv20M": 49.1,
-      "dvRatio": 1.1,
-      "vol20": 1052518,
-      "atrPct": 8.94,
-      "rsi14": 25.7,
-      "ibs": 0.22,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 38.13,
-      "plan": {
-        "entry": 38.13,
-        "stop": 31.31,
-        "target": 51.77,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.0,
-        "pStop": 18.4,
-        "pOpen": 81.6,
-        "edge": -18.3,
-        "avgR": -0.302,
-        "pass": false,
-        "avgRangePct": 3.94
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Blue Bird (BLBD) Stock Looks Discounted Against Its Earnings Power",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-looks-151351697.html?.tsrc=rss",
-            "pubDate": "Sat, 12 Dec 2026 15:13:51 +0000"
-          },
-          {
-            "title": "Earnings Beat Might Change The Case For Blue Bird Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-might-change-case-141140115.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 14:11:40 +0000"
-          },
-          {
-            "title": "Why Blue Bird (BLBD) Dipped More Than Broader Market Today",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-blue-bird-blbd-dipped-215005718.html?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 21:50:05 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "ANDG",
-      "name": "Andersen Group Inc. Class A Common Stock",
-      "sector": "Consumer Discretionary",
-      "industry": "Business Services",
-      "isAdr": false,
-      "marketCapB": 5.45,
-      "close": 47.76,
-      "ret1d": 2.51,
-      "ret20d": -24.01,
-      "dvM": 49.2,
-      "dv20M": 28.9,
-      "dvRatio": 1.7,
-      "vol20": 522411,
-      "atrPct": 6.15,
-      "rsi14": 30.4,
-      "ibs": 0.65,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 47.76,
-      "plan": {
-        "entry": 47.76,
-        "stop": 41.88,
-        "target": 59.52,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.4,
-        "pStop": 22.6,
-        "pOpen": 76.9,
-        "edge": -22.2,
-        "avgR": -0.134,
-        "pass": false,
-        "avgRangePct": 4.48
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 18.7,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Andersen Group establishes new tax business in India",
-            "link": "https://www.internationalaccountingbulletin.com/news/andersen-group-establishes-new-tax-business-in-india/?.tsrc=rss",
-            "pubDate": "Mon, 07 Dec 2026 08:58:41 +0000"
-          },
-          {
-            "title": "Andersen Group Inc. Expands Presence in India with New Tax Firm",
-            "link": "https://finance.yahoo.com/economy/policy/articles/andersen-group-inc-expands-presence-140000578.html?.tsrc=rss",
-            "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000"
-          },
-          {
-            "title": "Andersen Appoints Joe Karczewski Chair of Its Internal Andersen Tax Board",
-            "link": "https://finance.yahoo.com/small-business/articles/andersen-appoints-joe-karczewski-chair-150000972.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "CRC",
-      "name": "California Resources Corporation Common Stock",
+      "date": "2026-12-16",
+      "symbol": "SLB",
+      "name": "SLB Limited Common Shares",
       "sector": "Energy",
-      "industry": "Oil & Gas Production",
+      "industry": "Oilfield Services/Equipment",
       "isAdr": false,
-      "marketCapB": 3.48,
-      "close": 39.46,
-      "ret1d": 0.03,
-      "ret20d": -16.15,
-      "dvM": 45.1,
-      "dv20M": 35.5,
-      "dvRatio": 1.27,
-      "vol20": 809236,
-      "atrPct": 4.03,
-      "rsi14": 23.3,
-      "ibs": 0.45,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 39.46,
-      "plan": {
-        "entry": 39.46,
-        "stop": 36.28,
-        "target": 45.82,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.1,
-        "pStop": 45.8,
-        "pOpen": 54.1,
-        "edge": -45.7,
-        "avgR": -0.469,
-        "pass": false,
-        "avgRangePct": 3.36
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 40.1,
-        "niYoY": -592.2,
-        "news": [
-          {
-            "title": "Goldman starts California Resources at Buy, downgrades Ovintiv",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-starts-california-resources-buy-132109482.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 13:21:09 +0000"
-          },
-          {
-            "title": "California Resources (CRC) Stock Could Trade Below Fair Value Even Now",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/california-resources-crc-stock-could-161542864.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 16:15:42 +0000"
-          },
-          {
-            "title": "Why Is California Resources (CRC) Down 10.7% Since Last Earnings Report?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-california-resources-crc-down-153009931.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 15:30:09 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "HSAI",
-      "name": "Hesai Group American Depositary Share",
-      "sector": "Industrials",
-      "industry": "Industrial Machinery/Components",
-      "isAdr": true,
-      "marketCapB": 2.32,
-      "close": 14.76,
-      "ret1d": 8.21,
-      "ret20d": 11.56,
-      "dvM": 44.2,
-      "dv20M": 17.1,
-      "dvRatio": 2.59,
-      "vol20": 1323718,
-      "atrPct": 4.74,
-      "rsi14": 60.4,
-      "ibs": 0.74,
-      "setups": [
-        "신고가돌파",
-        "거래대금급증"
-      ],
-      "refPrice": 14.76,
-      "plan": {
-        "entry": 14.76,
-        "stop": 13.36,
-        "target": 17.56,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 17.2,
-        "pStop": 54.0,
-        "pOpen": 28.9,
-        "edge": -36.8,
-        "avgR": -0.126,
-        "pass": false,
-        "avgRangePct": 3.99
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hesai-hsai-stock-may-35-001459034.html?.tsrc=rss",
-            "pubDate": "Sat, 12 Dec 2026 00:14:59 +0000"
-          },
-          {
-            "title": "Hesai Group (HSAI) Jumped, But What Is Behind The Latest Attention?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hesai-group-hsai-jumped-behind-011726325.html?.tsrc=rss",
-            "pubDate": "Sat, 28 Nov 2026 01:17:26 +0000"
-          },
-          {
-            "title": "Hesai Group Announces Inclusion as a Constituent of the Hang Seng TECH Index",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/hesai-group-announces-inclusion-constituent-003500627.html?.tsrc=rss",
-            "pubDate": "Mon, 23 Nov 2026 00:35:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "PLAB",
-      "name": "Photronics Inc. Common Stock",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "isAdr": false,
-      "marketCapB": 1.13,
-      "close": 19.13,
-      "ret1d": 2.03,
-      "ret20d": -27.26,
-      "dvM": 43.2,
-      "dv20M": 39.3,
-      "dvRatio": 1.1,
-      "vol20": 1697661,
-      "atrPct": 8.68,
-      "rsi14": 31.2,
-      "ibs": 0.29,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 19.13,
-      "plan": {
-        "entry": 19.13,
-        "stop": 15.81,
-        "target": 25.77,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 0.4,
-        "pStop": 26.5,
-        "pOpen": 73.1,
-        "edge": -26.0,
-        "avgR": -0.272,
-        "pass": false,
-        "avgRangePct": 4.12
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 1,
-        "k8": [
-          {
-            "d": "2026-12-09",
-            "labels": [
-              "실적 발표"
-            ],
-            "u": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/0001140361-26-047453-index.htm"
-          }
-        ],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Learn Why The Bull Case For Photronics (PLAB) Could Change Following Full Year Earnings",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-photronics-051353032.html?.tsrc=rss",
-            "pubDate": "Sat, 12 Dec 2026 05:13:53 +0000"
-          },
-          {
-            "title": "Photronics (PLAB) Stock May Be 47% Undervalued Despite Expansion Spending",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/photronics-plab-stock-may-47-032114049.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 03:21:14 +0000"
-          },
-          {
-            "title": "Photronics: 3 Key Takeaways for Long-Term Investors",
-            "link": "https://www.fool.com/earnings/takeaways/2026/12/10/photronics-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-            "pubDate": "Thu, 10 Dec 2026 15:33:51 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "SWBI",
-      "name": "Smith & Wesson Brands Inc. Common Stock",
-      "sector": "Industrials",
-      "industry": "Ordnance And Accessories",
-      "isAdr": false,
-      "marketCapB": 0.94,
-      "close": 17.44,
-      "ret1d": 4.12,
-      "ret20d": 9.62,
-      "dvM": 41.8,
-      "dv20M": 15.4,
-      "dvRatio": 2.72,
-      "vol20": 966646,
-      "atrPct": 6.28,
-      "rsi14": 65.1,
+      "marketCapB": 61.81,
+      "close": 41.9,
+      "ret1d": 0.26,
+      "ret20d": -14.4,
+      "dvM": 574.6,
+      "dv20M": 486.9,
+      "dvRatio": 1.18,
+      "vol20": 10351732,
+      "atrPct": 3.29,
+      "rsi14": 27.0,
       "ibs": 0.3,
       "setups": [
-        "거래대금급증"
+        "과매도반등"
       ],
-      "refPrice": 17.44,
+      "refPrice": 41.9,
       "plan": {
-        "entry": 17.44,
-        "stop": 15.25,
-        "target": 21.82,
+        "entry": 41.9,
+        "stop": 39.15,
+        "target": 47.4,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 4.8,
-        "pStop": 7.0,
-        "pOpen": 88.3,
-        "edge": -2.2,
-        "avgR": 0.344,
+        "pTarget": 2.6,
+        "pStop": 50.6,
+        "pOpen": 46.8,
+        "edge": -48.0,
+        "avgR": -0.407,
         "pass": false,
-        "avgRangePct": 4.12
+        "avgRangePct": 2.99
       },
       "badges": {
         "ptrBuyCount": 0,
         "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": 21.8,
-        "niYoY": 91.5,
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-15",
+            "labels": [
+              "임원·이사 변경"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/0001193125-26-496712-index.htm"
+          }
+        ],
+        "revYoY": 5.8,
+        "niYoY": -0.5,
         "news": [
           {
-            "title": "Smith & Wesson: 3 Key Takeaways for Long-Term Investors",
-            "link": "https://www.fool.com/earnings/takeaways/2026/12/06/smith-and-wesson-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-            "pubDate": "Sun, 06 Dec 2026 06:52:28 +0000"
+            "title": "2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline",
+            "link": "https://finance.yahoo.com/news/2027-plans-land-across-oil-181700137.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 18:17:00 +0000"
           },
           {
-            "title": "Smith & Wesson (SWBI) Q2 2027 Earnings Call Transcript",
-            "link": "https://www.fool.com/earnings/call-transcripts/2026/12/04/smith-wesson-swbi-q2-2027-earnings-call-transcript/?.tsrc=rss",
-            "pubDate": "Fri, 04 Dec 2026 15:30:50 +0000"
+            "title": "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+            "link": "https://finance.yahoo.com/energy/articles/slb-slb-signaling-ultra-deepwater-131220922.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 13:12:20 +0000"
           },
           {
-            "title": "Smith & Wesson Brands, Inc. Q2 2027 Earnings Call Summary",
-            "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-smith-wesson-brands-inc-q2-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-            "pubDate": "Fri, 04 Dec 2026 13:30:00 +0000"
+            "title": "SLB (SLB) Secures Another Guyana Contract, Is The Stock Still Undervalued?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/slb-slb-secures-another-guyana-120915820.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 12:09:15 +0000"
           }
         ]
       }
     },
     {
-      "date": "2026-12-15",
-      "symbol": "QFIN",
-      "name": "Qfin Holdings Inc. American Depositary Shares",
+      "date": "2026-12-16",
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares Incorporated Common Stock",
       "sector": "Finance",
-      "industry": "Finance: Consumer Services",
-      "isAdr": true,
-      "marketCapB": 0.82,
-      "close": 6.74,
-      "ret1d": 4.98,
-      "ret20d": 34.53,
-      "dvM": 38.9,
-      "dv20M": 18.9,
-      "dvRatio": 2.06,
-      "vol20": 3688030,
-      "atrPct": 6.81,
-      "rsi14": 74.8,
-      "ibs": 0.69,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 6.74,
-      "plan": {
-        "entry": 6.74,
-        "stop": 5.82,
-        "target": 8.58,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 4.8,
-        "pStop": 33.3,
-        "pOpen": 61.9,
-        "edge": -28.5,
-        "avgR": -0.181,
-        "pass": false,
-        "avgRangePct": 5.5
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "New Strong Sell Stocks for December 11th",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-december-11th-082100571.html?.tsrc=rss",
-            "pubDate": "Fri, 11 Dec 2026 08:21:00 +0000"
-          },
-          {
-            "title": "Qfin Holdings, Inc.'s Vietnam Subsidiary Signs Digital Finance MoU at APEC Sideline Forum",
-            "link": "https://finance.yahoo.com/technology/ai/articles/qfin-holdings-inc-vietnam-subsidiary-101900724.html?.tsrc=rss",
-            "pubDate": "Tue, 08 Dec 2026 10:19:00 +0000"
-          },
-          {
-            "title": "Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155121695.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 15:51:21 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "BMA",
-      "name": "Banco Macro S.A.  ADR (representing Ten Class B Common Shares)",
-      "sector": "Finance",
-      "industry": "Commercial Banks",
-      "isAdr": true,
-      "marketCapB": 2.98,
-      "close": 56.61,
-      "ret1d": 3.74,
-      "ret20d": 5.13,
-      "dvM": 38.1,
-      "dv20M": 19.2,
-      "dvRatio": 1.98,
-      "vol20": 367600,
-      "atrPct": 4.99,
-      "rsi14": 55.4,
-      "ibs": 0.78,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 56.61,
-      "plan": {
-        "entry": 56.61,
-        "stop": 50.96,
-        "target": 67.91,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.5,
-        "pStop": 46.6,
-        "pOpen": 51.9,
-        "edge": -45.2,
-        "avgR": -0.409,
-        "pass": false,
-        "avgRangePct": 4.53
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Banco Macro: 3 Key Takeaways for Long-Term Investors",
-            "link": "https://www.fool.com/earnings/takeaways/2026/12/14/banco-macro-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 09:06:45 +0000"
-          },
-          {
-            "title": "What Banco Macro Holders Got Wrong Before The Slide",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/banco-macro-holders-got-wrong-021052080.html?.tsrc=rss",
-            "pubDate": "Wed, 02 Dec 2026 02:10:52 +0000"
-          },
-          {
-            "title": "Banco Macro (BMA) Q3 2026 Earnings Call Transcript",
-            "link": "https://www.fool.com/earnings/call-transcripts/2026/12/01/banco-macro-bma-q3-2026-earnings-call-transcript/?.tsrc=rss",
-            "pubDate": "Tue, 01 Dec 2026 15:43:37 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "DGII",
-      "name": "Digi International Inc. Common Stock",
-      "sector": "Telecommunications",
-      "industry": "Computer Communications Equipment",
+      "industry": "Major Banks",
       "isAdr": false,
-      "marketCapB": 2.31,
-      "close": 60.78,
-      "ret1d": 1.55,
-      "ret20d": 14.81,
-      "dvM": 33.4,
-      "dv20M": 22.1,
-      "dvRatio": 1.51,
-      "vol20": 397983,
-      "atrPct": 3.94,
-      "rsi14": 52.5,
-      "ibs": 0.17,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 60.78,
-      "plan": {
-        "entry": 60.78,
-        "stop": 55.99,
-        "target": 70.36,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 13.6,
-        "pStop": 52.2,
-        "pOpen": 34.2,
-        "edge": -38.6,
-        "avgR": -0.234,
-        "pass": false,
-        "avgRangePct": 4.34
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Digi International Completes Acquisition of Disruptive Technologies, Expanding SmartSense Physical-World Intelligence Capabilities",
-            "link": "https://finance.yahoo.com/technology/articles/digi-international-completes-acquisition-disruptive-200000290.html?.tsrc=rss",
-            "pubDate": "Tue, 24 Nov 2026 20:00:00 +0000"
-          },
-          {
-            "title": "A $2.9 Billion Fund Just Bought These 3 Stocks",
-            "link": "https://www.tikr.com/blog/a-2-9-billion-fund-just-bought-these-3-stocks-2?ref=yahoofinance&tlnk=yf-261123-8qp52jwg&.tsrc=rss",
-            "pubDate": "Mon, 23 Nov 2026 17:13:43 +0000"
-          },
-          {
-            "title": "Global Grid Edge Cellular Router Market Size, Share, Trends, and Forecast 2026-2030 | Capture 14.3% CAGR as Cisco, Siemens, Nokia, and Digi International Scale 5G Edge Security",
-            "link": "https://finance.yahoo.com/technology/articles/global-grid-edge-cellular-router-150100541.html?.tsrc=rss",
-            "pubDate": "Wed, 18 Nov 2026 15:01:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "DMRA",
-      "name": "Damora Therapeutics Inc. Ordinary Shares",
-      "sector": "Health Care",
-      "industry": "Biotechnology: Pharmaceutical Preparations",
-      "isAdr": false,
-      "marketCapB": 2.0,
-      "close": 32.39,
-      "ret1d": 1.28,
-      "ret20d": 43.99,
-      "dvM": 30.2,
-      "dv20M": 17.8,
-      "dvRatio": 1.7,
-      "vol20": 682021,
-      "atrPct": 6.49,
-      "rsi14": 74.6,
-      "ibs": 0.34,
-      "setups": [
-        "신고가돌파"
-      ],
-      "refPrice": 32.39,
-      "plan": {
-        "entry": 32.39,
-        "stop": 28.19,
-        "target": 40.79,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 19.2,
-        "pStop": 19.8,
-        "pOpen": 61.1,
-        "edge": -0.6,
-        "avgR": 0.437,
-        "pass": false,
-        "avgRangePct": 7.38
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": null,
-        "niYoY": null,
-        "news": [
-          {
-            "title": "Does Early Blood Cancer Data Change The Bull Case For Damora Therapeutics Stock?",
-            "link": "https://finance.yahoo.com/healthcare/articles/does-early-blood-cancer-data-011255683.html?.tsrc=rss",
-            "pubDate": "Wed, 16 Dec 2026 01:12:55 +0000"
-          },
-          {
-            "title": "Incyte Hops On The Bull, Dragging A Key Rival On The Ride",
-            "link": "https://finance.yahoo.com/m/6de6da96-7b5c-3309-955f-becb20cc8743/incyte-hops-on-the-bull%2C.html?.tsrc=rss",
-            "pubDate": "Mon, 14 Dec 2026 21:19:43 +0000"
-          },
-          {
-            "title": "Damora Therapeutics (DMRA) Stock Looks Pricey As Book Value Questions Grow",
-            "link": "https://finance.yahoo.com/healthcare/articles/damora-therapeutics-dmra-stock-looks-141633922.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 14:16:33 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "FLO",
-      "name": "Flowers Foods Inc. Common Stock",
-      "sector": "Consumer Staples",
-      "industry": "Packaged Foods",
-      "isAdr": false,
-      "marketCapB": 0.86,
-      "close": 4.04,
-      "ret1d": 1.76,
-      "ret20d": -22.9,
-      "dvM": 30.0,
-      "dv20M": 53.1,
-      "dvRatio": 0.56,
-      "vol20": 11198267,
-      "atrPct": 6.77,
-      "rsi14": 30.0,
+      "marketCapB": 25.89,
+      "close": 12.84,
+      "ret1d": 1.66,
+      "ret20d": -15.53,
+      "dvM": 569.4,
+      "dv20M": 398.5,
+      "dvRatio": 1.43,
+      "vol20": 28872739,
+      "atrPct": 3.29,
+      "rsi14": 26.4,
       "ibs": 0.83,
       "setups": [
         "과매도반등"
       ],
-      "refPrice": 4.04,
+      "refPrice": 12.84,
       "plan": {
-        "entry": 4.04,
-        "stop": 3.49,
-        "target": 5.14,
+        "entry": 12.84,
+        "stop": 11.99,
+        "target": 14.54,
         "holdDays": 10
       },
       "tm": {
-        "pTarget": 1.1,
-        "pStop": 36.7,
-        "pOpen": 62.3,
-        "edge": -35.6,
-        "avgR": -0.371,
+        "pTarget": 0.2,
+        "pStop": 35.3,
+        "pOpen": 64.4,
+        "edge": -35.1,
+        "avgR": -0.404,
         "pass": false,
-        "avgRangePct": 5.16
-      },
-      "badges": {
-        "ptrBuyCount": 0,
-        "ptrBuys": [],
-        "k8Count": 0,
-        "k8": [],
-        "revYoY": -4.7,
-        "niYoY": -63.6,
-        "news": [
-          {
-            "title": "FLOWERS FOODS ANNOUNCES RETIREMENT OF CHIEF BRAND OFFICER",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-announces-retirement-chief-210500888.html?.tsrc=rss",
-            "pubDate": "Thu, 03 Dec 2026 21:05:00 +0000"
-          },
-          {
-            "title": "S&P downgrades Flowers Foods to ‘BB’ on earnings pressure and covenant risks",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/p-downgrades-flowers-foods-bb-203623086.html?.tsrc=rss",
-            "pubDate": "Mon, 23 Nov 2026 20:36:23 +0000"
-          },
-          {
-            "title": "FLOWERS FOODS DECLARES QUARTERLY DIVIDEND",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-declares-quarterly-dividend-140000088.html?.tsrc=rss",
-            "pubDate": "Fri, 20 Nov 2026 14:00:00 +0000"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "CUBI",
-      "name": "Customers Bancorp Inc Common Stock",
-      "sector": "Finance",
-      "industry": "Major Banks",
-      "isAdr": false,
-      "marketCapB": 2.3,
-      "close": 69.07,
-      "ret1d": 0.66,
-      "ret20d": -18.55,
-      "dvM": 29.4,
-      "dv20M": 31.4,
-      "dvRatio": 0.94,
-      "vol20": 415812,
-      "atrPct": 3.92,
-      "rsi14": 25.6,
-      "ibs": 0.61,
-      "setups": [
-        "과매도반등"
-      ],
-      "refPrice": 69.07,
-      "plan": {
-        "entry": 69.07,
-        "stop": 63.65,
-        "target": 79.91,
-        "holdDays": 10
-      },
-      "tm": {
-        "pTarget": 1.6,
-        "pStop": 26.8,
-        "pOpen": 71.7,
-        "edge": -25.2,
-        "avgR": -0.222,
-        "pass": false,
-        "avgRangePct": 2.8
+        "avgRangePct": 2.34
       },
       "badges": {
         "ptrBuyCount": 0,
@@ -2613,30 +2018,630 @@
         "k8Count": 1,
         "k8": [
           {
-            "d": "2026-12-09",
+            "d": "2026-12-15",
             "labels": [
               "기타 중요 사건"
             ],
-            "u": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/0001488813-26-000110-index.htm"
+            "u": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000096/0000049196-26-000096-index.htm"
+          }
+        ],
+        "revYoY": 14.2,
+        "niYoY": 14.6,
+        "news": [
+          {
+            "title": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/huntington-bancshares-incorporated-declares-cash-211500477.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 21:15:00 +0000"
+          },
+          {
+            "title": "Cyber Concerns Magnify Huntington Bank’s Worst Year Since 2009",
+            "link": "https://finance.yahoo.com/m/9e2b03a3-7ab7-3ef8-af2f-7eed098a7124/cyber-concerns-magnify.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 00:15:00 +0000"
+          },
+          {
+            "title": "Wall Street's cybersecurity worries are spreading to Main Street: 'No room for complacency'",
+            "link": "https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html?.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 16:41:50 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "PNC",
+      "name": "PNC Financial Services Group Inc. (The) Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 75.97,
+      "close": 191.48,
+      "ret1d": 0.56,
+      "ret20d": -14.64,
+      "dvM": 559.8,
+      "dv20M": 393.6,
+      "dvRatio": 1.42,
+      "vol20": 1872290,
+      "atrPct": 2.73,
+      "rsi14": 21.9,
+      "ibs": 0.86,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 191.48,
+      "plan": {
+        "entry": 191.48,
+        "stop": 181.04,
+        "target": 212.36,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.2,
+        "pStop": 41.1,
+        "pOpen": 58.7,
+        "edge": -40.9,
+        "avgR": -0.458,
+        "pass": false,
+        "avgRangePct": 2.12
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 10.9,
+        "niYoY": 15.1,
+        "news": [
+          {
+            "title": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here’s What Happens if One Cuts",
+            "link": "https://www.tikr.com/blog/an-850000-portfolio-in-extra-space-storage-pnc-and-american-homes-4-rent-pays-34739-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261216-68qq99h3&.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 23:21:00 +0000"
+          },
+          {
+            "title": "3 Banking Stocks Tied To Higher Rates Including Bank Of America",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/3-banking-stocks-tied-higher-100817083.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 10:08:17 +0000"
+          },
+          {
+            "title": "PNC Financial Services Group (PNC) Stock May Still Be A Bargain On Earnings",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/pnc-financial-services-group-pnc-011221918.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 01:12:21 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "XENE",
+      "name": "Xenon Pharmaceuticals Inc. Common Shares",
+      "sector": "Health Care",
+      "industry": "Biotechnology: Pharmaceutical Preparations",
+      "isAdr": false,
+      "marketCapB": 5.2,
+      "close": 52.86,
+      "ret1d": 24.88,
+      "ret20d": 36.31,
+      "dvM": 546.7,
+      "dv20M": 54.1,
+      "dvRatio": 10.1,
+      "vol20": 1346020,
+      "atrPct": 4.04,
+      "rsi14": 80.6,
+      "ibs": 0.4,
+      "setups": [
+        "신고가돌파"
+      ],
+      "refPrice": 52.86,
+      "plan": {
+        "entry": 52.86,
+        "stop": 48.59,
+        "target": 61.4,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 20.4,
+        "pStop": 21.1,
+        "pOpen": 58.6,
+        "edge": -0.7,
+        "avgR": 0.628,
+        "pass": false,
+        "avgRangePct": 3.72
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-16",
+            "labels": [
+              "Reg FD 공시"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm"
           }
         ],
         "revYoY": null,
-        "niYoY": 3.5,
+        "niYoY": null,
         "news": [
           {
-            "title": "Customers Bank and FISPAN Launch Customers Bank Connect to Bring Banking Directly into Clients' ERP Systems",
-            "link": "https://finance.yahoo.com/technology/articles/customers-bank-fispan-launch-customers-140000379.html?.tsrc=rss",
+            "title": "Xenon Pharmaceuticals Stock Has The Bull Case Changed After Phase 3 Depression Results",
+            "link": "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-stock-bull-case-012547691.html?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 01:25:47 +0000"
+          },
+          {
+            "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25%",
+            "link": "https://finance.yahoo.com/m/aac09bee-3d05-3b58-b465-659c6b0d94a3/the-surprise-reason-xenon.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:14:53 +0000"
+          },
+          {
+            "title": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+            "link": "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-stocks-soar-23-190111399.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:01:11 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "FITB",
+      "name": "Fifth Third Bancorp Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 40.68,
+      "close": 45.03,
+      "ret1d": 0.69,
+      "ret20d": -13.85,
+      "dvM": 503.0,
+      "dv20M": 345.4,
+      "dvRatio": 1.46,
+      "vol20": 6999300,
+      "atrPct": 2.69,
+      "rsi14": 23.8,
+      "ibs": 0.86,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 45.03,
+      "plan": {
+        "entry": 45.03,
+        "stop": 42.61,
+        "target": 49.87,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.8,
+        "pStop": 42.6,
+        "pOpen": 56.5,
+        "edge": -41.8,
+        "avgR": -0.403,
+        "pass": false,
+        "avgRangePct": 2.22
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": null,
+        "niYoY": 33.4,
+        "news": [
+          {
+            "title": "Fifth Third Bank Invests $5 Million to Help Communities Lower Energy Costs and Strengthen Resiliency",
+            "link": "https://finance.yahoo.com/energy/articles/fifth-third-bank-invests-5-194900353.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:49:00 +0000"
+          },
+          {
+            "title": "Fifth Third Bancorp (FITB) Stock Looks About Right On Earnings",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/fifth-third-bancorp-fitb-stock-180910267.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 18:09:10 +0000"
+          },
+          {
+            "title": "Want $25,000 In Passive Income? Invest About $293,000 In Each of These 2 Bank Stocks",
+            "link": "https://247wallst.com/investing/2026/12/15/want-25000-in-passive-income-invest-about-293000-in-each-of-these-2-bank-stocks/?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 17:47:36 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "GH",
+      "name": "Guardant Health Inc. Common Stock",
+      "sector": "Health Care",
+      "industry": "Medical Specialities",
+      "isAdr": false,
+      "marketCapB": 23.72,
+      "close": 175.28,
+      "ret1d": 4.83,
+      "ret20d": 22.33,
+      "dvM": 487.8,
+      "dv20M": 302.4,
+      "dvRatio": 1.61,
+      "vol20": 1904428,
+      "atrPct": 4.43,
+      "rsi14": 60.4,
+      "ibs": 0.74,
+      "setups": [
+        "신고가돌파"
+      ],
+      "refPrice": 175.28,
+      "plan": {
+        "entry": 175.28,
+        "stop": 159.74,
+        "target": 206.36,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 10.3,
+        "pStop": 41.2,
+        "pOpen": 48.4,
+        "edge": -30.9,
+        "avgR": -0.007,
+        "pass": false,
+        "avgRangePct": 5.2
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 36.1,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Cancer Tumor Profiling Market Forecast to Grow from $12.02 Billion (2026) to $19.87 Billion by 2031, Profiling Roche, Illumina, Guardant Health & 22 Other Key Players",
+            "link": "https://finance.yahoo.com/healthcare/articles/cancer-tumor-profiling-market-forecast-153500788.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 15:35:00 +0000"
+          },
+          {
+            "title": "Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical Development with Insights from Guardant Infinity™ Platform",
+            "link": "https://finance.yahoo.com/healthcare/articles/guardant-health-announces-partnership-pheast-213000182.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 21:30:00 +0000"
+          },
+          {
+            "title": "Guardant Health, Inc. (GH) Grew Revenue 44%: Could Wider Insurance Coverage Fuel Its Next Rally?",
+            "link": "https://finance.yahoo.com/healthcare/articles/guardant-health-inc-gh-grew-195252227.html?.tsrc=rss",
+            "pubDate": "Wed, 09 Dec 2026 19:52:52 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "TFC",
+      "name": "Truist Financial Corporation Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 48.9,
+      "close": 40.81,
+      "ret1d": 1.34,
+      "ret20d": -15.77,
+      "dvM": 468.7,
+      "dv20M": 365.5,
+      "dvRatio": 1.28,
+      "vol20": 8049544,
+      "atrPct": 3.0,
+      "rsi14": 23.9,
+      "ibs": 0.88,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 40.81,
+      "plan": {
+        "entry": 40.81,
+        "stop": 38.36,
+        "target": 45.71,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.4,
+        "pStop": 37.1,
+        "pOpen": 62.5,
+        "edge": -36.7,
+        "avgR": -0.377,
+        "pass": false,
+        "avgRangePct": 2.16
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-16",
+            "labels": [
+              "임원·이사 변경",
+              "Reg FD 공시"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/0000092230-26-000135-index.htm"
+          }
+        ],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Ralph A. LaRossa appointed to Truist Board of Directors",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/ralph-larossa-appointed-truist-board-213000459.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 21:30:00 +0000"
+          },
+          {
+            "title": "UnitedHealth's 2027 Targets Mark 'Solid' Starting Point, Truist Says",
+            "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-2027-targets-mark-190105593.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 19:01:05 +0000"
+          },
+          {
+            "title": "CarMax's Q3 Used Unit Comp to Reflect Improvement From Pricing Investments, FTC Enforcement, Truist Says",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/carmax-apos-q3-used-unit-202754692.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 20:27:54 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "USB",
+      "name": "U.S. Bancorp Common Stock",
+      "sector": "Finance",
+      "industry": "Major Banks",
+      "isAdr": false,
+      "marketCapB": 79.03,
+      "close": 50.74,
+      "ret1d": 0.5,
+      "ret20d": -14.26,
+      "dvM": 452.4,
+      "dv20M": 424.5,
+      "dvRatio": 1.07,
+      "vol20": 7598048,
+      "atrPct": 2.69,
+      "rsi14": 23.1,
+      "ibs": 0.73,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 50.74,
+      "plan": {
+        "entry": 50.74,
+        "stop": 48.02,
+        "target": 56.18,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 0.7,
+        "pStop": 41.1,
+        "pOpen": 58.1,
+        "edge": -40.4,
+        "avgR": -0.401,
+        "pass": false,
+        "avgRangePct": 2.04
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": 8.7,
+        "niYoY": 10.0,
+        "news": [
+          {
+            "title": "Better Dividend Stock for Retirees: U.S. Bancorp vs. Hartford Insurance",
+            "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-u-s-bancorp-vs-hartford-insurance?ref=yahoofinancedividend&tlnk=yf-261214-rjfxxv6v&.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 17:42:31 +0000"
+          },
+          {
+            "title": "U.S. Bancorp vs. Cincinnati Financial: Which Dividend Stock Pays You More in 10 Years?",
+            "link": "https://www.tikr.com/blog/u-s-bancorp-vs-cincinnati-financial-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261214-mjx2xg8j&.tsrc=rss",
+            "pubDate": "Mon, 14 Dec 2026 15:21:56 +0000"
+          },
+          {
+            "title": "U.S. Bancorp vs. Associated Banc-Corp: Which Dividend Stock Pays You More in 10 Years?",
+            "link": "https://www.tikr.com/blog/u-s-bancorp-vs-associated-banc-corp-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261210-j5w8hx3x&.tsrc=rss",
+            "pubDate": "Thu, 10 Dec 2026 20:07:21 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "PPL",
+      "name": "PPL Corporation Common Stock",
+      "sector": "Utilities",
+      "industry": "Electric Utilities: Central",
+      "isAdr": false,
+      "marketCapB": 24.4,
+      "close": 32.43,
+      "ret1d": 0.37,
+      "ret20d": -7.84,
+      "dvM": 444.3,
+      "dv20M": 301.8,
+      "dvRatio": 1.47,
+      "vol20": 8781363,
+      "atrPct": 1.86,
+      "rsi14": 25.6,
+      "ibs": 0.65,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 32.43,
+      "plan": {
+        "entry": 32.43,
+        "stop": 31.22,
+        "target": 34.85,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 2.8,
+        "pStop": 30.2,
+        "pOpen": 67.0,
+        "edge": -27.4,
+        "avgR": -0.049,
+        "pass": false,
+        "avgRangePct": 1.6
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-15",
+            "labels": [
+              "직접 금융채무"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000054/0000922224-26-000054-index.htm"
+          }
+        ],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Camus Energy and PPL Corporation Expand Partnership to Support Growing Electricity Demand",
+            "link": "https://finance.yahoo.com/energy/articles/camus-energy-ppl-corporation-expand-140000160.html?.tsrc=rss",
             "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000"
           },
           {
-            "title": "Should Value Investors Buy Customers Bancorp (CUBI) Stock?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-customers-bancorp-134003347.html?.tsrc=rss",
-            "pubDate": "Tue, 15 Dec 2026 13:40:03 +0000"
+            "title": "How Can PPL Capitalize on Economic Growth Across Its Territories?",
+            "link": "https://finance.yahoo.com/economy/articles/ppl-capitalize-economic-growth-across-161500897.html?.tsrc=rss",
+            "pubDate": "Tue, 08 Dec 2026 16:15:00 +0000"
           },
           {
-            "title": "Customers Bancorp stock rises on $50M share repurchase authorization",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/customers-bancorp-stock-rises-50m-232700015.html?.tsrc=rss",
-            "pubDate": "Wed, 09 Dec 2026 23:27:00 +0000"
+            "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
+            "link": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/?.tsrc=rss",
+            "pubDate": "Mon, 07 Dec 2026 14:40:40 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ETR",
+      "name": "Entergy Corporation Common Stock",
+      "sector": "Utilities",
+      "industry": "Electric Utilities: Central",
+      "isAdr": false,
+      "marketCapB": 48.3,
+      "close": 101.07,
+      "ret1d": 1.05,
+      "ret20d": -6.04,
+      "dvM": 443.6,
+      "dv20M": 407.6,
+      "dvRatio": 1.09,
+      "vol20": 3840624,
+      "atrPct": 2.2,
+      "rsi14": 34.4,
+      "ibs": 0.65,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 101.07,
+      "plan": {
+        "entry": 101.07,
+        "stop": 96.62,
+        "target": 109.97,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 3.2,
+        "pStop": 28.0,
+        "pOpen": 68.8,
+        "edge": -24.8,
+        "avgR": 0.016,
+        "pass": false,
+        "avgRangePct": 1.88
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 0,
+        "k8": [],
+        "revYoY": null,
+        "niYoY": null,
+        "news": [
+          {
+            "title": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+            "link": "https://finance.yahoo.com/energy/articles/metas-data-center-richland-parish-005000384.html?.tsrc=rss",
+            "pubDate": "Thu, 17 Dec 2026 00:50:00 +0000"
+          },
+          {
+            "title": "Is Entergy Stock Outperforming the S&P 500?",
+            "link": "https://www.barchart.com/story/news/9307590/is-entergy-stock-outperforming-the-s-p-500?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 12:14:26 +0000"
+          },
+          {
+            "title": "Is Entergy (ETR) Priced For Too Much Dividend Growth?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/entergy-etr-priced-too-much-151051291.html?.tsrc=rss",
+            "pubDate": "Tue, 15 Dec 2026 15:10:51 +0000"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "MET",
+      "name": "MetLife Inc. Common Stock",
+      "sector": "Finance",
+      "industry": "Life Insurance",
+      "isAdr": false,
+      "marketCapB": 54.04,
+      "close": 85.99,
+      "ret1d": 0.83,
+      "ret20d": -15.28,
+      "dvM": 429.8,
+      "dv20M": 388.6,
+      "dvRatio": 1.11,
+      "vol20": 4044766,
+      "atrPct": 3.0,
+      "rsi14": 23.6,
+      "ibs": 0.76,
+      "setups": [
+        "과매도반등"
+      ],
+      "refPrice": 85.99,
+      "plan": {
+        "entry": 85.99,
+        "stop": 80.83,
+        "target": 96.31,
+        "holdDays": 10
+      },
+      "tm": {
+        "pTarget": 1.6,
+        "pStop": 32.9,
+        "pOpen": 65.5,
+        "edge": -31.3,
+        "avgR": -0.178,
+        "pass": false,
+        "avgRangePct": 2.3
+      },
+      "badges": {
+        "ptrBuyCount": 0,
+        "ptrBuys": [],
+        "k8Count": 1,
+        "k8": [
+          {
+            "d": "2026-12-15",
+            "labels": [
+              "기타 중요 사건"
+            ],
+            "u": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/0001099219-26-000069-index.htm"
+          }
+        ],
+        "revYoY": 17.2,
+        "niYoY": 167.5,
+        "news": [
+          {
+            "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+            "link": "https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 16:37:06 +0000"
+          },
+          {
+            "title": "MetLife's Asset Management Growth Supports Earnings Diversification",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/metlifes-asset-management-growth-supports-154400628.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 15:44:00 +0000"
+          },
+          {
+            "title": "‘Fertile Ground for Bad Actors,’ Says Analyst as MetLife Joins Growing List of Insurers Hit by Cyberattacks",
+            "link": "https://finance.yahoo.com/technology/ai/articles/fertile-ground-bad-actors-says-050016420.html?.tsrc=rss",
+            "pubDate": "Wed, 16 Dec 2026 05:00:16 +0000"
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "off": false,
   "k8names": {
     "1.01": "중요 계약 체결",
@@ -23,6 +23,864 @@
     "8.01": "기타 중요 사건"
   },
   "k8": [
+    {
+      "d": "2026-12-16",
+      "s": "XENE",
+      "nm": "Xenon Pharmaceuticals Inc. Common Shares",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "WULF",
+      "nm": "TeraWulf Inc. Common Stock",
+      "it": [
+        "7.01",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "WMS",
+      "nm": "Advanced Drainage Systems Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000050/0001604028-26-000050-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "WLYB",
+      "nm": "John Wiley & Sons Inc. Common Stock",
+      "it": [
+        "1.01",
+        "1.02",
+        "2.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "VYLR",
+      "nm": "Vylor Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/0001193125-26-498698-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "UUUU",
+      "nm": "Energy Fuels Inc Ordinary Shares (Canada)",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "UNFI",
+      "nm": "United Natural Foods Inc. Common Stock",
+      "it": [
+        "5.02",
+        "5.03",
+        "5.07"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000042/0001020859-26-000042-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "UMH",
+      "nm": "UMH Properties Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/752642/000149315226057063/0001493152-26-057063-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ULCC",
+      "nm": "Frontier Group Holdings Inc. Common Stock",
+      "it": [
+        "1.01",
+        "2.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000110/0001670076-26-000110-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "UFPI",
+      "nm": "UFP Industries Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/912767/000091276726000066/0000912767-26-000066-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TTC",
+      "nm": "Toro Company (The) Common Stock",
+      "it": [
+        "2.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TT",
+      "nm": "Trane Technologies plc",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TPB",
+      "nm": "Turning Point Brands Inc. Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1290677/000143774926039964/0001437749-26-039964-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TMP",
+      "nm": "Tompkins Financial Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1005817/000100581726000195/0001005817-26-000195-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TIC",
+      "nm": "TIC Solutions Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/2032966/000162828026079452/0001628280-26-079452-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "THO",
+      "nm": "Thor Industries Inc. Common Stock",
+      "it": [
+        "5.07"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000042/0000730263-26-000042-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "THFF",
+      "nm": "First Financial Corporation Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "TFC",
+      "nm": "Truist Financial Corporation Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/0000092230-26-000135-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "SYY",
+      "nm": "Sysco Corporation Common Stock",
+      "it": [
+        "2.01",
+        "3.01",
+        "3.03",
+        "5.02",
+        "5.03",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "SLRC",
+      "nm": "SLR Investment Corp. Common Stock",
+      "it": [
+        "1.01",
+        "2.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "RUM",
+      "nm": "RUM Group Inc. Class A Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1830081/000121390026130137/0001213900-26-130137-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "RSVR",
+      "nm": "Reservoir Media Inc. Common Stock",
+      "it": [
+        "1.01",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ROG",
+      "nm": "Rogers Corporation Common Stock",
+      "it": [
+        "1.01",
+        "2.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/84748/000008474826000062/0000084748-26-000062-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "REG",
+      "nm": "Regency Centers Corporation Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/910606/000119312526499455/0001193125-26-499455-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "QCRH",
+      "nm": "QCR Holdings Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/906465/000117184326008094/0001171843-26-008094-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "QBTS",
+      "nm": "D-Wave Quantum Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/0001907982-26-000196-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PSA",
+      "nm": "Public Storage Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/0001193125-26-499346-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PRAX",
+      "nm": "Praxis Precision Medicines Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/0001689548-26-000099-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PGR",
+      "nm": "Progressive Corporation (The) Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/0000080661-26-000393-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PEG",
+      "nm": "Public Service Enterprise Group Incorporated Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/788784/000119312526499406/0001193125-26-499406-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PECO",
+      "nm": "Phillips Edison & Company Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000058/0001476204-26-000058-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PAR",
+      "nm": "PAR Technology Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/708821/000070882126000124/0000708821-26-000124-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "PANL",
+      "nm": "Pangaea Logistics Solutions Ltd. Common Shares",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1606909/000162828026079780/0001628280-26-079780-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "OVV",
+      "nm": "Ovintiv Inc. (DE)",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526499588/0001193125-26-499588-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ORC",
+      "nm": "Orchid Island Capital Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926040045/0001437749-26-040045-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "OMC",
+      "nm": "Omnicom Group Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/29989/000121390026129927/0001213900-26-129927-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "NGVT",
+      "nm": "Ingevity Corporation Common Stock",
+      "it": [
+        "1.01",
+        "2.06",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "MSTR",
+      "nm": "Strategy Inc Common Stock Class A",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "MLKN",
+      "nm": "MillerKnoll Inc. Common Stock",
+      "it": [
+        "2.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/0000066382-26-000180-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "MKC",
+      "nm": "McCormick & Company Incorporated Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000360/0000063754-26-000360-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "MDU",
+      "nm": "MDU Resources Group Inc. Common Stock (Holding Company)",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000097/0000067716-26-000097-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "LEN",
+      "nm": "Lennar Corporation Class A Common Stock",
+      "it": [
+        "2.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/0001628280-26-079770-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "KRYS",
+      "nm": "Krystal Biotech Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/0001711279-26-000076-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "KFRC",
+      "nm": "Kforce Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000104/0000930420-26-000104-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "KBR",
+      "nm": "KBR Inc. Common Stock",
+      "it": [
+        "5.02",
+        "5.03",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/0001140361-26-048343-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "JBS",
+      "nm": "JBS N.V. Class A Common Shares",
+      "it": [
+        "5.03",
+        "5.07"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026129904/0001213900-26-129904-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "JBL",
+      "nm": "Jabil Inc. Common Stock",
+      "it": [
+        "2.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "IRON",
+      "nm": "Disc Medicine Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/0001193125-26-498524-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "IEP",
+      "nm": "Icahn Enterprises L.P. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/0001104659-26-137510-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "IBEX",
+      "nm": "IBEX Limited Common Shares",
+      "it": [
+        "5.07"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1720420/000172042026000042/0001720420-26-000042-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "HRMY",
+      "nm": "Harmony Biosciences Holdings Inc. Common Stock",
+      "it": [
+        "1.01",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "HL",
+      "nm": "Hecla Mining Company Common Stock",
+      "it": [
+        "4.01",
+        "5.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/0001437749-26-040042-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "HCI",
+      "nm": "HCI Group Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1400810/000119312526499537/0001193125-26-499537-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "HBT",
+      "nm": "HBT Financial Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/775215/000077521526000108/0000775215-26-000108-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "HAPN",
+      "nm": "Happen Inc. Common Stock",
+      "it": [
+        "5.02",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000233/0001409970-26-000233-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "GWRE",
+      "nm": "Guidewire Software Inc. Common Stock",
+      "it": [
+        "1.01",
+        "2.03",
+        "7.01",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "GSBC",
+      "nm": "Great Southern Bancorp Inc. Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/854560/000117184326008109/0001171843-26-008109-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "GL",
+      "nm": "Globe Life Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/0000320335-26-000240-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "FULT",
+      "nm": "Fulton Financial Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000047/0000700564-26-000047-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "FRVO",
+      "nm": "Fervo Energy Company Class A common stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "FOXF",
+      "nm": "Fox Factory Holding Corp. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1424929/000142492926000072/0001424929-26-000072-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "FOX",
+      "nm": "Fox Corporation Class B Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/0001628280-26-079728-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "EXE",
+      "nm": "Expand Energy Corporation Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/0001104659-26-137888-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "EOG",
+      "nm": "EOG Resources Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "DRI",
+      "nm": "Darden Restaurants Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000071/0000940944-26-000071-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "DBX",
+      "nm": "Dropbox Inc. Class A Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "DAKT",
+      "nm": "Daktronics Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/915779/000162828026079482/0001628280-26-079482-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "CVBF",
+      "nm": "CVB Financial Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/354647/000119312526499475/0001193125-26-499475-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "CRTO",
+      "nm": "Criteo S.A. Ordinary Shares",
+      "it": [
+        "1.01",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "CR",
+      "nm": "Crane Company Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1944013/000119312526499476/0001193125-26-499476-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "COHU",
+      "nm": "Cohu Inc. Common Stock",
+      "it": [
+        "5.02",
+        "5.03",
+        "5.07"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/21535/000143774926040032/0001437749-26-040032-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BKV",
+      "nm": "BKV Corporation Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/0001104659-26-137646-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BKU",
+      "nm": "BankUnited Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1504008/000150400826000098/0001504008-26-000098-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BHFAL",
+      "nm": "Brighthouse Financial Inc. 6.25% Junior Subordinated Debentures due 2058",
+      "it": [
+        "1.01",
+        "2.03",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526499562/0001193125-26-499562-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BEAM",
+      "nm": "Beam Therapeutics Inc. Common Stock",
+      "it": [
+        "3.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/0001193125-26-499596-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BCO",
+      "nm": "Brinks Company (The) Common Stock",
+      "it": [
+        "1.01",
+        "2.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "BANR",
+      "nm": "Banner Corporation Common Stock",
+      "it": [
+        "5.02",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000208/0000946673-26-000208-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AZO",
+      "nm": "AutoZone Inc. Common Stock",
+      "it": [
+        "5.02",
+        "5.07",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AVA",
+      "nm": "Avista Corporation Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/104918/000119312526499481/0001193125-26-499481-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AURA",
+      "nm": "Aura Biosciences Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/0001193125-26-498458-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "APP",
+      "nm": "Applovin Corporation Class A Common Stock",
+      "it": [
+        "1.01",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ANDE",
+      "nm": "Andersons Inc. (The) Common Stock",
+      "it": [
+        "1.01",
+        "2.01",
+        "2.03",
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000163/0000821026-26-000163-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ALKS",
+      "nm": "Alkermes plc Ordinary Shares",
+      "it": [
+        "7.01",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AIN",
+      "nm": "Albany International Corporation Common Stock",
+      "it": [
+        "5.03"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/819793/000114036126048327/0001140361-26-048327-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AIN",
+      "nm": "Albany International Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AGLTW",
+      "nm": "Agility Robotics Inc. Warrants",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AEE",
+      "nm": "Ameren Corporation Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "ABM",
+      "nm": "ABM Industries Incorporated Common Stock",
+      "it": [
+        "2.02",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm"
+    },
+    {
+      "d": "2026-12-16",
+      "s": "AA",
+      "nm": "Alcoa Corporation Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526499474/0001193125-26-499474-index.htm"
+    },
+    {
+      "d": "2026-12-15",
+      "s": "ZYME",
+      "nm": "Zymeworks Inc. Common Stock",
+      "it": [
+        "5.02",
+        "5.07",
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000074/0001937653-26-000074-index.htm"
+    },
     {
       "d": "2026-12-15",
       "s": "ZWS",
@@ -110,6 +968,15 @@
     },
     {
       "d": "2026-12-15",
+      "s": "TMC",
+      "nm": "TMC the metals company Inc. Common Stock",
+      "it": [
+        "7.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1798562/000162828026079393/0001628280-26-079393-index.htm"
+    },
+    {
+      "d": "2026-12-15",
       "s": "THO",
       "nm": "Thor Industries Inc. Common Stock",
       "it": [
@@ -134,6 +1001,15 @@
         "5.05"
       ],
       "u": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000416/0001663577-26-000416-index.htm"
+    },
+    {
+      "d": "2026-12-15",
+      "s": "SWK",
+      "nm": "Stanley Black & Decker Inc. Common Stock",
+      "it": [
+        "5.04"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/93556/000119312526497759/0001193125-26-497759-index.htm"
     },
     {
       "d": "2026-12-15",
@@ -271,6 +1147,15 @@
         "7.01"
       ],
       "u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000070/0000726728-26-000070-index.htm"
+    },
+    {
+      "d": "2026-12-15",
+      "s": "NWS",
+      "nm": "News Corporation Class B Common Stock",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000283/0001564708-26-000283-index.htm"
     },
     {
       "d": "2026-12-15",
@@ -529,6 +1414,15 @@
     },
     {
       "d": "2026-12-15",
+      "s": "HOPE",
+      "nm": "Hope Bancorp Inc. Common Stock",
+      "it": [
+        "5.02"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/1128361/000112836126000058/0001128361-26-000058-index.htm"
+    },
+    {
+      "d": "2026-12-15",
       "s": "HEI",
       "nm": "Heico Corporation Common Stock",
       "it": [
@@ -609,6 +1503,15 @@
         "7.01"
       ],
       "u": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000044/0000700564-26-000044-index.htm"
+    },
+    {
+      "d": "2026-12-15",
+      "s": "FLEX",
+      "nm": "Flex Ltd. Ordinary Shares",
+      "it": [
+        "8.01"
+      ],
+      "u": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/0000866374-26-000054-index.htm"
     },
     {
       "d": "2026-12-15",
